@@ -1,0 +1,915 @@
+fold,topic_id,domain,topic,video_id,relevance,lambdamart_score,rank
+1,5,Agile Scrum,what is the role of scrum master?,hegN7L2Y8do,0,2.362910676270504,1
+1,5,Agile Scrum,what is the role of scrum master?,1CxWF42WQFo,0,2.0422169360493485,2
+1,5,Agile Scrum,what is the role of scrum master?,j7T1m2Amc40,0,1.3261902182210086,3
+1,5,Agile Scrum,what is the role of scrum master?,HCLIWJULAWM,1,1.2817902496363571,4
+1,5,Agile Scrum,what is the role of scrum master?,UiQZrobhVgE,0,1.1558548638094155,5
+1,5,Agile Scrum,what is the role of scrum master?,kmRfBl3p6PA,0,0.321559580079869,6
+1,5,Agile Scrum,what is the role of scrum master?,oTZd2vo3FQU,0,0.2492788319726437,7
+1,5,Agile Scrum,what is the role of scrum master?,9hzTTSaUIvY,0,0.0693214411977215,8
+1,5,Agile Scrum,what is the role of scrum master?,UO0E10-3DeI,0,-0.20047286847581985,9
+1,5,Agile Scrum,what is the role of scrum master?,3m92hgse9_4,0,-0.31972829539928543,10
+1,5,Agile Scrum,what is the role of scrum master?,Adz-kdNB3DE,0,-0.4486473395708788,11
+1,5,Agile Scrum,what is the role of scrum master?,uxBCZJ_PDA8,0,-0.5818747636526341,12
+1,5,Agile Scrum,what is the role of scrum master?,9TycLR0TqFA,0,-0.6189452046777496,13
+1,5,Agile Scrum,what is the role of scrum master?,SyIN_YMfoQs,0,-0.824378872818449,14
+1,5,Agile Scrum,what is the role of scrum master?,YY4CXC2uo7o,0,-1.1992423791237274,15
+1,5,Agile Scrum,what is the role of scrum master?,rGxGuccGOpk,0,-1.2439478813783946,16
+1,5,Agile Scrum,what is the role of scrum master?,X95kqqaI9Fg,1,-1.2761919521539211,17
+1,5,Agile Scrum,what is the role of scrum master?,SWDhGSZNF9M,0,-2.105157505367787,18
+1,5,Agile Scrum,what is the role of scrum master?,DbCvs-60ytM,0,-2.3203333027234083,19
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,zgThRPjy-vw,1,-0.11374132018901174,1
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,84dHitE1nik,1,-0.2855351195834524,2
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,WD1ZSq3WBuM,0,-0.3676722188591803,3
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,bQ8Gp1LSCmY,1,-0.9356165751906333,4
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,I4iQRVi7tLg,1,-0.9857489371744412,5
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,bQugbYq0BVA,0,-1.1151294029158707,6
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,tpRvprzgQqo,1,-1.14248742251658,7
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,bCKRlf8L3-s,0,-1.1558887412093979,8
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,O-XwjeqEz_g,0,-1.2102876326494458,9
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,b6bVaH2cBgc,1,-1.3180138824266758,10
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,5jmIHOWpEg0,0,-1.3818525106012631,11
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,Ax9RCvjpI8E,1,-1.6489972834664701,12
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,nlsYlrWM3Cs,0,-1.9613921545958066,13
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,ilevjvVO-q4,1,-2.037848843339518,14
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,M-gI9d7Gni8,1,-2.2418975178345395,15
+1,6,Learn LaTex,Graphics in latex: including images and creating diagrams,L9QOUtJgX9U,1,-2.335497955201029,16
+1,7,Learn LaTex,Latex document class,vohSdeSo0ew,1,0.5451924056142877,1
+1,7,Learn LaTex,Latex document class,6TrtlySgxGI,1,0.5355471884741257,2
+1,7,Learn LaTex,Latex document class,Y-kXtWdjtmw,0,0.4056242589141178,3
+1,7,Learn LaTex,Latex document class,9Yq40WRChEY,1,-0.2677554133081144,4
+1,7,Learn LaTex,Latex document class,ydOTMQC7np0,0,-0.5433286958331813,5
+1,7,Learn LaTex,Latex document class,vmdwvBx7Vzc,1,-0.7168808190004351,6
+1,7,Learn LaTex,Latex document class,_PzDLFJHO3E,0,-0.7171442116844641,7
+1,7,Learn LaTex,Latex document class,vO9O7Nuk0XM,0,-0.7648681291912895,8
+1,7,Learn LaTex,Latex document class,PAm1A-FSle0,0,-1.081999498461377,9
+1,7,Learn LaTex,Latex document class,0ivLZh9xK1Q,0,-1.3560492754875362,10
+1,7,Learn LaTex,Latex document class,ukv_aHZleSo,1,-1.5467502915867268,11
+1,7,Learn LaTex,Latex document class,klm-j0eU-o8,1,-1.6528988543601673,12
+1,7,Learn LaTex,Latex document class,zqQM66uAig0,0,-1.8165628532522864,13
+1,7,Learn LaTex,Latex document class,uVM2FcwPCgk,0,-2.2882490578162,14
+1,7,Learn LaTex,Latex document class,aV7datBx-U4,0,-2.6351716891853467,15
+1,7,Learn LaTex,Latex document class,jyeY-i_dsE8,0,-2.775458779176193,16
+1,7,Learn LaTex,Latex document class,7B7ytLrMTa0,0,-3.715700006437364,17
+1,14,Machine Learning,Density-based Clustering,sJQHz97sCZ0,1,2.300313424241318,1
+1,14,Machine Learning,Density-based Clustering,81-ATJW-EGI,1,-0.0631981935987373,2
+1,14,Machine Learning,Density-based Clustering,1RDyVAoFKgY,1,-0.523480882129535,3
+1,14,Machine Learning,Density-based Clustering,hN0hPmcwnqE,0,-0.698945603922773,4
+1,14,Machine Learning,Density-based Clustering,RDZUdRSDOok,0,-1.156164415384716,5
+1,14,Machine Learning,Density-based Clustering,b1f9t3npOxg,0,-1.289969674469159,6
+1,14,Machine Learning,Density-based Clustering,C3r7tGRe2eI,0,-1.4386703747718965,7
+1,14,Machine Learning,Density-based Clustering,dGsxd67IFiU,0,-1.505958262030004,8
+1,14,Machine Learning,Density-based Clustering,k5U8xw9prOo,0,-1.626783089079375,9
+1,14,Machine Learning,Density-based Clustering,qrmneD5_VrM,1,-1.778825050259146,10
+1,14,Machine Learning,Density-based Clustering,ZOLYaa9Jex0,0,-2.0098222895775963,11
+1,14,Machine Learning,Density-based Clustering,2eDFjw456AM,0,-2.0927752999585496,12
+1,14,Machine Learning,Density-based Clustering,-p354tQsKrs,0,-2.1868245710039287,13
+1,14,Machine Learning,Density-based Clustering,5cOhL4B5waU,0,-3.126313595651177,14
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,VvMs3JQbjo0,1,2.5161705911841477,1
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,bQy9gab8elU,0,2.4760918993376,2
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,1FZ0A1QCMWc,1,1.9757261632151126,3
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,W01tIRP_Rqs,1,1.6012721140684834,4
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,nPFnlua2Y5Q,0,1.4156275999619072,5
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,cfj6yaYE86U,1,1.4070089379267847,6
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,kE5QZ8G_78c,1,0.8216785826072965,7
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,JnnaDNNb380,0,0.7671395326132306,8
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,XSOi9MKfEHQ,0,0.6922709799000868,9
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,YcOdGAnJlOc,0,0.5936151645447003,10
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,v169MZxykus,0,0.4479636928750081,11
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,3fsy2oheRdg,1,-0.26578787163479933,12
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,SYPejHY9WV8,1,-0.6141216757427536,13
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,aZcxRm4Hvns,1,-0.6712199347973157,14
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,Atg-Sl32vOo,1,-0.9191354889419082,15
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,4qVRBYAdLAo,0,-0.9778646329822654,16
+1,24,Machine Learning,Supervised Learning vs Unsupervised Learning,xtOg44r6dsE,1,-2.111495881761614,17
+1,26,Prompt Engineering,Iterative Prompting,Nx4KsTpeWNQ,0,0.8101351413055451,1
+1,26,Prompt Engineering,Iterative Prompting,jC4v5AS4RIM,0,0.5419101945081315,2
+1,26,Prompt Engineering,Iterative Prompting,joZzONtPjz8,1,0.4453117306631937,3
+1,26,Prompt Engineering,Iterative Prompting,-glotQNivyM,0,0.4305254034793581,4
+1,26,Prompt Engineering,Iterative Prompting,JwmleQ4-y20,0,0.2660908815492615,5
+1,26,Prompt Engineering,Iterative Prompting,6KvkeLFbmkI,1,0.15152925459208622,6
+1,26,Prompt Engineering,Iterative Prompting,m8soKZjKRYo,0,-0.21006690884423307,7
+1,26,Prompt Engineering,Iterative Prompting,yu27PWzJI_Y,0,-0.4198562904499601,8
+1,26,Prompt Engineering,Iterative Prompting,xY42vbH_zCw,0,-0.6196041790905784,9
+1,26,Prompt Engineering,Iterative Prompting,Uz_DeqGhbjs,0,-0.7232699224957342,10
+1,26,Prompt Engineering,Iterative Prompting,e3PIBFvh6Bc,1,-0.7741639985184308,11
+1,26,Prompt Engineering,Iterative Prompting,-87yrXytluw,0,-0.9574708515277688,12
+1,26,Prompt Engineering,Iterative Prompting,WPFjMTJf0QY,1,-1.0050760814257822,13
+1,26,Prompt Engineering,Iterative Prompting,jICj47Xs4AQ,0,-1.1590856516096153,14
+1,26,Prompt Engineering,Iterative Prompting,NkXNUHIBP3I,1,-1.243696116310334,15
+1,26,Prompt Engineering,Iterative Prompting,GPuyqkUUhXU,0,-1.7829377257234316,16
+1,26,Prompt Engineering,Iterative Prompting,1c9iyoVIwDs,0,-1.9300010317270389,17
+1,26,Prompt Engineering,Iterative Prompting,i5eiw-_S-3I,1,-2.26070333150915,18
+1,26,Prompt Engineering,Iterative Prompting,MBO9Uen597w,0,-2.610745436615282,19
+1,30,Prompt Engineering,What is Prompt Engineering?,Bq-ncjOGeVU,1,2.381367276439585,1
+1,30,Prompt Engineering,What is Prompt Engineering?,-nSd9X51MPs,0,1.9914956121538137,2
+1,30,Prompt Engineering,What is Prompt Engineering?,lVIPPIyCmkM,0,1.2056351300314585,3
+1,30,Prompt Engineering,What is Prompt Engineering?,H-IhT8oQkpU,1,0.8150304539057434,4
+1,30,Prompt Engineering,What is Prompt Engineering?,jC4v5AS4RIM,0,0.7671334808943044,5
+1,30,Prompt Engineering,What is Prompt Engineering?,6eul1pfGKwk,1,0.37547454820414367,6
+1,30,Prompt Engineering,What is Prompt Engineering?,1c9iyoVIwDs,0,0.17863598752747695,7
+1,30,Prompt Engineering,What is Prompt Engineering?,FWe5xqvgzBY,0,0.10867274177726569,8
+1,30,Prompt Engineering,What is Prompt Engineering?,enhHAxIs7t0,0,0.07809956055100761,9
+1,30,Prompt Engineering,What is Prompt Engineering?,ydjRYmM19DY,0,-0.05671340553500523,10
+1,30,Prompt Engineering,What is Prompt Engineering?,vGdyePbGNaE,1,-0.5091227589426182,11
+1,30,Prompt Engineering,What is Prompt Engineering?,hd7l9F3n4ZM,0,-0.5122812346995435,12
+1,30,Prompt Engineering,What is Prompt Engineering?,lanRWSAOkrw,0,-0.5573387855856026,13
+1,30,Prompt Engineering,What is Prompt Engineering?,yu27PWzJI_Y,0,-0.7170857040175503,14
+1,30,Prompt Engineering,What is Prompt Engineering?,sztL7rp_TkY,0,-1.0655440564489205,15
+1,30,Prompt Engineering,What is Prompt Engineering?,BzIF4hrEgyk,1,-1.3843803442384912,16
+1,30,Prompt Engineering,What is Prompt Engineering?,rVfQx8HlP5I,0,-1.3881445641940517,17
+1,30,Prompt Engineering,What is Prompt Engineering?,aOm75o2Z5-o,0,-1.5711253430094378,18
+1,30,Prompt Engineering,What is Prompt Engineering?,fNPyQmzcSfk,0,-2.13042635794304,19
+1,30,Prompt Engineering,What is Prompt Engineering?,_ZvnD73m40o,0,-2.474256207863719,20
+1,44,Python Programming,Error Handling in Python,-_uNayxaQoU,1,1.9326763584077398,1
+1,44,Python Programming,Error Handling in Python,uVJx6hU3V20,1,0.5080417629844879,2
+1,44,Python Programming,Error Handling in Python,ZsvftkbbrR0,0,0.04234307665122159,3
+1,44,Python Programming,Error Handling in Python,ZUqGMDppEDs,0,0.020731582652947462,4
+1,44,Python Programming,Error Handling in Python,fhxByMe0mq8,1,-0.20634280201618313,5
+1,44,Python Programming,Error Handling in Python,GIDy0oCfZHg,0,-0.33538960742187895,6
+1,44,Python Programming,Error Handling in Python,j_q6NGOwDJo,1,-0.3706205020247178,7
+1,44,Python Programming,Error Handling in Python,tIh42X0oGQc,1,-0.49656363632738826,8
+1,44,Python Programming,Error Handling in Python,6SPDvPK38tw,1,-0.7961044090792483,9
+1,44,Python Programming,Error Handling in Python,nlCKrKGHSSk,0,-0.8611198800482133,10
+1,44,Python Programming,Error Handling in Python,brICUKrzVR0,1,-0.9436884451014705,11
+1,44,Python Programming,Error Handling in Python,MImAiZIzzd4,0,-1.607476425908294,12
+1,44,Python Programming,Error Handling in Python,ly1In5XHrAA,0,-1.6665391267301226,13
+1,44,Python Programming,Error Handling in Python,NIWwJbo-9_8,1,-1.7580464457921308,14
+1,44,Python Programming,Error Handling in Python,J-HWmoTKhC8,0,-2.857278689631293,15
+1,49,Python Programming,Strings in Python,iAzShkKzpJo,0,0.7608266580208461,1
+1,49,Python Programming,Strings in Python,Ctqi5Y4X-jA,1,0.42128587049502747,2
+1,49,Python Programming,Strings in Python,k9TUPpGqYTo,1,-0.20407522437900746,3
+1,49,Python Programming,Strings in Python,iYCiWadRZ8I,0,-0.34698889125502835,4
+1,49,Python Programming,Strings in Python,JbmpyhuEjW0,1,-0.8294441043557034,5
+1,49,Python Programming,Strings in Python,lSItwlnF0eU,1,-0.916496714182965,6
+1,49,Python Programming,Strings in Python,7pXf1DUuaIo,0,-0.9902190613134908,7
+1,49,Python Programming,Strings in Python,tb6EYiHtcXU,0,-1.0825790552098375,8
+1,49,Python Programming,Strings in Python,xGkF9Y38Gsc,0,-1.2899855904986302,9
+1,49,Python Programming,Strings in Python,bnSYeYFRCaA,0,-1.297158078761975,10
+1,49,Python Programming,Strings in Python,QGLNQwfTO2w,0,-1.447007953250698,11
+1,49,Python Programming,Strings in Python,_n_op0dmTCY,0,-1.7743185741727245,12
+1,49,Python Programming,Strings in Python,ajrtAuDg3yw,0,-2.976382359039474,13
+1,50,stress management and mental health,Acute vs Chronic Stress,N4ykGYtpMMo,1,2.6715966809346177,1
+1,50,stress management and mental health,Acute vs Chronic Stress,6YMsSZf2CPA,1,2.2096572587493806,2
+1,50,stress management and mental health,Acute vs Chronic Stress,kU-MiMCghXM,0,2.129199250470897,3
+1,50,stress management and mental health,Acute vs Chronic Stress,OQtwB04wez4,1,2.0513834069236805,4
+1,50,stress management and mental health,Acute vs Chronic Stress,gb549yI6MKg,0,1.8443800165125046,5
+1,50,stress management and mental health,Acute vs Chronic Stress,7jClwt6SUds,0,1.1407741817729555,6
+1,50,stress management and mental health,Acute vs Chronic Stress,f9yCYlV-gNM,1,1.1361943041268028,7
+1,50,stress management and mental health,Acute vs Chronic Stress,S_WglR9u1q0,1,1.063187536996084,8
+1,50,stress management and mental health,Acute vs Chronic Stress,QFwERE8hQ7w,1,0.9614980014206947,9
+1,50,stress management and mental health,Acute vs Chronic Stress,fhZKVTBvv8M,1,0.9190208833398305,10
+1,50,stress management and mental health,Acute vs Chronic Stress,WuyPuH9ojCE,0,-0.16798377942156323,11
+1,50,stress management and mental health,Acute vs Chronic Stress,16JZy9EdZqg,1,-0.32877567802754,12
+1,50,stress management and mental health,Acute vs Chronic Stress,E0_0C-J3MWA,1,-0.5862602827865749,13
+1,50,stress management and mental health,Acute vs Chronic Stress,-yVXUvP0CwA,0,-0.6232093833693353,14
+1,50,stress management and mental health,Acute vs Chronic Stress,yYdNQsgzOKs,0,-0.8826449989909728,15
+1,50,stress management and mental health,Acute vs Chronic Stress,0zw4-q7xaYU,0,-1.7013742100943328,16
+1,50,stress management and mental health,Acute vs Chronic Stress,DDq2GLDcsWU,1,-1.7610038679806665,17
+1,50,stress management and mental health,Acute vs Chronic Stress,Mh4E3xiNGe4,1,-2.0459288249699967,18
+1,50,stress management and mental health,Acute vs Chronic Stress,1BBiaxOxXas,0,-2.637691431090824,19
+1,50,stress management and mental health,Acute vs Chronic Stress,akYnmogU8zo,0,-3.2915005975538842,20
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,wSqjPEWsHik,1,1.9930538328957883,1
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,9UFXwC47m44,1,1.504479929874733,2
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,mMkxM38kUbA,0,1.4408129394947056,3
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,HJU_b6sVU8Y,1,1.128293504873379,4
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,uwfyGA369TI,0,0.5353059243088756,5
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,9Fv2a-SAing,1,0.3102379415807222,6
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,sx9_Zev64uw,1,0.1849428523874734,7
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,6d9T8aI4Vtc,1,0.08266984979414195,8
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,jcz4_IDblYw,1,-0.23906847388103294,9
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,ccufhFpL0eM,1,-0.4533226337017577,10
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,wr4N-SdekqY,0,-0.5336264611201382,11
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,WuyPuH9ojCE,0,-0.6167768027801551,12
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,sZtEwEIUIOc,0,-0.6672835808123455,13
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,WJQTyrKk8uc,1,-0.8719642485270793,14
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,L9htK89qoEk,0,-1.1866504892045402,15
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,ZFZS4c52bYU,0,-1.2158090987630223,16
+1,52,stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,ws4-LfcBUTk,1,-2.4585860961543022,17
+2,3,Agile Scrum,What is the role of product owner?,PJwEKldQ-gU,1,2.276465478561192,1
+2,3,Agile Scrum,What is the role of product owner?,jffzx7So8N8,1,1.7266504596448673,2
+2,3,Agile Scrum,What is the role of product owner?,XwsGl5eBycE,0,1.6896403700583105,3
+2,3,Agile Scrum,What is the role of product owner?,SXTWqaes9vo,0,0.8439184177376283,4
+2,3,Agile Scrum,What is the role of product owner?,ZrgizmNHgqo,0,0.7265399112882768,5
+2,3,Agile Scrum,What is the role of product owner?,bGhKyfj01A0,0,0.583216172791582,6
+2,3,Agile Scrum,What is the role of product owner?,3Juq6C_bTXE,0,0.4539974259692861,7
+2,3,Agile Scrum,What is the role of product owner?,JhNuOIORIaM,1,-0.0008503952093857643,8
+2,3,Agile Scrum,What is the role of product owner?,502ILHjX9EE,0,-0.04337585290419466,9
+2,3,Agile Scrum,What is the role of product owner?,WFCQXLdgNQA,0,-0.36650380219642326,10
+2,3,Agile Scrum,What is the role of product owner?,j7T1m2Amc40,0,-0.4769927093554447,11
+2,3,Agile Scrum,What is the role of product owner?,QNVM0aGj6l8,1,-0.6609636211854677,12
+2,3,Agile Scrum,What is the role of product owner?,97rped7rlns,0,-0.8500943665400174,13
+2,3,Agile Scrum,What is the role of product owner?,6I64BdOuo8E,0,-1.16795935039541,14
+2,3,Agile Scrum,What is the role of product owner?,xPZPlJruGoI,0,-1.399544807586929,15
+2,3,Agile Scrum,What is the role of product owner?,Df8fDIEGdV4,0,-2.273714713019965,16
+2,4,Agile Scrum,difference between agile and scrum?,tKFs2xQRRIE,1,1.8136489872636041,1
+2,4,Agile Scrum,difference between agile and scrum?,l1HFpwDQ03I,0,1.1996819861357741,2
+2,4,Agile Scrum,difference between agile and scrum?,MWU3VEbKucA,1,1.1732160381834955,3
+2,4,Agile Scrum,difference between agile and scrum?,Z26FeKCbn5s,0,0.6295563289174351,4
+2,4,Agile Scrum,difference between agile and scrum?,K7YMEFjh724,0,0.22000240416251693,5
+2,4,Agile Scrum,difference between agile and scrum?,oTZd2vo3FQU,0,0.19227829482671266,6
+2,4,Agile Scrum,difference between agile and scrum?,1kwZKhtx2H0,0,0.005655112959344026,7
+2,4,Agile Scrum,difference between agile and scrum?,QL2GzaZW40o,0,-0.18211110853067072,8
+2,4,Agile Scrum,difference between agile and scrum?,rIaz-l1Kf8w,0,-0.2076225199541954,9
+2,4,Agile Scrum,difference between agile and scrum?,biIDJpI-W1E,0,-0.3068489512713233,10
+2,4,Agile Scrum,difference between agile and scrum?,SWDhGSZNF9M,0,-0.5878699618944615,11
+2,4,Agile Scrum,difference between agile and scrum?,U_M34gex6q4,0,-0.6695293968057439,12
+2,4,Agile Scrum,difference between agile and scrum?,1_KVnPvaUg8,0,-0.9529219427345121,13
+2,4,Agile Scrum,difference between agile and scrum?,iJ_sl6J8PRg,0,-1.0254571227181102,14
+2,4,Agile Scrum,difference between agile and scrum?,7QxlsYwvQHo,1,-1.0563098200333891,15
+2,4,Agile Scrum,difference between agile and scrum?,P9S17JCSVBs,0,-1.7570408067979344,16
+2,4,Agile Scrum,difference between agile and scrum?,8eVXTyIZ1Hs,0,-3.1458682681247283,17
+2,9,Learn LaTex,Lists in latex,OTpVxiEu-hY,1,1.4404276848337,1
+2,9,Learn LaTex,Lists in latex,F0ZQ-N3pJKw,1,1.2211005947978766,2
+2,9,Learn LaTex,Lists in latex,_oauLZVGhas,1,1.0152218266460449,3
+2,9,Learn LaTex,Lists in latex,TDapvCSFW50,1,0.890370104840295,4
+2,9,Learn LaTex,Lists in latex,dZitO3IJTys,1,0.8319607751293613,5
+2,9,Learn LaTex,Lists in latex,47YWtTPTok0,0,0.40251007363523666,6
+2,9,Learn LaTex,Lists in latex,ZRRAYcsWdxE,0,-0.20921275444853304,7
+2,9,Learn LaTex,Lists in latex,jPL_SdcPtF8,1,-0.3277486594394681,8
+2,9,Learn LaTex,Lists in latex,SHOH-Z9q1Qo,1,-0.36290284872360773,9
+2,9,Learn LaTex,Lists in latex,qigDNpbjgaE,1,-0.4001822161754971,10
+2,9,Learn LaTex,Lists in latex,r0UGsidm114,1,-1.7027506466326914,11
+2,9,Learn LaTex,Lists in latex,-pSx17GmNCA,1,-2.156109070570096,12
+2,9,Learn LaTex,Lists in latex,h8k-N5oegWc,0,-2.206721665962792,13
+2,9,Learn LaTex,Lists in latex,nOrDFtLQBys,1,-2.296220848594153,14
+2,9,Learn LaTex,Lists in latex,PgEYaBVETpI,1,-2.30441078124628,15
+2,9,Learn LaTex,Lists in latex,25LExaNtdF0,0,-2.3365117403332216,16
+2,9,Learn LaTex,Lists in latex,6pcSjEeg6Fc,1,-2.3907594673674684,17
+2,9,Learn LaTex,Lists in latex,BSmRN5HY8js,1,-2.5976151985462352,18
+2,9,Learn LaTex,Lists in latex,cGJmBRhm4wc,1,-2.9379833029593105,19
+2,19,Machine Learning,Logistic Regression,vN5cNN2-HWE,0,1.5698852951837072,1
+2,19,Machine Learning,Logistic Regression,BfKanl1aSG0,0,1.3299516252870807,2
+2,19,Machine Learning,Logistic Regression,hjrYrynGWGA,0,0.9123171637056802,3
+2,19,Machine Learning,Logistic Regression,slBI5YuVUTM,0,0.8420692475858648,4
+2,19,Machine Learning,Logistic Regression,yhogDBEa0uQ,1,0.7088258096755039,5
+2,19,Machine Learning,Logistic Regression,zM4VZR0px8E,0,0.671341498334666,6
+2,19,Machine Learning,Logistic Regression,yIYKR4sgzI8,0,0.6056260751042902,7
+2,19,Machine Learning,Logistic Regression,06en5XqdPkI,0,0.39233465794235206,8
+2,19,Machine Learning,Logistic Regression,C4N3_XJJ-jU,0,0.35853439310500723,9
+2,19,Machine Learning,Logistic Regression,U1omz0B9FTw,1,0.27683106365769555,10
+2,19,Machine Learning,Logistic Regression,C5268D9t9Ak,0,0.13008948758731448,11
+2,19,Machine Learning,Logistic Regression,UCOm-LFKX9E,0,0.011499969549009045,12
+2,19,Machine Learning,Logistic Regression,EKm0spFxFG4,1,-0.2581076521056623,13
+2,19,Machine Learning,Logistic Regression,zAULhNrnuL4,0,-0.9070217411804585,14
+2,19,Machine Learning,Logistic Regression,YMJtsYIp4kg,1,-0.9319950278902256,15
+2,19,Machine Learning,Logistic Regression,XnOAdxOWXWg,0,-1.8882997330882552,16
+2,19,Machine Learning,Logistic Regression,PbcK1KHfMt8,0,-2.1405462118337373,17
+2,19,Machine Learning,Logistic Regression,het9HFqo1TQ,1,-2.194776755063131,18
+2,19,Machine Learning,Logistic Regression,FLJ0yYetywE,0,-2.292221806048912,19
+2,19,Machine Learning,Logistic Regression,L_xBe7MbPwk,0,-2.7217644432156862,20
+2,20,Machine Learning,Overfitting vs Underfitting,T9NtOa-IITo,0,1.2195306974221198,1
+2,20,Machine Learning,Overfitting vs Underfitting,2bx9Os2gPu4,0,0.18088898609762663,2
+2,20,Machine Learning,Overfitting vs Underfitting,o3DztvnfAJg,1,-0.2666403631434075,3
+2,20,Machine Learning,Overfitting vs Underfitting,W-0-u6XVbE4,0,-0.2961850862454912,4
+2,20,Machine Learning,Overfitting vs Underfitting,BqzgUnrNhFM,1,-0.8111434959884329,5
+2,20,Machine Learning,Overfitting vs Underfitting,vdNnrJon_Vk,0,-1.1478393649828194,6
+2,20,Machine Learning,Overfitting vs Underfitting,D4G_8sdgcxs,0,-2.0822658327489623,7
+2,20,Machine Learning,Overfitting vs Underfitting,B01qMFMAgUQ,1,-2.361267647623882,8
+2,20,Machine Learning,Overfitting vs Underfitting,k9YnQOHMgKw,0,-2.554299738921207,9
+2,20,Machine Learning,Overfitting vs Underfitting,EuBBz3bI-aA,1,-3.156123459072243,10
+2,20,Machine Learning,Overfitting vs Underfitting,mfzHchd5La8,0,-3.2743200133168635,11
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,ou7IswWBZbY,1,1.8032960847580364,1
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,YVvHxOnOyQY,0,1.3846102352724114,2
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,zKndCikg3R0,1,1.0406633799591218,3
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,k8GR1BiDXW4,0,0.4668457192284218,4
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,lixMONUAjfs,0,-0.22462517706973217,5
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,zizonToFXDs,1,-0.2700898319960182,6
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,lnA9DMvHtfI,0,-0.6206886208642269,7
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,a1nqXQMOCks,0,-0.8750927862065099,8
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,hfIUstzHs9A,1,-1.2432764733248418,9
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,67_aMPDk2zw,0,-1.530204293038724,10
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,ewjlmLQI9kc,0,-1.6421026888453973,11
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,rcxXiLhxhsk,0,-1.8410972607529976,12
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,uCIa6V4uF84,0,-2.145530666123167,13
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,iR2O2GPbB0E,1,-2.1577332880548066,14
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,cfqtFvWOfg0,0,-2.402993714581889,15
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,zjkBMFhNj_g,0,-2.5034013174014884,16
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,UU1WVnMk4E8,0,-2.595471936601078,17
+2,28,Prompt Engineering,Simplified Large Language Model definition - GPT,SZorAJ4I-sA,1,-2.808770051499011,18
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,0h5Qwq8IQCc,1,2.0007798360102216,1
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,gCswMsONkwY,1,0.9642494706514255,2
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,bwvl5p77DTA,1,0.760434416939097,3
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,Qh4YcvDV8OA,1,-0.07308775219167757,4
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,LsXwFB0udcI,0,-0.1547101579364607,5
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,bP8wTapHsbc,1,-0.4973784421664473,6
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,Usk51pV5ZOs,0,-0.8062455388452576,7
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,_-_l8y2rK08,1,-0.8130995567765212,8
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,zsczbDwoNMo,0,-0.8321593433779353,9
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,R5i8alK5hPo,0,-1.2172607753061178,10
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,dofXmMXkRfQ,0,-1.330854893756373,11
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,CHxhjDPKfbY,1,-1.410916518390795,12
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,dV0Qg3XKpro,0,-1.6440272318454001,13
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,zP8gQp3nDPA,1,-1.8023966213973288,14
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,_aI9lE_4Cc4,1,-1.9256855696874804,15
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,BcJlwtSxDfM,0,-2.2246828974483432,16
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,4mUqopOk9XU,0,-2.4041872886331643,17
+2,35,Time Management,Time Management : Getting Things Done (GTD) Method,kOSFxKaqOm4,0,-3.3325444854871233,18
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",hlM2fMgTVq4,0,2.0017813528787185,1
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",_KMwTEmRuOw,1,1.8416105878273856,2
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",EAynHZE-lK4,1,1.7922674225585375,3
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",AXzpv67r068,1,1.679442133480292,4
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",Rz-hZoxqk1k,1,1.1737959628876842,5
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",HMjVjrske-k,0,0.9997933223890094,6
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",IlMBF_LGHxk,0,0.9528363620136785,7
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",A_th2f_iTy8,1,0.679163956488229,8
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",q4x6bxBVCV4,1,0.5569616677410201,9
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",s1I_E7msLas,0,0.3206839486906148,10
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",JwOard7zM90,0,0.20886263935135296,11
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",QInUJubpQYE,1,0.13719765056400485,12
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",oCc6VU2kYQI,0,0.11252135584455587,13
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",E0tjh2OoFZo,1,-0.0389268262147775,14
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",76orcm_JEjo,1,-0.31622063523376304,15
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",kpFJDybaPzo,1,-0.7316346535248769,16
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",FUlWxl3TtgA,0,-1.0340203209434948,17
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",Bt8SlP09aSM,1,-1.167857976854383,18
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",sukLprgcvmA,0,-1.8413204146790532,19
+2,36,Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",o3GiLpDN4uI,0,-1.909706661962079,20
+2,37,Time Management,Time Management : Pomodoro Technique,AKWnpv5irKc,1,1.1471897962536088,1
+2,37,Time Management,Time Management : Pomodoro Technique,mNBmG24djoY,1,1.1450781459120156,2
+2,37,Time Management,Time Management : Pomodoro Technique,F4mNJyHj_7Q,1,0.9898592848647038,3
+2,37,Time Management,Time Management : Pomodoro Technique,TxdLBxNMbtw,1,0.9554295400329492,4
+2,37,Time Management,Time Management : Pomodoro Technique,pykVMV7bLYk,1,0.7127499651425827,5
+2,37,Time Management,Time Management : Pomodoro Technique,2CpNcIPLVjM,1,0.2908713949220023,6
+2,37,Time Management,Time Management : Pomodoro Technique,Sp7mpyV5ohs,1,0.034556502561578745,7
+2,37,Time Management,Time Management : Pomodoro Technique,8FfvK3AD7WE,1,-0.04759364973841308,8
+2,37,Time Management,Time Management : Pomodoro Technique,olX0mXl1B9s,0,-0.555924165179748,9
+2,37,Time Management,Time Management : Pomodoro Technique,VeAyHkd7xns,1,-0.9413989248217481,10
+2,37,Time Management,Time Management : Pomodoro Technique,QV0_3EdxurI,1,-0.9414807335924134,11
+2,37,Time Management,Time Management : Pomodoro Technique,qtoysJSQTn8,0,-1.0906789586396768,12
+2,37,Time Management,Time Management : Pomodoro Technique,zVB16AEF5Pc,1,-1.1196036304234938,13
+2,37,Time Management,Time Management : Pomodoro Technique,3FjIuPMQzxo,1,-1.3168789660357714,14
+2,37,Time Management,Time Management : Pomodoro Technique,XHRCTwvvGTU,0,-2.3399886408972224,15
+2,42,Python Programming,Conditions in Python,C-a_Tq80668,0,1.7302050427502635,1
+2,42,Python Programming,Conditions in Python,4TdgyOSmUcI,1,1.7096638056773485,2
+2,42,Python Programming,Conditions in Python,Zp5MuPOtsSY,1,1.5413017859531881,3
+2,42,Python Programming,Conditions in Python,NkVSSMt-h3Y,1,1.050797247936353,4
+2,42,Python Programming,Conditions in Python,PqFKRqpHrjw,1,0.584737280794569,5
+2,42,Python Programming,Conditions in Python,5-5Mf_L0UKw,0,0.3827833435605823,6
+2,42,Python Programming,Conditions in Python,DZwmZ8Usvnk,0,0.36628250527260053,7
+2,42,Python Programming,Conditions in Python,wIXfXYf17ok,0,-0.6423860262482023,8
+2,42,Python Programming,Conditions in Python,2EngAQX_kCg,0,-0.7471142879425701,9
+2,42,Python Programming,Conditions in Python,hf-amsrHa4M,1,-0.9179900903396119,10
+2,42,Python Programming,Conditions in Python,MMzXz7EDTZM,0,-1.067237414989037,11
+2,42,Python Programming,Conditions in Python,FvMPfrgGeKs,1,-1.6814742234009745,12
+2,42,Python Programming,Conditions in Python,rw6KedFAcy8,1,-1.9546099811839028,13
+2,42,Python Programming,Conditions in Python,wKQRmXR3jhc,0,-2.0357707503147457,14
+2,43,Python Programming,Dictionaries in Python,1E3UlFvPMIU,0,1.539844930062031,1
+2,43,Python Programming,Dictionaries in Python,daefaLgNkw0,1,1.195678115039001,2
+2,43,Python Programming,Dictionaries in Python,Sah0p4ILGRE,0,1.126185346680656,3
+2,43,Python Programming,Dictionaries in Python,Hea64Ey_gVU,1,0.9235252411185039,4
+2,43,Python Programming,Dictionaries in Python,ZEZdys-fHDw,1,0.6600611504721998,5
+2,43,Python Programming,Dictionaries in Python,2IsF7DEtVjg,1,0.4914787562486713,6
+2,43,Python Programming,Dictionaries in Python,6x8oN6FtpLo,0,0.16712637961271581,7
+2,43,Python Programming,Dictionaries in Python,khCzymLy_QE,0,0.14631612755682108,8
+2,43,Python Programming,Dictionaries in Python,LTXnQdrwyrw,0,-0.17825212591545217,9
+2,43,Python Programming,Dictionaries in Python,XCcpzWs-CI4,1,-0.600525070210659,10
+2,43,Python Programming,Dictionaries in Python,u0yr9B3nH8c,0,-0.8713904122160906,11
+2,43,Python Programming,Dictionaries in Python,2B8Nh3pJEFE,1,-1.6787051906449701,12
+2,43,Python Programming,Dictionaries in Python,MZZSMaEAC2g,0,-2.2012445539476917,13
+2,43,Python Programming,Dictionaries in Python,fXRxHrDhQuI,0,-2.4031977539107827,14
+2,43,Python Programming,Dictionaries in Python,WA_JDDaaMe0,0,-2.4506007617622494,15
+2,43,Python Programming,Dictionaries in Python,C29qMZb9HrA,1,-2.855602482957956,16
+2,43,Python Programming,Dictionaries in Python,28APRkI0jsM,0,-3.092082845479441,17
+3,2,Agile Scrum,What is the difference between scrum and canban?,l1HFpwDQ03I,0,2.2134036086299993,1
+3,2,Agile Scrum,What is the difference between scrum and canban?,GLFuzBiy18o,1,1.7910572333121253,2
+3,2,Agile Scrum,What is the difference between scrum and canban?,4Vf4x0RQd74,1,1.7344841866824516,3
+3,2,Agile Scrum,What is the difference between scrum and canban?,19dMPv0pOGE,0,1.5426865184618561,4
+3,2,Agile Scrum,What is the difference between scrum and canban?,N8eXx4Shz4A,0,0.8895196589300719,5
+3,2,Agile Scrum,What is the difference between scrum and canban?,F5QIqFEDv2k,0,0.6849859022724442,6
+3,2,Agile Scrum,What is the difference between scrum and canban?,kiI3IweyAeQ,0,0.39859732300703343,7
+3,2,Agile Scrum,What is the difference between scrum and canban?,_rhGaMSkeO4,1,0.28543551031697106,8
+3,2,Agile Scrum,What is the difference between scrum and canban?,rIaz-l1Kf8w,0,0.2191724822693924,9
+3,2,Agile Scrum,What is the difference between scrum and canban?,fHzLVtEiabk,0,0.065830257419517,10
+3,2,Agile Scrum,What is the difference between scrum and canban?,XlymUxm0FG0,0,-0.11284345879897864,11
+3,2,Agile Scrum,What is the difference between scrum and canban?,b7gWcCxXLEM,0,-0.20469669737331117,12
+3,2,Agile Scrum,What is the difference between scrum and canban?,8TzeyKl3Pv8,0,-0.5396528365708106,13
+3,2,Agile Scrum,What is the difference between scrum and canban?,xgDd9LeHyPQ,0,-0.8101158527315978,14
+3,2,Agile Scrum,What is the difference between scrum and canban?,GCP48FWfTps,0,-1.070295704395132,15
+3,2,Agile Scrum,What is the difference between scrum and canban?,tKFs2xQRRIE,0,-1.082909500344247,16
+3,2,Agile Scrum,What is the difference between scrum and canban?,r7ZIt5aicvc,0,-1.4075030785168612,17
+3,2,Agile Scrum,What is the difference between scrum and canban?,pxxmSLJj8FQ,1,-1.5418180256692793,18
+3,2,Agile Scrum,What is the difference between scrum and canban?,DRKwskZzZII,0,-1.7038004494253247,19
+3,2,Agile Scrum,What is the difference between scrum and canban?,LjNCRkOOULs,0,-1.837317081490997,20
+3,10,Learn LaTex,Register account on Overleaf,-IUsGHPzDWk,1,0.6581797495651573,1
+3,10,Learn LaTex,Register account on Overleaf,GMRrXKuwEB0,1,0.11810776691664705,2
+3,10,Learn LaTex,Register account on Overleaf,0r58gisOgGQ,1,-0.46283771932570256,3
+3,10,Learn LaTex,Register account on Overleaf,E-8WmY3nUko,1,-0.7820496833773917,4
+3,10,Learn LaTex,Register account on Overleaf,70yTcwSnlvA,1,-0.9348881502138453,5
+3,10,Learn LaTex,Register account on Overleaf,8aVy3ND_jK0,0,-1.304728006157051,6
+3,10,Learn LaTex,Register account on Overleaf,SHY2gWt-22U,1,-1.414089752729004,7
+3,10,Learn LaTex,Register account on Overleaf,pTJc5xculJ8,0,-1.9145149776468202,8
+3,10,Learn LaTex,Register account on Overleaf,CPr1aL7LRGc,0,-2.0704156271470895,9
+3,10,Learn LaTex,Register account on Overleaf,_PzDLFJHO3E,0,-2.218699739129426,10
+3,10,Learn LaTex,Register account on Overleaf,v4e551EHtCc,0,-2.484054589059835,11
+3,12,Learn LaTex,Tables in latex,sWfWQJ2nM68,1,1.1498121476417744,1
+3,12,Learn LaTex,Tables in latex,bSIAUkCD948,1,1.0536922325669578,2
+3,12,Learn LaTex,Tables in latex,-HvRvBjBAvg,0,0.19804467199227707,3
+3,12,Learn LaTex,Tables in latex,58X8_kplQYM,1,-0.9877742684222708,4
+3,12,Learn LaTex,Tables in latex,8nbTO6sgLI0,1,-1.0190876724601723,5
+3,12,Learn LaTex,Tables in latex,xyZtxfMsD38,1,-1.0841336711599643,6
+3,12,Learn LaTex,Tables in latex,6PioiGV6yro,1,-1.9530102467590698,7
+3,12,Learn LaTex,Tables in latex,qdCtXe3hxFA,1,-1.9558718346439323,8
+3,12,Learn LaTex,Tables in latex,QKqyM6Y33-E,1,-2.039002948847373,9
+3,12,Learn LaTex,Tables in latex,OdBeae68GU8,0,-2.056506169146629,10
+3,12,Learn LaTex,Tables in latex,2qLo8IZ2bZ8,0,-2.072905856591885,11
+3,12,Learn LaTex,Tables in latex,EZ-zQjbGIAk,0,-2.226193126071888,12
+3,12,Learn LaTex,Tables in latex,DQkSzHJoBKY,0,-2.553396089033719,13
+3,12,Learn LaTex,Tables in latex,Sfx0ZogEHC8,0,-2.6666213395726586,14
+3,12,Learn LaTex,Tables in latex,g5UImOxFAf4,0,-2.8060243525688753,15
+3,12,Learn LaTex,Tables in latex,0CfR_WKEc7E,0,-3.221920900074473,16
+3,16,Machine Learning,Hierarchical Clustering,uWf__KIKzPQ,1,1.7226723118735183,1
+3,16,Machine Learning,Hierarchical Clustering,EUQY3hL38cw,1,1.541463229918703,2
+3,16,Machine Learning,Hierarchical Clustering,8QCBl-xdeZI,0,0.99351062530154,3
+3,16,Machine Learning,Hierarchical Clustering,ijUMKMC4f9I,0,0.5285229397518766,4
+3,16,Machine Learning,Hierarchical Clustering,UxM6x3annr0,0,0.4740576730063734,5
+3,16,Machine Learning,Hierarchical Clustering,GPOUGpF-Sno,0,0.11782758518245176,6
+3,16,Machine Learning,Hierarchical Clustering,d1qAwe8hthM,1,0.09413453375890694,7
+3,16,Machine Learning,Hierarchical Clustering,esmzYhuFnds,0,-0.026801653119013925,8
+3,16,Machine Learning,Hierarchical Clustering,4b5d3muPQmA,0,-0.5509932475059065,9
+3,16,Machine Learning,Hierarchical Clustering,YH0r47m0kFM,0,-0.6209773629442477,10
+3,16,Machine Learning,Hierarchical Clustering,7xHsRkOdVwo,0,-0.6984649815616174,11
+3,16,Machine Learning,Hierarchical Clustering,jcdT_pVRqlE,0,-0.8695628337183046,12
+3,16,Machine Learning,Hierarchical Clustering,461Opp1TShk,0,-0.8794887503496647,13
+3,16,Machine Learning,Hierarchical Clustering,9U4h6pZw6f8,0,-1.3256848815564417,14
+3,16,Machine Learning,Hierarchical Clustering,3M1wUK2zCKY,0,-1.5965374974602482,15
+3,16,Machine Learning,Hierarchical Clustering,QXOkPvFM6NU,0,-1.9228072497714301,16
+3,16,Machine Learning,Hierarchical Clustering,0jPGHniVVNc,1,-2.179645106123941,17
+3,22,Machine Learning,Regularization,pJ5c_uLeg2A,1,0.7422434763652065,1
+3,22,Machine Learning,Regularization,bOIPwdWso_0,0,0.3770132743564779,2
+3,22,Machine Learning,Regularization,CgbbvozFgXo,0,-0.5730900618515892,3
+3,22,Machine Learning,Regularization,EehRcPo1M-Q,0,-0.6039380829331285,4
+3,22,Machine Learning,Regularization,QjOILAQ0EFg,0,-0.9520162647897402,5
+3,22,Machine Learning,Regularization,NyG-7nRpsW8,0,-1.1394729574886184,6
+3,22,Machine Learning,Regularization,OH4_Xsk8nfc,0,-1.2849539980487958,7
+3,22,Machine Learning,Regularization,6g0t3Phly2M,0,-1.4956719017160163,8
+3,22,Machine Learning,Regularization,Q81RR3yKn30,0,-1.5211004683914247,9
+3,22,Machine Learning,Regularization,2bx9Os2gPu4,0,-1.762466424863091,10
+3,22,Machine Learning,Regularization,U_CLHExy_Xk,0,-1.9129402526357595,11
+3,22,Machine Learning,Regularization,Xm2C_gTAl8c,0,-1.9483177177405633,12
+3,22,Machine Learning,Regularization,l9V5tlIWTvs,0,-2.4188553302328146,13
+3,22,Machine Learning,Regularization,NGf0voTMlcs,0,-2.4207537795965854,14
+3,22,Machine Learning,Regularization,VqKq78PVO9g,0,-2.452887741252924,15
+3,22,Machine Learning,Regularization,rPBFvvw2OM4,0,-2.4912330229332396,16
+3,22,Machine Learning,Regularization,I-VfYXzC5ro,0,-2.871844312488891,17
+3,22,Machine Learning,Regularization,7XvBwQeT9OI,1,-3.013086325078258,18
+3,23,Machine Learning,Resampling Method: Bootstrapping,uGsf3spCM3Y,0,0.9334325468372718,1
+3,23,Machine Learning,Resampling Method: Bootstrapping,Kho4VuKmQdE,0,0.8103858756620554,2
+3,23,Machine Learning,Resampling Method: Bootstrapping,ZCXg64l9R_4,0,0.7703789994984941,3
+3,23,Machine Learning,Resampling Method: Bootstrapping,gcPIyeqymOU,1,0.33355326435951443,4
+3,23,Machine Learning,Resampling Method: Bootstrapping,2-_xH4vMcwo,0,0.17730322453372477,5
+3,23,Machine Learning,Resampling Method: Bootstrapping,9IFcRTyhd5Y,0,-0.1302143611825143,6
+3,23,Machine Learning,Resampling Method: Bootstrapping,eq5YYdyrmU4,0,-0.3872521385368201,7
+3,23,Machine Learning,Resampling Method: Bootstrapping,A7VWgnYNV4Y,0,-0.5924964709746315,8
+3,23,Machine Learning,Resampling Method: Bootstrapping,O_Fj4q8lgmc,1,-0.6236927166502467,9
+3,23,Machine Learning,Resampling Method: Bootstrapping,tTZybQTE0dw,0,-0.6536518100004142,10
+3,23,Machine Learning,Resampling Method: Bootstrapping,0hNQx9nagq4,1,-0.6581583066669828,11
+3,23,Machine Learning,Resampling Method: Bootstrapping,fPjD_TFI66I,0,-0.660488855153952,12
+3,23,Machine Learning,Resampling Method: Bootstrapping,iPmNWjWoFIs,0,-0.9733352288603522,13
+3,23,Machine Learning,Resampling Method: Bootstrapping,STGGniMV0jg,0,-1.3727427550160345,14
+3,23,Machine Learning,Resampling Method: Bootstrapping,WAFTWyu-hn0,0,-1.392115133717892,15
+3,23,Machine Learning,Resampling Method: Bootstrapping,TUW43SbnwqI,0,-1.6459643404915907,16
+3,23,Machine Learning,Resampling Method: Bootstrapping,ThnJ7yUoy8o,0,-1.8756526885115665,17
+3,23,Machine Learning,Resampling Method: Bootstrapping,Xz0x-8-cgaQ,1,-1.9636815018299099,18
+3,23,Machine Learning,Resampling Method: Bootstrapping,p9XPclE7NtA,0,-2.3037806870448114,19
+3,33,Time Management,Setting SMART Goals,P7je39WweYk,0,1.1486969421045314,1
+3,33,Time Management,Setting SMART Goals,eChZd9TIbIg,1,0.5500712733014833,2
+3,33,Time Management,Setting SMART Goals,i0QfCZjASX8,1,0.17407237551033963,3
+3,33,Time Management,Setting SMART Goals,aVstw9HYl-o,0,0.05441144551449848,4
+3,33,Time Management,Setting SMART Goals,d6o5PyJM3bY,1,-0.349172487455967,5
+3,33,Time Management,Setting SMART Goals,OXA6gfzFA24,1,-0.45206424410987733,6
+3,33,Time Management,Setting SMART Goals,elJcG83m-qg,0,-0.6150328180390991,7
+3,33,Time Management,Setting SMART Goals,XpKvs-apvOs,1,-0.7001724231885583,8
+3,33,Time Management,Setting SMART Goals,L4N1q4RNi9I,0,-0.7395849653203032,9
+3,33,Time Management,Setting SMART Goals,Iyl_v-O_Cds,1,-0.8155779876220439,10
+3,33,Time Management,Setting SMART Goals,wGbmAH4mBPA,1,-0.8376075495510297,11
+3,33,Time Management,Setting SMART Goals,LQ5Uj1nryBc,1,-1.2126608861061325,12
+3,33,Time Management,Setting SMART Goals,U4IU-y9-J8Q,1,-1.2792631110806556,13
+3,33,Time Management,Setting SMART Goals,1-SvuFIQjK8,1,-1.7125804104323457,14
+3,33,Time Management,Setting SMART Goals,1DYM7Rq9GnY,0,-1.9034514724552596,15
+3,33,Time Management,Setting SMART Goals,PCRSVRD2EAk,1,-1.909196318263772,16
+3,33,Time Management,Setting SMART Goals,yA53yhiOe04,1,-2.0446170565091495,17
+3,33,Time Management,Setting SMART Goals,5WX9UEYZsR8,0,-2.8320657153963325,18
+3,38,Time Management,Time Management : Time Blocking Method,PPvxtFOqx2w,1,2.9739901671396978,1
+3,38,Time Management,Time Management : Time Blocking Method,S3jeQ6OVp_s,0,1.1875862231534104,2
+3,38,Time Management,Time Management : Time Blocking Method,FLxt4Sbpud4,1,0.9756372879648041,3
+3,38,Time Management,Time Management : Time Blocking Method,c8tgisFLqjo,0,0.7061532503944804,4
+3,38,Time Management,Time Management : Time Blocking Method,fWRF6BJ1OQk,0,0.20470869308811723,5
+3,38,Time Management,Time Management : Time Blocking Method,QzX9SG83U8k,0,-0.350901366169358,6
+3,38,Time Management,Time Management : Time Blocking Method,WdrNJSsfJs8,1,-0.5510084500086685,7
+3,38,Time Management,Time Management : Time Blocking Method,iONDebHX9qk,0,-0.8181288858794996,8
+3,38,Time Management,Time Management : Time Blocking Method,ni708vLVf_0,1,-0.852693031951935,9
+3,38,Time Management,Time Management : Time Blocking Method,XHRCTwvvGTU,0,-1.2111440543228613,10
+3,38,Time Management,Time Management : Time Blocking Method,fbAYK4KQrso,1,-1.328451222990305,11
+3,38,Time Management,Time Management : Time Blocking Method,6o2tm00Ar8A,0,-1.424283389330096,12
+3,38,Time Management,Time Management : Time Blocking Method,R5i8alK5hPo,0,-1.6790657034056424,13
+3,38,Time Management,Time Management : Time Blocking Method,X-I2mKcs49s,0,-2.1859579690477515,14
+3,38,Time Management,Time Management : Time Blocking Method,dOQpZlZuySE,0,-2.334300317741505,15
+3,38,Time Management,Time Management : Time Blocking Method,ggScDvx7RjM,1,-2.417017803999529,16
+3,38,Time Management,Time Management : Time Blocking Method,PPITG-6fR5s,0,-2.5656319448471434,17
+3,38,Time Management,Time Management : Time Blocking Method,ykNcnrNvpTI,1,-2.655671445962524,18
+3,38,Time Management,Time Management : Time Blocking Method,tpB3BMlNrno,0,-3.1023142667546066,19
+3,38,Time Management,Time Management : Time Blocking Method,shtp2hUR94c,0,-3.326438379822754,20
+3,39,Time Management,Time is a limited resource,l6bCAwx4Kus,0,0.6776357274712139,1
+3,39,Time Management,Time is a limited resource,-hJfcLZYRNY,1,0.512378594371111,2
+3,39,Time Management,Time is a limited resource,lXLhJaIbMf8,0,-0.4918703552187352,3
+3,39,Time Management,Time is a limited resource,9NoRlVt4bDs,1,-0.5529417706983101,4
+3,39,Time Management,Time is a limited resource,E8-YHqpCuMQ,0,-0.7542979340910997,5
+3,39,Time Management,Time is a limited resource,fOXBYZcZEdI,1,-0.8712228883551654,6
+3,39,Time Management,Time is a limited resource,-ltRXszXZl8,0,-0.9313971511771425,7
+3,39,Time Management,Time is a limited resource,NvJzM5RjIAU,0,-1.1701617247131717,8
+3,39,Time Management,Time is a limited resource,kT0NWliFA40,1,-1.3282187874549496,9
+3,39,Time Management,Time is a limited resource,E3IIeY_fH1c,0,-1.93310033632009,10
+3,39,Time Management,Time is a limited resource,zfKM5oOrNqA,1,-2.089077818095519,11
+3,39,Time Management,Time is a limited resource,IvN6kyMUe3Q,0,-2.1596326607821803,12
+3,39,Time Management,Time is a limited resource,SGVnKFWBpmw,1,-2.3869988915742053,13
+3,39,Time Management,Time is a limited resource,ja2sKjxCZOU,0,-2.401751108645981,14
+3,39,Time Management,Time is a limited resource,CifipPzK7ao,0,-2.603318823339199,15
+3,45,Python Programming,Functions in Python,NSbOtYzIQI0,1,1.2217377209748503,1
+3,45,Python Programming,Functions in Python,9Os0o3wzS_I,1,-0.32064252905090607,2
+3,45,Python Programming,Functions in Python,89cGQjB5R4M,1,-0.3392054121191075,3
+3,45,Python Programming,Functions in Python,aftw0WX4oCc,0,-0.34524901948284104,4
+3,45,Python Programming,Functions in Python,zvzjaqMBEso,0,-0.537112727372951,5
+3,45,Python Programming,Functions in Python,eezLhJ5oGYg,0,-0.8764641677351307,6
+3,45,Python Programming,Functions in Python,ZrNI0JvxUPw,0,-0.893423493142046,7
+3,45,Python Programming,Functions in Python,u-OmVr_fT4s,1,-1.61069063073573,8
+3,45,Python Programming,Functions in Python,-Bkupx9gX0o,1,-1.700817731211213,9
+3,45,Python Programming,Functions in Python,fz_BCnhEQYQ,1,-1.710237892258336,10
+3,45,Python Programming,Functions in Python,NE97ylAnrz4,1,-2.003434284031082,11
+3,45,Python Programming,Functions in Python,vg7Hwd9TANY,0,-2.1043113897505905,12
+3,45,Python Programming,Functions in Python,XjfvaFnJ4zk,1,-2.1937543340714005,13
+3,45,Python Programming,Functions in Python,n9aDBOycsCY,0,-2.860023370245665,14
+3,46,Python Programming,Introducing Python,DInMru2Eq6E,0,-0.06118098723663885,1
+3,46,Python Programming,Introducing Python,FbBXtqtRnWU,0,-0.1251337547707081,2
+3,46,Python Programming,Introducing Python,Z1Yd7upQsXY,0,-0.44140708508432674,3
+3,46,Python Programming,Introducing Python,hEgO047GxaQ,1,-0.4421174110518856,4
+3,46,Python Programming,Introducing Python,AmR-yNqzmAw,0,-0.620030750776705,5
+3,46,Python Programming,Introducing Python,mRMmlo_Uqcs,0,-0.7923910788560785,6
+3,46,Python Programming,Introducing Python,b093aqAZiPU,0,-1.2903251798467945,7
+3,46,Python Programming,Introducing Python,rfscVS0vtbw,0,-1.3021516198754512,8
+3,46,Python Programming,Introducing Python,eWRfhZUzrAc,0,-1.3233029378183558,9
+3,46,Python Programming,Introducing Python,kqtD5dpn9C8,0,-1.3721386617118634,10
+3,46,Python Programming,Introducing Python,_uQrJ0TkZlc,0,-1.4066384878448701,11
+3,46,Python Programming,Introducing Python,x7X9w_GIm1s,0,-1.536681404410796,12
+3,46,Python Programming,Introducing Python,bIjJVKmAz98,0,-1.6294063170753732,13
+3,46,Python Programming,Introducing Python,nLRL_NcnK-4,0,-1.8988536723845961,14
+3,46,Python Programming,Introducing Python,7XOhibxgBlQ,1,-2.1150620531151665,15
+3,46,Python Programming,Introducing Python,rwWCyXYwPhA,0,-2.374579188099965,16
+3,46,Python Programming,Introducing Python,Y8Tko2YC5hA,1,-2.4791786199509565,17
+4,1,Agile Scrum,What is a sprint?,MyIZZOYDYxM,0,2.320537069789106,1
+4,1,Agile Scrum,What is a sprint?,R7oXgtPOj74,0,0.34929125803902483,2
+4,1,Agile Scrum,What is a sprint?,llKE01BAVyM,1,0.23695308576149926,3
+4,1,Agile Scrum,What is a sprint?,7wGQU37fyiI,1,0.21412262215082092,4
+4,1,Agile Scrum,What is a sprint?,xVvVaIWTuck,0,-0.09272265906962983,5
+4,1,Agile Scrum,What is a sprint?,iJ_sl6J8PRg,0,-0.18987679361581858,6
+4,1,Agile Scrum,What is a sprint?,9TycLR0TqFA,0,-0.41081266904011704,7
+4,1,Agile Scrum,What is a sprint?,Utf4jNzlBBw,0,-0.4711483553660768,8
+4,1,Agile Scrum,What is a sprint?,de6qHLe37EQ,0,-0.8323269652659687,9
+4,1,Agile Scrum,What is a sprint?,8-nTVjkNz7c,0,-0.8984611607298043,10
+4,1,Agile Scrum,What is a sprint?,QLBT4-iN2yg,0,-0.9312129625246913,11
+4,1,Agile Scrum,What is a sprint?,7_xkH68A3QI,0,-1.0136281643349039,12
+4,1,Agile Scrum,What is a sprint?,-lofFJLdpsA,0,-1.2885400183470037,13
+4,1,Agile Scrum,What is a sprint?,uYHRRM9foMQ,0,-1.4296520526751237,14
+4,1,Agile Scrum,What is a sprint?,2qWKcfuueqo,0,-1.760512618179868,15
+4,1,Agile Scrum,What is a sprint?,Imy5l5d4L3c,0,-2.055667364243694,16
+4,1,Agile Scrum,What is a sprint?,Ct_uQg9jlp8,0,-2.3695642322733073,17
+4,1,Agile Scrum,What is a sprint?,SWDhGSZNF9M,0,-2.5194517559998717,18
+4,1,Agile Scrum,What is a sprint?,S0uk4rYuB_o,0,-3.1762969083687738,19
+4,1,Agile Scrum,What is a sprint?,pO6brLhGTBs,0,-3.2256059408524647,20
+4,11,Learn LaTex,"Section, paragraph in latex",A7HQdxl-9R4,1,0.6626372615373468,1
+4,11,Learn LaTex,"Section, paragraph in latex",mF0K85Zz5wM,1,0.5141078664292459,2
+4,11,Learn LaTex,"Section, paragraph in latex",UsQG9X8PJNE,1,0.36226531320327143,3
+4,11,Learn LaTex,"Section, paragraph in latex",Rd7Gpi7mBqg,0,0.32110133405252506,4
+4,11,Learn LaTex,"Section, paragraph in latex",mnRyWDk6blM,1,0.19622872064704105,5
+4,11,Learn LaTex,"Section, paragraph in latex",Gz29YEaixB4,1,-0.4716815803949879,6
+4,11,Learn LaTex,"Section, paragraph in latex",5zbxVkXqEBE,1,-0.7210818101221251,7
+4,11,Learn LaTex,"Section, paragraph in latex",MxpCj7fmwvs,0,-0.9810519120764735,8
+4,11,Learn LaTex,"Section, paragraph in latex",ozbkATdqZ3k,0,-1.3199416268239907,9
+4,11,Learn LaTex,"Section, paragraph in latex",KvrvPsRb-HE,0,-1.4734708412925537,10
+4,11,Learn LaTex,"Section, paragraph in latex",X6pbIeokl2A,0,-1.6329547573042311,11
+4,11,Learn LaTex,"Section, paragraph in latex",3Ja6WZoXW3U,1,-1.8187102305964153,12
+4,11,Learn LaTex,"Section, paragraph in latex",7B7ytLrMTa0,0,-3.3145951012987642,13
+4,11,Learn LaTex,"Section, paragraph in latex",mY2JquEjnNI,1,-3.484466877183831,14
+4,11,Learn LaTex,"Section, paragraph in latex",GmXM8ssErB4,0,-3.75798315447578,15
+4,13,Machine Learning,Cross Validation,sFO2ff-gTh0,1,1.2273707963141327,1
+4,13,Machine Learning,Cross Validation,fSytzGwwBVw,1,1.1427784188821177,2
+4,13,Machine Learning,Cross Validation,OwPQHmiJURI,0,0.9064344594282174,3
+4,13,Machine Learning,Cross Validation,6eWODQJrMKs,0,-0.4749106235966266,4
+4,13,Machine Learning,Cross Validation,CBHaInynRzU,0,-0.8479672331443671,5
+4,13,Machine Learning,Cross Validation,rPlBijVFw7k,1,-1.2408291163076948,6
+4,13,Machine Learning,Cross Validation,xE9cIcJf48A,0,-1.2996560840587055,7
+4,13,Machine Learning,Cross Validation,TIgfjmp-4BA,1,-1.560896162262104,8
+4,13,Machine Learning,Cross Validation,wjILv3-UGM8,1,-1.7251544992971437,9
+4,13,Machine Learning,Cross Validation,-8s9KuNo5SA,0,-1.739563558366966,10
+4,13,Machine Learning,Cross Validation,hoNpvry0370,1,-1.9062991897671164,11
+4,13,Machine Learning,Cross Validation,a86WxNgMv7E,1,-1.91129544076707,12
+4,13,Machine Learning,Cross Validation,PF2wLKv2lsI,1,-2.1509198663807245,13
+4,13,Machine Learning,Cross Validation,yBqf9XCpz8o,0,-2.948101490772923,14
+4,13,Machine Learning,Cross Validation,gJo0uNL-5Qw,0,-3.02486504889521,15
+4,13,Machine Learning,Cross Validation,rjbkWSTjHzM,0,-3.2653609106877632,16
+4,13,Machine Learning,Cross Validation,TjO0ptxnJOY,0,-3.884852978330662,17
+4,15,Machine Learning,Gradient Descent,i62czvwDlsw,0,3.2422293303290246,1
+4,15,Machine Learning,Gradient Descent,qg4PchTECck,0,1.663721532891417,2
+4,15,Machine Learning,Gradient Descent,31w-xQX0Z_8,1,0.8189875152523611,3
+4,15,Machine Learning,Gradient Descent,jwStsp8JUPU,0,0.7280513971212158,4
+4,15,Machine Learning,Gradient Descent,k8fTYJPd3_I,0,0.4805858920148597,5
+4,15,Machine Learning,Gradient Descent,UmathvAKj80,0,-0.06264407979970416,6
+4,15,Machine Learning,Gradient Descent,fXQXE96r4AY,1,-0.31348831290311746,7
+4,15,Machine Learning,Gradient Descent,sDv4f4s2SB8,1,-0.5365072733262005,8
+4,15,Machine Learning,Gradient Descent,odlgtjXduVg,0,-0.7281616056480144,9
+4,15,Machine Learning,Gradient Descent,Souzjv6WfrY,0,-0.7648029951474533,10
+4,15,Machine Learning,Gradient Descent,4b4MUYve_U8,0,-1.0102658905553321,11
+4,15,Machine Learning,Gradient Descent,Gbz8RljxIHo,1,-1.2036509779458207,12
+4,15,Machine Learning,Gradient Descent,vMh0zPT0tLI,0,-1.2111982590969512,13
+4,15,Machine Learning,Gradient Descent,IHZwWFHWa-w,0,-1.6357927453684475,14
+4,15,Machine Learning,Gradient Descent,gsfbWn4Gy5Q,0,-1.7092183759417419,15
+4,15,Machine Learning,Gradient Descent,vsWrXfO3wWw,0,-1.9244311488982648,16
+4,15,Machine Learning,Gradient Descent,AeRwohPuUHQ,0,-2.0685100920927892,17
+4,15,Machine Learning,Gradient Descent,1j4bERmqmOU,0,-2.2273745282178443,18
+4,18,Machine Learning,Linear Regression,GhrxgbQnEEU,1,0.3000851401358766,1
+4,18,Machine Learning,Linear Regression,zPG4NjIkCjc,0,0.13549844389069354,2
+4,18,Machine Learning,Linear Regression,VmbA0pi2cRQ,0,-0.2718010484246167,3
+4,18,Machine Learning,Linear Regression,29rjWClT_3U,0,-0.4004704717302088,4
+4,18,Machine Learning,Linear Regression,WWqE7YHR4Jc,0,-0.6370227307485714,5
+4,18,Machine Learning,Linear Regression,owI7zxCqNY0,1,-0.6389634876688364,6
+4,18,Machine Learning,Linear Regression,ZkjP5RJLQF4,0,-0.8530353917358889,7
+4,18,Machine Learning,Linear Regression,CtsRRUddV2s,0,-0.8692587302871094,8
+4,18,Machine Learning,Linear Regression,P8hT5nDai6A,0,-1.4574000200184605,9
+4,18,Machine Learning,Linear Regression,4b4MUYve_U8,0,-1.5118749500239494,10
+4,18,Machine Learning,Linear Regression,7ArmBVF2dCs,0,-1.664939680447641,11
+4,18,Machine Learning,Linear Regression,qxo8p8PtFeA,0,-1.744545414938951,12
+4,18,Machine Learning,Linear Regression,0m-rs2M7K-Y,0,-1.7458614517233266,13
+4,18,Machine Learning,Linear Regression,EDPCsD6BzWE,0,-1.9205722557663925,14
+4,18,Machine Learning,Linear Regression,NUXdtN1W1FE,0,-1.9277320595029153,15
+4,18,Machine Learning,Linear Regression,eYTumjgE2IY,1,-2.3141028409829523,16
+4,18,Machine Learning,Linear Regression,my3lsV-VQjs,0,-2.581084040175421,17
+4,18,Machine Learning,Linear Regression,FLJ0yYetywE,0,-2.865739942864528,18
+4,25,Prompt Engineering,Chain of Thought Prompting,IryABBLnFH4,1,1.4062197231685953,1
+4,25,Prompt Engineering,Chain of Thought Prompting,R_Nk2zC_L64,0,0.7754225849721467,2
+4,25,Prompt Engineering,Chain of Thought Prompting,uBjzYjCqo9U,1,0.7461303682946809,3
+4,25,Prompt Engineering,Chain of Thought Prompting,8FNyLapsvtQ,0,0.5105551974210782,4
+4,25,Prompt Engineering,Chain of Thought Prompting,MKF5LWgEXow,0,0.41929081660076584,5
+4,25,Prompt Engineering,Chain of Thought Prompting,sYKU9zC5RKs,1,-0.052508759641065855,6
+4,25,Prompt Engineering,Chain of Thought Prompting,Fp-ue4UCE3s,1,-0.30818001234359627,7
+4,25,Prompt Engineering,Chain of Thought Prompting,xY42vbH_zCw,0,-0.3503840900095597,8
+4,25,Prompt Engineering,Chain of Thought Prompting,5-Fv_ZoAwrE,1,-0.40918166313277504,9
+4,25,Prompt Engineering,Chain of Thought Prompting,POL_l0iACj0,1,-0.7669188246215468,10
+4,25,Prompt Engineering,Chain of Thought Prompting,F6cp8ML1Hvo,1,-0.9410742830927646,11
+4,25,Prompt Engineering,Chain of Thought Prompting,b210W3JWOxw,1,-1.0946777869859685,12
+4,25,Prompt Engineering,Chain of Thought Prompting,PFK5g_kxhVM,0,-1.135680391908571,13
+4,25,Prompt Engineering,Chain of Thought Prompting,NBIRzSGHFro,1,-1.1870099044796854,14
+4,25,Prompt Engineering,Chain of Thought Prompting,2lnW1PSB2_g,0,-1.215623905504423,15
+4,25,Prompt Engineering,Chain of Thought Prompting,Kar2qfLDQ2c,1,-1.3613707105955215,16
+4,25,Prompt Engineering,Chain of Thought Prompting,Eug2clsLtFs,0,-1.841103515760954,17
+4,25,Prompt Engineering,Chain of Thought Prompting,1c9iyoVIwDs,1,-2.4529921757564503,18
+4,25,Prompt Engineering,Chain of Thought Prompting,j320H2LFx-U,0,-2.8947031722685743,19
+4,25,Prompt Engineering,Chain of Thought Prompting,ut5kp56wW_4,0,-2.966640711367321,20
+4,32,Time Management,Parkinson’s Law,tlddeUri3GM,0,1.4188477272738362,1
+4,32,Time Management,Parkinson’s Law,aaPYjFIei7w,0,0.5898198028411314,2
+4,32,Time Management,Parkinson’s Law,oN_ZNdvxyzc,0,0.2619446310217872,3
+4,32,Time Management,Parkinson’s Law,9UriNRusrzc,1,-0.055143425709841015,4
+4,32,Time Management,Parkinson’s Law,NDi3_vN3wa0,0,-0.08156714444183272,5
+4,32,Time Management,Parkinson’s Law,WcxwlrTQoqo,1,-0.4706914387683196,6
+4,32,Time Management,Parkinson’s Law,nnIimOTcsAs,0,-0.6550000542772157,7
+4,32,Time Management,Parkinson’s Law,XjV4Eunrabk,0,-0.7884002221180113,8
+4,32,Time Management,Parkinson’s Law,Gr30Cz6FBYw,1,-0.838025760428387,9
+4,32,Time Management,Parkinson’s Law,DG6Whlus4-Y,0,-0.8941195229998838,10
+4,32,Time Management,Parkinson’s Law,sWjjfrpQc7s,0,-1.0671841775762954,11
+4,32,Time Management,Parkinson’s Law,o8kIkXtcbTs,1,-1.1645448110530847,12
+4,32,Time Management,Parkinson’s Law,xUXzBNzhfAc,0,-1.6447916847579853,13
+4,32,Time Management,Parkinson’s Law,FXKxm5CmtAM,0,-1.6924186445901908,14
+4,32,Time Management,Parkinson’s Law,W4oH0btcCYo,1,-1.7981300717891497,15
+4,32,Time Management,Parkinson’s Law,pkOzDactid4,0,-1.972481828109008,16
+4,32,Time Management,Parkinson’s Law,Li3xm4jeLL0,0,-2.0122263690928808,17
+4,32,Time Management,Parkinson’s Law,-L4Ak-ORIcg,1,-2.260410150181054,18
+4,32,Time Management,Parkinson’s Law,tcCCwmnaibY,0,-3.3640125340991274,19
+4,41,Python Programming,Comments in Python,ZgAcB8HiQmo,1,0.7331492801588668,1
+4,41,Python Programming,Comments in Python,QZ6Ml_CA9PQ,1,-0.016569192425099355,2
+4,41,Python Programming,Comments in Python,rhF1x2lnRQA,1,-0.5808916370475411,3
+4,41,Python Programming,Comments in Python,ECxZtt6n90E,1,-1.316395961027041,4
+4,41,Python Programming,Comments in Python,J8K-v67o5vE,1,-1.7267290943657119,5
+4,41,Python Programming,Comments in Python,4RBgQnYDK9Y,1,-1.874370355608761,6
+4,41,Python Programming,Comments in Python,t3AlGnGs5ZQ,0,-2.0373020738292986,7
+4,41,Python Programming,Comments in Python,0NO3MJkxm2g,0,-2.1178326065185757,8
+4,41,Python Programming,Comments in Python,_wUDkJoY7iE,0,-2.3595273950383557,9
+4,48,Python Programming,Numeric Data Types in Python,gYVG1khCbp0,1,1.3455185950988242,1
+4,48,Python Programming,Numeric Data Types in Python,ewX-cHfZmI4,1,1.2957503117936333,2
+4,48,Python Programming,Numeric Data Types in Python,jwTP61IsxjU,0,1.2457282563589451,3
+4,48,Python Programming,Numeric Data Types in Python,bGg5tYIv5iY,0,1.0762396403402665,4
+4,48,Python Programming,Numeric Data Types in Python,A70nsgjwhKQ,1,0.7222225922863107,5
+4,48,Python Programming,Numeric Data Types in Python,VfZpTuOr0FM,0,0.6476044199047877,6
+4,48,Python Programming,Numeric Data Types in Python,VrC04Gag9SI,1,0.6166873484797157,7
+4,48,Python Programming,Numeric Data Types in Python,afswNWZxLfk,1,0.5526769783876176,8
+4,48,Python Programming,Numeric Data Types in Python,aXq4Rnj5vJs,0,0.49031810648677887,9
+4,48,Python Programming,Numeric Data Types in Python,VwPNQFE7RQY,1,-0.08181088856807053,10
+4,48,Python Programming,Numeric Data Types in Python,LqpJAEQQLK0,0,-0.253795647017472,11
+4,48,Python Programming,Numeric Data Types in Python,MXwIkjU79D8,1,-0.44606420339206027,12
+4,48,Python Programming,Numeric Data Types in Python,khKv-8q7YmY,0,-0.7499387522100727,13
+4,48,Python Programming,Numeric Data Types in Python,5yhn0MFLcu8,0,-0.7710115632192162,14
+4,48,Python Programming,Numeric Data Types in Python,w_jm4xfXvuE,0,-2.3770822195383756,15
+4,51,stress management and mental health,Body's reaction to Stress,5u0z7-BJec0,1,1.9016146191767005,1
+4,51,stress management and mental health,Body's reaction to Stress,mtRrxNTnyh8,0,1.7714701015512253,2
+4,51,stress management and mental health,Body's reaction to Stress,0pCpJLfp7LU,1,1.7627769136955798,3
+4,51,stress management and mental health,Body's reaction to Stress,a4opDJOCEKA,1,1.3095977855168193,4
+4,51,stress management and mental health,Body's reaction to Stress,FzFXObAqUtY,1,1.2795930795225783,5
+4,51,stress management and mental health,Body's reaction to Stress,wr4N-SdekqY,0,1.0985256057161854,6
+4,51,stress management and mental health,Body's reaction to Stress,Mh4E3xiNGe4,0,0.37268923386706904,7
+4,51,stress management and mental health,Body's reaction to Stress,29UFfV_DtsM,1,-0.05070299368602596,8
+4,51,stress management and mental health,Body's reaction to Stress,vh7sInNB8-0,0,-0.24865254540244602,9
+4,51,stress management and mental health,Body's reaction to Stress,CZTc8_FwHGM,0,-0.5498219613405586,10
+4,51,stress management and mental health,Body's reaction to Stress,uw1qnYzh0nQ,1,-0.7495956125960519,11
+4,51,stress management and mental health,Body's reaction to Stress,v-t1Z5-oPtU,0,-0.8882565483467307,12
+4,51,stress management and mental health,Body's reaction to Stress,dErTZ-zj1dQ,1,-0.895958647548167,13
+4,51,stress management and mental health,Body's reaction to Stress,T5ScIqPnqf8,1,-1.3127778895337838,14
+4,51,stress management and mental health,Body's reaction to Stress,WuyPuH9ojCE,1,-1.6406660815963665,15
+4,51,stress management and mental health,Body's reaction to Stress,0Thlgt0JFuM,0,-1.717564770734497,16
+4,55,First Aid Training,Techniques for controlling bleeding,7wdAzbTy3tk,0,1.2494101149753027,1
+4,55,First Aid Training,Techniques for controlling bleeding,eBINwvHFTnw,1,0.8523262724032526,2
+4,55,First Aid Training,Techniques for controlling bleeding,jYtJS1PtNq0,0,0.5315638960946807,3
+4,55,First Aid Training,Techniques for controlling bleeding,xms1_nE9H9w,1,0.3085426373042691,4
+4,55,First Aid Training,Techniques for controlling bleeding,mOR-YMQF6ts,0,0.04148602265708791,5
+4,55,First Aid Training,Techniques for controlling bleeding,8sEijZkfUHI,1,0.02721178295083263,6
+4,55,First Aid Training,Techniques for controlling bleeding,a6ZaBpSxZx4,0,-0.3541281647217885,7
+4,55,First Aid Training,Techniques for controlling bleeding,8pTaqY40-Rs,1,-0.7639839890524642,8
+4,55,First Aid Training,Techniques for controlling bleeding,wA4ps2Bw1e0,1,-1.0449604930759648,9
+4,55,First Aid Training,Techniques for controlling bleeding,5GVYiD0WzaE,1,-1.4912983958843686,10
+4,55,First Aid Training,Techniques for controlling bleeding,Y09QK0bqghQ,0,-1.5208679941221541,11
+4,55,First Aid Training,Techniques for controlling bleeding,-nTRkxcazik,0,-1.5575878489469808,12
+4,55,First Aid Training,Techniques for controlling bleeding,1g7KPzklu7Y,1,-1.9772781453085526,13
+4,55,First Aid Training,Techniques for controlling bleeding,de5g1OqLlJo,0,-2.3538332140502587,14
+4,55,First Aid Training,Techniques for controlling bleeding,z5ziRizHjSA,1,-2.4275089079347216,15
+4,55,First Aid Training,Techniques for controlling bleeding,XYW2dWHQdoM,1,-2.54372480223394,16
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",HL9J_I9-wwg,1,2.6716940490452816,1
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",BezVvDF6W6w,1,0.2665891897810766,2
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",odNlE193ntY,0,-0.2109405363034264,3
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",Jp0lPj2-DQA,1,-0.4277409266669926,4
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",JuD0j5ey5YQ,0,-0.6119363463403185,5
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",t1H3USDZbjo,0,-0.6295072904680998,6
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",qVduH8PuR2E,0,-1.0359864773244505,7
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",RP5z8DHpcnI,0,-1.0683082924796024,8
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",d4UJP_YOXEA,0,-1.4747648006215024,9
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",azQhiY6ZDHE,0,-1.6705929594075388,10
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",f34r_UUa1Mo,1,-1.9213517761201069,11
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",djvVGdaK1LU,0,-1.953852909921685,12
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",3jpNNlg-iMw,0,-2.3457939624676234,13
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",dPcqUGV9j8c,0,-2.4653477391060523,14
+5,8,Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",fnsj1Ry0LDA,0,-2.9284263004621858,15
+5,17,Machine Learning,K-Means Clustering Algorithm,R2e3Ls9H_fc,0,2.7932835694517055,1
+5,17,Machine Learning,K-Means Clustering Algorithm,z2yncM2HE6M,0,2.0446057331651137,2
+5,17,Machine Learning,K-Means Clustering Algorithm,AWKCCK5YHsE,0,1.9279265854945995,3
+5,17,Machine Learning,K-Means Clustering Algorithm,AYcf-YEF09Y,0,1.6349831125095464,4
+5,17,Machine Learning,K-Means Clustering Algorithm,KzJORp8bgqs,0,0.5418484131465406,5
+5,17,Machine Learning,K-Means Clustering Algorithm,iNlZ3IU5Ffw,0,0.34999198458322794,6
+5,17,Machine Learning,K-Means Clustering Algorithm,Xvwt7y2jf5E,0,0.1090761921728361,7
+5,17,Machine Learning,K-Means Clustering Algorithm,4b5d3muPQmA,1,-0.17956623184298792,8
+5,17,Machine Learning,K-Means Clustering Algorithm,InYYArT_FMc,0,-0.6773933083400222,9
+5,17,Machine Learning,K-Means Clustering Algorithm,5FpsGnkbEpM,0,-1.1869981767385942,10
+5,17,Machine Learning,K-Means Clustering Algorithm,yR7k19YBqiw,0,-1.286067258332759,11
+5,17,Machine Learning,K-Means Clustering Algorithm,5w5iUbTlpMQ,0,-1.475863142040467,12
+5,17,Machine Learning,K-Means Clustering Algorithm,_aWzGGNrcic,1,-1.5396865732742187,13
+5,17,Machine Learning,K-Means Clustering Algorithm,EItlUEPCIzM,0,-1.9120798009129782,14
+5,17,Machine Learning,K-Means Clustering Algorithm,1XqG0kaJVHY,0,-2.0040790366860506,15
+5,17,Machine Learning,K-Means Clustering Algorithm,QXOkPvFM6NU,0,-2.374766798678163,16
+5,17,Machine Learning,K-Means Clustering Algorithm,esmzYhuFnds,0,-2.918892605983757,17
+5,17,Machine Learning,K-Means Clustering Algorithm,5shTLzwAdEc,0,-3.4810796988840043,18
+5,21,Machine Learning,Regression vs Classification,E3jaFfP5BAg,1,1.9728270178515892,1
+5,21,Machine Learning,Regression vs Classification,1NBwM5tavTk,1,1.7230495061526658,2
+5,21,Machine Learning,Regression vs Classification,yN7ypxC7838,0,1.4764907664727136,3
+5,21,Machine Learning,Regression vs Classification,xYJEM2C0G5Q,1,1.4292251850744175,4
+5,21,Machine Learning,Regression vs Classification,9rRLo4nFc3A,1,0.08496732333449139,5
+5,21,Machine Learning,Regression vs Classification,CtsRRUddV2s,0,-0.04448166646340213,6
+5,21,Machine Learning,Regression vs Classification,b4bWm4W7yHE,1,-0.3938779316109718,7
+5,21,Machine Learning,Regression vs Classification,V8fS0T_ktn4,0,-0.44754250035988363,8
+5,21,Machine Learning,Regression vs Classification,_QsAVt3jkrU,1,-0.5466586650994235,9
+5,21,Machine Learning,Regression vs Classification,i04Pfrb71vk,1,-0.6547061114619306,10
+5,21,Machine Learning,Regression vs Classification,xNK1yT1vy6M,1,-0.6688990426687189,11
+5,21,Machine Learning,Regression vs Classification,G_0W912qmGc,0,-1.0668449667769537,12
+5,21,Machine Learning,Regression vs Classification,yIYKR4sgzI8,0,-1.2735873585135855,13
+5,21,Machine Learning,Regression vs Classification,06en5XqdPkI,0,-2.3227684135870144,14
+5,21,Machine Learning,Regression vs Classification,TjO0ptxnJOY,0,-3.0044244052682636,15
+5,27,Prompt Engineering,Prompt Elements,zS6JtmVRpo8,0,1.716721206435246,1
+5,27,Prompt Engineering,Prompt Elements,OB2y9nbaous,0,1.5612330677589437,2
+5,27,Prompt Engineering,Prompt Elements,VwCFShiZdC0,0,1.3539156947257134,3
+5,27,Prompt Engineering,Prompt Elements,kgBZhJnh-vk,1,1.2244199448949782,4
+5,27,Prompt Engineering,Prompt Elements,MyZb36EtR_8,1,0.5458525973098804,5
+5,27,Prompt Engineering,Prompt Elements,WdbiopZ1SM8,1,0.38656377853123286,6
+5,27,Prompt Engineering,Prompt Elements,kKZdscwk-Ws,0,0.21429416861830775,7
+5,27,Prompt Engineering,Prompt Elements,xv1z4EnBuGk,0,-0.25698072919603965,8
+5,27,Prompt Engineering,Prompt Elements,RcFYN8kqS9U,1,-0.6541861134274727,9
+5,27,Prompt Engineering,Prompt Elements,k1XTyVU0r0o,0,-0.8298410208230732,10
+5,27,Prompt Engineering,Prompt Elements,aOm75o2Z5-o,0,-0.9023517742530076,11
+5,27,Prompt Engineering,Prompt Elements,pmzZF2EnKaA,0,-1.470513025760694,12
+5,27,Prompt Engineering,Prompt Elements,jC4v5AS4RIM,1,-1.9784253518185837,13
+5,27,Prompt Engineering,Prompt Elements,Qxbwh6fL82Y,1,-2.206938359954758,14
+5,27,Prompt Engineering,Prompt Elements,MWVELgLlGgk,0,-2.5849554939910226,15
+5,27,Prompt Engineering,Prompt Elements,N2Pbed0Q89U,0,-2.6245269196248855,16
+5,27,Prompt Engineering,Prompt Elements,U3FVblxLj8w,0,-3.16895156714067,17
+5,27,Prompt Engineering,Prompt Elements,Hv6mfWK6FrA,0,-3.1916075358508227,18
+5,27,Prompt Engineering,Prompt Elements,9m-S8_Pulfg,1,-3.2954172587571953,19
+5,27,Prompt Engineering,Prompt Elements,dRwIDsgOeqA,0,-3.5606467738094643,20
+5,29,Prompt Engineering,System Prompts in LLM,yu27PWzJI_Y,0,-0.3271060535400346,1
+5,29,Prompt Engineering,System Prompts in LLM,OuB4d4WLaWM,0,-1.3911378934739485,2
+5,29,Prompt Engineering,System Prompts in LLM,zjkBMFhNj_g,0,-1.580960410240577,3
+5,29,Prompt Engineering,System Prompts in LLM,_ZvnD73m40o,0,-1.640727108646682,4
+5,29,Prompt Engineering,System Prompts in LLM,VbNPZ1n6_vY,0,-1.8292944652846956,5
+5,29,Prompt Engineering,System Prompts in LLM,t2bSApmPzU4,0,-1.9596876734204973,6
+5,29,Prompt Engineering,System Prompts in LLM,zizonToFXDs,0,-2.012904160935436,7
+5,29,Prompt Engineering,System Prompts in LLM,pmzZF2EnKaA,0,-2.0700479345211837,8
+5,29,Prompt Engineering,System Prompts in LLM,1Hk5jvHlCzw,0,-2.138874680788734,9
+5,29,Prompt Engineering,System Prompts in LLM,k4Ejc3bLQiU,0,-2.4410635687613382,10
+5,29,Prompt Engineering,System Prompts in LLM,67_aMPDk2zw,0,-2.5943626057769507,11
+5,29,Prompt Engineering,System Prompts in LLM,zNACfPuaqaI,1,-2.6248973247884044,12
+5,29,Prompt Engineering,System Prompts in LLM,ahnGLM-RC1Y,0,-2.747927050384571,13
+5,29,Prompt Engineering,System Prompts in LLM,hd7l9F3n4ZM,0,-2.7746589154408996,14
+5,29,Prompt Engineering,System Prompts in LLM,XvCq4nPqE0Y,1,-2.8562456651788755,15
+5,29,Prompt Engineering,System Prompts in LLM,j320H2LFx-U,0,-2.9769818101320094,16
+5,29,Prompt Engineering,System Prompts in LLM,Uz_DeqGhbjs,0,-3.0617252551334455,17
+5,29,Prompt Engineering,System Prompts in LLM,aOm75o2Z5-o,0,-3.187321248189478,18
+5,29,Prompt Engineering,System Prompts in LLM,RflBcK0oDH0,0,-3.896622812692934,19
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",-YPCyoPHSOU,1,1.3547057654149497,1
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",ezogFgC7MQc,1,0.8718722180568035,2
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",8FNyLapsvtQ,1,0.6439696418931005,3
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",J3bfv711aGk,1,0.25269349986583606,4
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",T-w_5T-j-dA,1,0.06561995654260684,5
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",S8xdCCucFWE,0,0.05874174553894965,6
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",E6X1Ufhxtf0,1,-0.38259301584749866,7
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",pjcl-hjnpfA,1,-0.44127818305863287,8
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",EjAAcFpB4jw,1,-0.6951670389027077,9
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",Tirc8Ygwu98,1,-0.8225209377876836,10
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",_ZvnD73m40o,0,-0.8757977440012532,11
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",dkfy5QuiKSo,1,-1.005123552071375,12
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",fUlDhu-DMW4,1,-1.1187346774529472,13
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",hE7eGew4eeg,0,-1.402130558432741,14
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",VqPmrYFvKf8,0,-1.4184780250120668,15
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",v2gD8BHOaX4,1,-1.8453677780943212,16
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",sW5xoicq5TY,1,-2.4338166396575165,17
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",PH_eb1udpew,0,-3.201402728366586,18
+5,31,Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",SNxe2kwgPi4,0,-3.7847610469894786,19
+5,40,Python Programming,Arithmetics in Python,ita82szjz-A,0,1.0160492420176452,1
+5,40,Python Programming,Arithmetics in Python,rEHd-ziRzNM,0,0.7474282594325131,2
+5,40,Python Programming,Arithmetics in Python,Aj8FQRIHJSc,0,0.5975180027841159,3
+5,40,Python Programming,Arithmetics in Python,kvVPeBBZdtM,1,-0.3346598999114604,4
+5,40,Python Programming,Arithmetics in Python,v5MR5JnKcZI,0,-0.403408000809961,5
+5,40,Python Programming,Arithmetics in Python,cYoi5CRPXYM,0,-0.5882240084378668,6
+5,40,Python Programming,Arithmetics in Python,8S4lC59_gQw,0,-0.6875852135073205,7
+5,40,Python Programming,Arithmetics in Python,Wd2ncaovbmI,0,-0.8223198988528783,8
+5,40,Python Programming,Arithmetics in Python,R83OfbQeB7M,0,-1.2865013538484995,9
+5,40,Python Programming,Arithmetics in Python,GEMZpw7ug-k,0,-1.3420606089583837,10
+5,40,Python Programming,Arithmetics in Python,oKSn-yOrXgU,0,-1.7078833739401473,11
+5,40,Python Programming,Arithmetics in Python,6X6pj92PQiw,0,-2.1628081134090364,12
+5,40,Python Programming,Arithmetics in Python,78SVU6B9J9U,0,-2.352592642265816,13
+5,40,Python Programming,Arithmetics in Python,jc7TBgMS_kw,0,-2.7452205899249864,14
+5,40,Python Programming,Arithmetics in Python,7cBNRSxzJrc,0,-2.7931818591941253,15
+5,40,Python Programming,Arithmetics in Python,Y6YTnkZ10qw,0,-2.8246482820263576,16
+5,47,Python Programming,Lists in Python,zEyEC34MY1A,0,0.3030058710568384,1
+5,47,Python Programming,Lists in Python,f2RATcdPcrE,0,-0.1347878076275851,2
+5,47,Python Programming,Lists in Python,ohCDWZgNIU0,1,-0.15291457445687692,3
+5,47,Python Programming,Lists in Python,9OeznAkyQz4,0,-0.3121861691728566,4
+5,47,Python Programming,Lists in Python,tw7ror9x32s,0,-0.45754657815717464,5
+5,47,Python Programming,Lists in Python,gOMW_n2-2Mw,0,-0.7447151683232668,6
+5,47,Python Programming,Lists in Python,Eaz5e6M8tL4,1,-0.7780678688833289,7
+5,47,Python Programming,Lists in Python,fXRxHrDhQuI,0,-0.8226141936637666,8
+5,47,Python Programming,Lists in Python,SNq4C988FjU,0,-0.8360699044051821,9
+5,47,Python Programming,Lists in Python,W8KRzm-HUcc,0,-0.9562026175905627,10
+5,47,Python Programming,Lists in Python,l8mWvDUwOt4,0,-1.1662722839650896,11
+5,47,Python Programming,Lists in Python,SfX8IIxoJwQ,0,-1.2261439712457445,12
+5,47,Python Programming,Lists in Python,lFzHFUvGL7I,1,-1.3415928476925132,13
+5,47,Python Programming,Lists in Python,rmaaKvh94Vs,0,-1.5658487345619154,14
+5,47,Python Programming,Lists in Python,0yySumZTxJ0,0,-1.993701972381866,15
+5,47,Python Programming,Lists in Python,ajrtAuDg3yw,0,-2.2587597254903375,16
+5,47,Python Programming,Lists in Python,1tnFQDo05hQ,1,-2.5839656203383243,17
+5,47,Python Programming,Lists in Python,KkyLt1msoMc,0,-3.4692971383629696,18
+5,47,Python Programming,Lists in Python,1KLgcBcWCsE,0,-3.623690457920941,19
+5,53,stress management and mental health,Stress vs Stressors,hRgAA8IH834,0,0.7093829713310615,1
+5,53,stress management and mental health,Stress vs Stressors,G2jSKb6zFos,0,0.5123047859232103,2
+5,53,stress management and mental health,Stress vs Stressors,9NnVRHs3E-w,0,0.4527436705343856,3
+5,53,stress management and mental health,Stress vs Stressors,5xVSOqfYsBg,1,0.09979757882687326,4
+5,53,stress management and mental health,Stress vs Stressors,prRX1qRiIFc,0,0.07205938073029643,5
+5,53,stress management and mental health,Stress vs Stressors,tPStCT5ldBI,1,0.03970491499792455,6
+5,53,stress management and mental health,Stress vs Stressors,arKW5EtiijY,1,-0.2000527218036183,7
+5,53,stress management and mental health,Stress vs Stressors,mqIdhSoWXxE,0,-0.2577143537051095,8
+5,53,stress management and mental health,Stress vs Stressors,8-MHK6YRiUI,0,-0.32088694184759187,9
+5,53,stress management and mental health,Stress vs Stressors,jtDRDcAvD70,1,-0.94275294093734,10
+5,53,stress management and mental health,Stress vs Stressors,HxdH2IWVKJw,0,-0.9553385115066684,11
+5,53,stress management and mental health,Stress vs Stressors,7sDuJW6RV2k,0,-0.9953289278321028,12
+5,53,stress management and mental health,Stress vs Stressors,s17UP_Ia4pQ,0,-1.2496390584977686,13
+5,53,stress management and mental health,Stress vs Stressors,t39pAFp-QqY,0,-2.103734289359958,14
+5,53,stress management and mental health,Stress vs Stressors,naeC0WDtRpc,0,-2.5690920458921185,15
+5,53,stress management and mental health,Stress vs Stressors,PwLCTt0GiM0,0,-3.0910438698028107,16
+5,53,stress management and mental health,Stress vs Stressors,DM8ioviLA_c,1,-3.0934097004080083,17
+5,54,First Aid Training,First aid: Burn treatment techniques,v2mY1h0BdTw,0,2.2171839253153327,1
+5,54,First Aid Training,First aid: Burn treatment techniques,onAVwF7nCjc,0,0.204598766593315,2
+5,54,First Aid Training,First aid: Burn treatment techniques,z_5tuB1YMK0,0,0.036542649513903146,3
+5,54,First Aid Training,First aid: Burn treatment techniques,JwlSXhSg69A,1,-0.11459267711095246,4
+5,54,First Aid Training,First aid: Burn treatment techniques,XGnLkUty69g,1,-0.1731562696227172,5
+5,54,First Aid Training,First aid: Burn treatment techniques,B51VgoEZcDs,0,-0.2841778122029885,6
+5,54,First Aid Training,First aid: Burn treatment techniques,ury1GMvbUNw,1,-0.8103879048112094,7
+5,54,First Aid Training,First aid: Burn treatment techniques,FX68BbSD9h4,0,-0.9912873950023585,8
+5,54,First Aid Training,First aid: Burn treatment techniques,ZNWjfe-84Ig,0,-1.0120819378243606,9
+5,54,First Aid Training,First aid: Burn treatment techniques,8KXBk8WIc50,1,-1.1110236055120997,10
+5,54,First Aid Training,First aid: Burn treatment techniques,D3SbaMe5HpE,1,-1.1871192617712452,11
+5,54,First Aid Training,First aid: Burn treatment techniques,B10sth4zjuI,1,-1.5571615746778562,12
+5,54,First Aid Training,First aid: Burn treatment techniques,4e7evinsfm0,0,-1.6945067448788516,13
+5,54,First Aid Training,First aid: Burn treatment techniques,pwRCn_lkxeQ,0,-1.7082937304817076,14
+5,54,First Aid Training,First aid: Burn treatment techniques,IOtnGl_9-qw,0,-1.9278092618392402,15
+5,54,First Aid Training,First aid: Burn treatment techniques,XJGPzl3ENKo,1,-2.4034849897302273,16

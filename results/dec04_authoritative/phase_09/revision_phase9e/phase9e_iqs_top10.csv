@@ -1,0 +1,1239 @@
+video_id,emotional_engagement,emotional_variance,relevant_comment_count,query,domain,video_title,description,likes,duration_minutes,likes_norm,comment_count_norm,final_engagement_score,global_fes_rank,domain_fes_rank,content_text,semantic_query,semantic_alignment,depth_score,lexical_diversity_raw,lexical_diversity,teaching_score,llm_model,prompt_version,status,teaching_score_normalized,intrinsic_quality_score,global_iqs_rank,domain_iqs_rank,semantic_contribution,depth_contribution,lexical_contribution,teaching_contribution,dominant_iqs_component
+CMEWVn1uZpQ,0.2014510683755552,0.0988285625644366,66,Machine Learning Course,Data Science,Learn Python for Data Science – Full Course for Beginners,"Get started with data science using Python! This course covers essential tools like Pandas and NumPy, plus data visualization, cleaning, and machine learning techniques. Perfect for beginners, you'll gain the skills to analyze and interpret data effectively.
+
+YouTube Channel: https://www.youtube.com/@ThePyCoach
+Source Code & Datasets: https://github.com/thepycoach/python-for-data-science
+Python for Data Science Cheat Sheet (Free PDF): https://artificialcorner.com/p/redeem-my-udemy-courses-for-free
+Course in Spanish: https://youtu.be/Rgag-Clu5L4
+
+❤️ Try interactive Python courses we love, right in your browser: https://scrimba.com/freeCodeCamp-Python (Made possible by a grant from our friends at Scrimba)
+
+⭐️ Contents ⭐️
+⌨️ (0:00:00) Installation and Setup
+⌨️ (0:27:23) Python Basics
+⌨️ (1:41:41) Introduction to Pandas and Numpy
+⌨️ (3:26:15) Project #1 - Web Scraping with Pandas
+⌨️ (4:05:36) Filtering Data
+⌨️ (5:34:46) Data Extraction 
+⌨️ (7:31:57) Reshaping and Pivoting Dataframes
+⌨️ (7:50:59) Project #2: Making Data Visualizations
+⌨️ (8:56:39) GroupBy and Aggregate Function
+⌨️ (10:07:41) Merging and Concatenating Dataframes
+⌨️ (11:49:12) Regular Expressions
+⌨️ (12:45:45) Project #3: Data Cleaning with Pandas
+⌨️ (14:17:45) Machine Learning with Python
+⌨️ (14:43:45) Project #4: Text Classification with scikit-learn
+
+🎉 Thanks to our Champion and Sponsor supporters:
+👾 Drake Milly
+👾 Ulises Moralez
+👾 Goddard Tan
+👾 David MG
+👾 Matthew Springman
+👾 Claudio
+👾 Oscar R.
+👾 jedi-or-sith
+👾 Nattira Maneerat
+👾 Justin Hual
+
+--
+
+Learn to code for free and get a developer job: https://www.freecodecamp.org
+
+Read hundreds of articles on programming: https://freecodecamp.org/news",19606,1023.55,0.015235902146617,0.7303370786516854,0.4099293109969952,43,8,"Learn Python for Data Science – Full Course for Beginners Get started with data science using Python! This course covers essential tools like Pandas and NumPy, plus data visualization, cleaning, and machine learning techniques. Perfect for beginners, you'll gain the skills to analyze and interpret data effectively.
+
+YouTube Channel: https://www.youtube.com/@ThePyCoach
+Source Code & Datasets: https://github.com/thepycoach/python-for-data-science
+Python for Data Science Cheat Sheet (Free PDF): https://artificialcorner.com/p/redeem-my-udemy-courses-for-free
+Course in Spanish: https://youtu.be/Rgag-Clu5L4
+
+❤️ Try interactive Python courses we love, right in your browser: https://scrimba.com/freeCodeCamp-Python (Made possible by a grant from our friends at Scrimba)
+
+⭐️ Contents ⭐️
+⌨️ (0:00:00) Installation and Setup
+⌨️ (0:27:23) Python Basics
+⌨️ (1:41:41) Introduction to Pandas and Numpy
+⌨️ (3:26:15) Project #1 - Web Scraping with Pandas
+⌨️ (4:05:36) Filtering Data
+⌨️ (5:34:46) Data Extraction 
+⌨️ (7:31:57) Reshaping and Pivoting Dataframes
+⌨️ (7:50:59) Project #2: Making Data Visualizations
+⌨️ (8:56:39) GroupBy and Aggregate Function
+⌨️ (10:07:41) Merging and Concatenating Dataframes
+⌨️ (11:49:12) Regular Expressions
+⌨️ (12:45:45) Project #3: Data Cleaning with Pandas
+⌨️ (14:17:45) Machine Learning with Python
+⌨️ (14:43:45) Project #4: Text Classification with scikit-learn
+
+🎉 Thanks to our Champion and Sponsor supporters:
+👾 Drake Milly
+👾 Ulises Moralez
+👾 Goddard Tan
+👾 David MG
+👾 Matthew Springman
+👾 Claudio
+👾 Oscar R.
+👾 jedi-or-sith
+👾 Nattira Maneerat
+👾 Justin Hual
+
+--
+
+Learn to code for free and get a developer job: https://www.freecodecamp.org
+
+Read hundreds of articles on programming: https://freecodecamp.org/news","Complete machine learning course explaining machine learning concepts, methods, and practical applications",0.81219673,0.7108644318918419,0.6466165413533834,0.4867525957751521,10.0,gemini-3.5-flash-lite,Phase9E-B_v1,completed,1.0,0.7831824245333989,1,1,0.243659019,0.1421728863783684,0.09735051915503043,0.3,Teaching Score
+nLRL_NcnK-4,0.1973776096924733,0.1671640326918891,66,Full Python Course,Programming,Harvard CS50’s Introduction to Programming with Python – Full University Course,"Learn Python programming from Harvard University.  It dives more deeply into the design and implementation of web apps with Python, JavaScript, and SQL using frameworks like Django, React, and Bootstrap. Topics include database design, scalability, security, and user experience. You will learn how to write and use APIs, create interactive UIs, and leverage cloud services like GitHub and Heroku.
+
+This course will teach you how to read and write code as well as how to test and “debug” it. It is designed for students with or without prior programming experience who’d like to learn Python specifically. Learn about functions, arguments, and return values (oh my!); variables and types; conditionals and Boolean expressions; and loops. Learn how to handle exceptions, find and fix bugs, and write unit tests; use third-party libraries; validate and extract data with regular expressions; model real-world entities with classes, objects, methods, and properties; and read and write files. Hands-on opportunities for lots of practice. Exercises inspired by real-world programming problems. No software required except for a web browser, or you can write code on your own PC or Mac.
+
+Whereas CS50x (the original CS50 course) itself focuses on computer science more generally as well as programming with C, Python, SQL, and JavaScript, this course, aka CS50P, is entirely focused on programming with Python. You can take CS50P before CS50x, during CS50x, or after CS50x. But for an introduction to computer science itself, you should still take CS50x!
+
+💻 Slides, source code, and more at https://cs50.harvard.edu/python
+
+✏️ Dr. David J. Malan teaches this course.
+
+🖥 Watch the original CS50x course: https://youtu.be/8mAITcNt710
+
+❤️ Try interactive Python courses we love, right in your browser: https://scrimba.com/freeCodeCamp-Python (Made possible by a grant from our friends at Scrimba)
+
+⭐️ Course Contents ⭐️
+(00:00:00) Introduction
+(00:04:48) Lecture 0 - Functions, Variables
+(01:50:24) Lecture 1 - Conditionals
+(02:46:23) Lecture 2 - Loops
+(04:07:10) Lecture 3 - Exceptions
+(04:51:45) Lecture 4 - Libraries
+(06:09:15) Lecture 5 - Unit Tests
+(07:00:22) Lecture 6 - File I/O
+(08:32:32) Lecture 7 - Regular Expressions
+(10:37:35) Lecture 8 - Object-Oriented Programming
+(13:28:47) Lecture 9 - Et Cetera
+
+HOW TO JOIN CS50 COMMUNITIES
+
+Discord: https://discord.gg/cs50
+Ed: https://cs50.harvard.edu/x/ed
+Facebook Group: https://www.facebook.com/groups/cs50/
+Faceboook Page: https://www.facebook.com/cs50/
+GitHub: https://github.com/cs50
+Gitter: https://gitter.im/cs50/x
+Instagram: https://instagram.com/cs50
+LinkedIn Group: https://www.linkedin.com/groups/7437240/
+LinkedIn Page: https://www.linkedin.com/school/cs50/
+Medium: https://cs50.medium.com/
+Quora: https://www.quora.com/topic/CS50
+Reddit: https://www.reddit.com/r/cs50/
+Slack: https://cs50.edx.org/slack
+Snapchat: https://www.snapchat.com/add/cs50
+SoundCloud: https://soundcloud.com/cs50
+Stack Exchange: https://cs50.stackexchange.com/
+TikTok: https://www.tiktok.com/@cs50
+Twitter: https://twitter.com/cs50
+YouTube: https://www.youtube.com/cs50
+
+HOW TO FOLLOW DAVID J. MALAN
+
+Facebook: https://www.facebook.com/dmalan
+GitHub: https://github.com/dmalan
+Instagram: https://www.instagram.com/davidjmalan/
+LinkedIn: https://www.linkedin.com/in/malan/
+TikTok: https://www.tiktok.com/@davidjmalan
+Twitter: https://twitter.com/davidjmalan
+
+LICENSE
+
+CC BY-NC-SA 4.0
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Public License
+https://creativecommons.org/licenses/by-nc-sa/4.0/",243050,957.8,0.1903668718080553,0.7303370786516854,0.4296590274305596,32,11,"Harvard CS50’s Introduction to Programming with Python – Full University Course Learn Python programming from Harvard University.  It dives more deeply into the design and implementation of web apps with Python, JavaScript, and SQL using frameworks like Django, React, and Bootstrap. Topics include database design, scalability, security, and user experience. You will learn how to write and use APIs, create interactive UIs, and leverage cloud services like GitHub and Heroku.
+
+This course will teach you how to read and write code as well as how to test and “debug” it. It is designed for students with or without prior programming experience who’d like to learn Python specifically. Learn about functions, arguments, and return values (oh my!); variables and types; conditionals and Boolean expressions; and loops. Learn how to handle exceptions, find and fix bugs, and write unit tests; use third-party libraries; validate and extract data with regular expressions; model real-world entities with classes, objects, methods, and properties; and read and write files. Hands-on opportunities for lots of practice. Exercises inspired by real-world programming problems. No software required except for a web browser, or you can write code on your own PC or Mac.
+
+Whereas CS50x (the original CS50 course) itself focuses on computer science more generally as well as programming with C, Python, SQL, and JavaScript, this course, aka CS50P, is entirely focused on programming with Python. You can take CS50P before CS50x, during CS50x, or after CS50x. But for an introduction to computer science itself, you should still take CS50x!
+
+💻 Slides, source code, and more at https://cs50.harvard.edu/python
+
+✏️ Dr. David J. Malan teaches this course.
+
+🖥 Watch the original CS50x course: https://youtu.be/8mAITcNt710
+
+❤️ Try interactive Python courses we love, right in your browser: https://scrimba.com/freeCodeCamp-Python (Made possible by a grant from our friends at Scrimba)
+
+⭐️ Course Contents ⭐️
+(00:00:00) Introduction
+(00:04:48) Lecture 0 - Functions, Variables
+(01:50:24) Lecture 1 - Conditionals
+(02:46:23) Lecture 2 - Loops
+(04:07:10) Lecture 3 - Exceptions
+(04:51:45) Lecture 4 - Libraries
+(06:09:15) Lecture 5 - Unit Tests
+(07:00:22) Lecture 6 - File I/O
+(08:32:32) Lecture 7 - Regular Expressions
+(10:37:35) Lecture 8 - Object-Oriented Programming
+(13:28:47) Lecture 9 - Et Cetera
+
+HOW TO JOIN CS50 COMMUNITIES
+
+Discord: https://discord.gg/cs50
+Ed: https://cs50.harvard.edu/x/ed
+Facebook Group: https://www.facebook.com/groups/cs50/
+Faceboook Page: https://www.facebook.com/cs50/
+GitHub: https://github.com/cs50
+Gitter: https://gitter.im/cs50/x
+Instagram: https://instagram.com/cs50
+LinkedIn Group: https://www.linkedin.com/groups/7437240/
+LinkedIn Page: https://www.linkedin.com/school/cs50/
+Medium: https://cs50.medium.com/
+Quora: https://www.quora.com/topic/CS50
+Reddit: https://www.reddit.com/r/cs50/
+Slack: https://cs50.edx.org/slack
+Snapchat: https://www.snapchat.com/add/cs50
+SoundCloud: https://soundcloud.com/cs50
+Stack Exchange: https://cs50.stackexchange.com/
+TikTok: https://www.tiktok.com/@cs50
+Twitter: https://twitter.com/cs50
+YouTube: https://www.youtube.com/cs50
+
+HOW TO FOLLOW DAVID J. MALAN
+
+Facebook: https://www.facebook.com/dmalan
+GitHub: https://github.com/dmalan
+Instagram: https://www.instagram.com/davidjmalan/
+LinkedIn: https://www.linkedin.com/in/malan/
+TikTok: https://www.tiktok.com/@davidjmalan
+Twitter: https://twitter.com/davidjmalan
+
+LICENSE
+
+CC BY-NC-SA 4.0
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Public License
+https://creativecommons.org/licenses/by-nc-sa/4.0/",Complete Python programming course explaining programming concepts and practical problem solving,0.8384856,0.6652004815260673,0.4729493891797556,0.2345217319039308,10.0,gemini-3.5-flash-lite,Phase9E-B_v1,completed,1.0,0.7314901226859996,2,1,0.25154568,0.13304009630521346,0.046904346380786166,0.3,Teaching Score
+Lc5LKDqhyzs,0.7034111640378891,0.0130730969802058,31,Full Python Course,Programming,Full Python Course For Beginners (Learn How To Code in 2026),"If you're Revit User, then check my NEW Fast-Track pyRevit Course on my channel.
+
+Enjoy this FREE Python Course to begin your programming journey.
+The first ~5 hours focus on the basics, and then I dive into more advanced topics.
+
+Most lessons have written summaries available at:
+ 👉https://python-click.framer.website (100% FREE/ No Login)
+Btw, the original domain is down.
+
+Inside you'll find: Written Summary, Code Snippets, Memes, Homework, additional resources. Everything 100% FREE.
+
+
+By the end of this course, you will:
+✅ Learn Python Basic 
+✅ Learn Intermediate Python Concepts
+✅ Learn Advanced Python Concepts
+✅ Create AI Application
+✅ Try Vibe-Coding with Cursor AI
+✅ And a lot more!
+
+This is the course I wish I had when I started... So, please enjoy and let me know your feedback in the comments (both good or bad!).
+
+Happy Coding!
+ 
+ ----------------------------------------------------------------------------------------------------
+🎬COURSE CHAPTERS:
+00:00:00 Welcome To Python Course!
+00:02:45 [01] How To Execute Python?
+00:07:55 [02] Basic Data-Type and Variables
+00:26:45 [03] User Input Excercise
+00:35:20 [04] Master Collection Data-Types (List, Tuple, Set, Dict)
+01:18:50 [05] Practice List and Dict
+01:42:55 [06] Basic Python Operators
+01:58:40 [07] Conditional Statements (Logic)
+02:14:40 [08] Game: Mix Colors in Python
+02:29:25 [09] Game: Guess a Number
+02:44:25 [10] Loops in Python
+03:03:35 [11] Practice Loops with Fibonacci Seq
+03:09:35 [12] Functions - How to Reuse Code?
+03:24:45 [13] Built-In Functions Overview
+03:53:55 [14] Built-In Methods Overview
+04:20:40 [15] Game: Most Frequent Letter
+04:32:45 [16] Game: Password Checker
+04:53:25 [17] Recursive Function
+05:04:20 [18] Error Handling Basics
+05:12:00 [19] Comprehensions (One-Liners in Python)
+05:28:50 [20] Common Python Packages
+05:44:45 [21] Read/Write Txt, CSV, JSON
+06:03:15 [22] Automate Excel
+06:36:45 [23] Context Manager
+06:48:00 [25] Logging Like a Pro
+07:13:55 [26] Git For Beginners
+07:40:20 [27] Modules and Packages
+07:54:25 [28] OOP - Object Oriented Programming
+08:17:15 [29] Project: File Sorting Automation
+09:00:45 [30] AI Basics for Python
+09:22:40 [31] Project: AI Video Summaries with Python
+10:05:05 [32] Turn Python into CMD Commands
+10:20:50 [33] Automate Notion API
+10:56:20 [34] Install Cursor IDE
+11:07:10 [35] Django App (AI Agent)
+11:36:10 [36] Where to Practice
+11:57:05 [37] Thank You
+
+#Python #Programming #PythonProgramming",10333,720.0,0.0079679089059369,0.3370786516853932,0.5477591583373805,6,6,"Full Python Course For Beginners (Learn How To Code in 2026) If you're Revit User, then check my NEW Fast-Track pyRevit Course on my channel.
+
+Enjoy this FREE Python Course to begin your programming journey.
+The first ~5 hours focus on the basics, and then I dive into more advanced topics.
+
+Most lessons have written summaries available at:
+ 👉https://python-click.framer.website (100% FREE/ No Login)
+Btw, the original domain is down.
+
+Inside you'll find: Written Summary, Code Snippets, Memes, Homework, additional resources. Everything 100% FREE.
+
+
+By the end of this course, you will:
+✅ Learn Python Basic 
+✅ Learn Intermediate Python Concepts
+✅ Learn Advanced Python Concepts
+✅ Create AI Application
+✅ Try Vibe-Coding with Cursor AI
+✅ And a lot more!
+
+This is the course I wish I had when I started... So, please enjoy and let me know your feedback in the comments (both good or bad!).
+
+Happy Coding!
+ 
+ ----------------------------------------------------------------------------------------------------
+🎬COURSE CHAPTERS:
+00:00:00 Welcome To Python Course!
+00:02:45 [01] How To Execute Python?
+00:07:55 [02] Basic Data-Type and Variables
+00:26:45 [03] User Input Excercise
+00:35:20 [04] Master Collection Data-Types (List, Tuple, Set, Dict)
+01:18:50 [05] Practice List and Dict
+01:42:55 [06] Basic Python Operators
+01:58:40 [07] Conditional Statements (Logic)
+02:14:40 [08] Game: Mix Colors in Python
+02:29:25 [09] Game: Guess a Number
+02:44:25 [10] Loops in Python
+03:03:35 [11] Practice Loops with Fibonacci Seq
+03:09:35 [12] Functions - How to Reuse Code?
+03:24:45 [13] Built-In Functions Overview
+03:53:55 [14] Built-In Methods Overview
+04:20:40 [15] Game: Most Frequent Letter
+04:32:45 [16] Game: Password Checker
+04:53:25 [17] Recursive Function
+05:04:20 [18] Error Handling Basics
+05:12:00 [19] Comprehensions (One-Liners in Python)
+05:28:50 [20] Common Python Packages
+05:44:45 [21] Read/Write Txt, CSV, JSON
+06:03:15 [22] Automate Excel
+06:36:45 [23] Context Manager
+06:48:00 [25] Logging Like a Pro
+07:13:55 [26] Git For Beginners
+07:40:20 [27] Modules and Packages
+07:54:25 [28] OOP - Object Oriented Programming
+08:17:15 [29] Project: File Sorting Automation
+09:00:45 [30] AI Basics for Python
+09:22:40 [31] Project: AI Video Summaries with Python
+10:05:05 [32] Turn Python into CMD Commands
+10:20:50 [33] Automate Notion API
+10:56:20 [34] Install Cursor IDE
+11:07:10 [35] Django App (AI Agent)
+11:36:10 [36] Where to Practice
+11:57:05 [37] Thank You
+
+#Python #Programming #PythonProgramming",Complete Python programming course explaining programming concepts and practical problem solving,0.8340694,0.5000463005833874,0.536036036036036,0.3261475761475761,10.0,gemini-3.5-flash-lite,Phase9E-B_v1,completed,1.0,0.7154595953461926,3,2,0.25022081999999995,0.10000926011667749,0.06522951522951523,0.3,Teaching Score
+53mqteI5TS0,0.3706489453698345,0.1654636352108454,4,Machine Learning Course,Data Science,Machine Learning Engineer Full Course 2027 | Machine Learning Tutorial For Beginners | Simplilearn,"""🔥Microsoft AI Engineer Program - https://www.simplilearn.com/ai-engineer-course?utm_campaign=53mqteI5TS0&utm_medium=DescriptionFF&utm_source=Youtube
+🔥IIT Kanpur - Professional Certificate Course in Generative AI and Machine Learning - https://www.simplilearn.com/iitk-professional-certificate-course-ai-machine-learning?utm_campaign=53mqteI5TS0&utm_medium=DescriptionFF&utm_source=Youtube
+🔥Michigan Engineering Professional Certificate in AI and Machine Learning - https://www.simplilearn.com/professional-aiml-program?utm_campaign=53mqteI5TS0&utm_medium=DescriptionFF&utm_source=Youtube
+🔥IITM Pravartak - Professional Certificate in Generative AI Machine Learning and Intelligent Control Systems - https://www.simplilearn.com/generative-ai-ml-intelligent-control-systems-course?utm_campaign=53mqteI5TS0&utm_medium=DescriptionFF&utm_source=Youtube
+🔥IIT BHU - Post Graduate Certificate Program in Artificial Intelligence & Machine Learning - https://www.simplilearn.com/pgp-generative-ai-machine-learning-agentic-ai?utm_campaign=53mqteI5TS0&utm_medium=DescriptionFF&utm_source=Youtube""
+
+This video on Machine Learning Engineer Full Course 2026 by Simplilearn will help you learn machine learning from beginner to advanced level and understand how to design, build, and deploy machine learning models. The course begins with an introduction to machine learning and explains its role in data-driven decision making and artificial intelligence. You will learn the fundamentals of Python and key libraries such as NumPy, Pandas, and Scikit-learn. The tutorial covers important concepts like supervised learning, unsupervised learning, and model evaluation techniques. You will understand algorithms such as regression, classification, clustering, and decision trees. The course also explains data preprocessing, feature engineering, and data visualization techniques. You will learn how to train models, evaluate performance, and improve accuracy using optimization methods. The tutorial also covers real-world applications of machine learning in business and technology. You will understand model deployment basics and how machine learning systems are used in production. By the end of this machine learning tutorial for beginners, you will clearly understand machine learning tools, techniques, and workflows needed to start a career as a machine learning engineer.
+
+Following are the topics covered in the Machine Learning Engineer Full Course 2026:
+
+00:00:00 - Introduction to Machine Learning Engineer Full Course 2026
+00:03:25 - What Is Machine Learning?
+00:11:11 - AI Vs Machine Learning Vs Deep Learning Differences Explained 
+00:17:25 - Applications of Machine Learning 
+00:31:41 - Machine Learning Engineer Roadmap 2026 
+00:51:35 - Probability and Statistics
+01:37:54 - Mathematics for machine learning
+03:28:18 - Statistics For Data Science
+03:51:40 - Probability And Statistics For Data Science and AI
+04:38:54 - What is Data Science
+04:43:15 - Data science course unboxing
+04:49:25 - Roadmap to Data Science
+04:58:37 - Data Science Fundamentals
+08:15:36 - Data Science Interview Questions and Answers
+08:32:15 - Linear Algebra For Artificial Intelligence And Machine Learning
+09:01:00 - Machine Learning With Python Full Course 2026 
+09:04:09 - Machine Learning landscape and AI hierarchy
+09:15:05 - Learning paradigms and pipeline
+09:29:50 - Regression vs classification essentials
+09:56:02 - Core concepts: hypothesis and generalization
+10:37:46 - Regression theory and evaluation
+11:04:16 - Regression implementation and polynomial
+11:54:18 - Cross-validation concepts and demo
+12:31:06 - Regularization: Lasso and Ridge
+13:16:25 - Model optimization and pipelines
+13:50:00 - Classification metrics and ROC/AUC
+14:29:22 - Logistic regression implementation
+15:08:48 - Naive Bayes and KNN evaluations
+15:44:13 - Decision trees: theory and pruning
+16:55:13 - Support Vector Machines
+17:23:26 - Multiclass classification and gaming dataset
+18:12:07 - Handling imbalanced data
+18:46:58 - Supervised Vs Unsupervised vs Reinforced Learning
+18:47:14 - Introduction to Supervised, Unsupervised and Reinforcement learning
+19:05:02 - Linear and Logistic Regression
+20:10:53 - Decision Tree & Random Forest
+21:17:37 - Naive Bayes and BVM
+23:44:45 - Machine Learning Interview Questions 2026
+
+✅Subscribe to our Channel to learn more about the top Technologies: https://bit.ly/2VT4WtH
+
+⏩ Check out More Videos In This Category By Simplilearn: https://www.youtube.com/playlist?list=PLEiEAq2VkUULyr_ftxpHB6DumOq1Zz2hq
+
+#machinelearningcourse #machinelearningfullcourse #machinelearningwithpython #machinelearningwithpythonfullcourse #machinelearningtutorial #machinelearningtutorialforbeginners #machinelearning #machinelearningtraining #simplilearn #2026 
+
+👉 Learn More At: https://www.simplilearn.com/ai-engineer-course?utm_campaign=53mqteI5TS0&utm_medium=Description&utm_source=Youtube 
+
+🔥🔥 Interested in Attending Live Classes? Call Us: IN - 18002127688 / US - +18445327688",425,1406.6,0.0002022152761884,0.0337078651685393,0.3219488671947103,81,16,"Machine Learning Engineer Full Course 2027 | Machine Learning Tutorial For Beginners | Simplilearn ""🔥Microsoft AI Engineer Program - https://www.simplilearn.com/ai-engineer-course?utm_campaign=53mqteI5TS0&utm_medium=DescriptionFF&utm_source=Youtube
+🔥IIT Kanpur - Professional Certificate Course in Generative AI and Machine Learning - https://www.simplilearn.com/iitk-professional-certificate-course-ai-machine-learning?utm_campaign=53mqteI5TS0&utm_medium=DescriptionFF&utm_source=Youtube
+🔥Michigan Engineering Professional Certificate in AI and Machine Learning - https://www.simplilearn.com/professional-aiml-program?utm_campaign=53mqteI5TS0&utm_medium=DescriptionFF&utm_source=Youtube
+🔥IITM Pravartak - Professional Certificate in Generative AI Machine Learning and Intelligent Control Systems - https://www.simplilearn.com/generative-ai-ml-intelligent-control-systems-course?utm_campaign=53mqteI5TS0&utm_medium=DescriptionFF&utm_source=Youtube
+🔥IIT BHU - Post Graduate Certificate Program in Artificial Intelligence & Machine Learning - https://www.simplilearn.com/pgp-generative-ai-machine-learning-agentic-ai?utm_campaign=53mqteI5TS0&utm_medium=DescriptionFF&utm_source=Youtube""
+
+This video on Machine Learning Engineer Full Course 2026 by Simplilearn will help you learn machine learning from beginner to advanced level and understand how to design, build, and deploy machine learning models. The course begins with an introduction to machine learning and explains its role in data-driven decision making and artificial intelligence. You will learn the fundamentals of Python and key libraries such as NumPy, Pandas, and Scikit-learn. The tutorial covers important concepts like supervised learning, unsupervised learning, and model evaluation techniques. You will understand algorithms such as regression, classification, clustering, and decision trees. The course also explains data preprocessing, feature engineering, and data visualization techniques. You will learn how to train models, evaluate performance, and improve accuracy using optimization methods. The tutorial also covers real-world applications of machine learning in business and technology. You will understand model deployment basics and how machine learning systems are used in production. By the end of this machine learning tutorial for beginners, you will clearly understand machine learning tools, techniques, and workflows needed to start a career as a machine learning engineer.
+
+Following are the topics covered in the Machine Learning Engineer Full Course 2026:
+
+00:00:00 - Introduction to Machine Learning Engineer Full Course 2026
+00:03:25 - What Is Machine Learning?
+00:11:11 - AI Vs Machine Learning Vs Deep Learning Differences Explained 
+00:17:25 - Applications of Machine Learning 
+00:31:41 - Machine Learning Engineer Roadmap 2026 
+00:51:35 - Probability and Statistics
+01:37:54 - Mathematics for machine learning
+03:28:18 - Statistics For Data Science
+03:51:40 - Probability And Statistics For Data Science and AI
+04:38:54 - What is Data Science
+04:43:15 - Data science course unboxing
+04:49:25 - Roadmap to Data Science
+04:58:37 - Data Science Fundamentals
+08:15:36 - Data Science Interview Questions and Answers
+08:32:15 - Linear Algebra For Artificial Intelligence And Machine Learning
+09:01:00 - Machine Learning With Python Full Course 2026 
+09:04:09 - Machine Learning landscape and AI hierarchy
+09:15:05 - Learning paradigms and pipeline
+09:29:50 - Regression vs classification essentials
+09:56:02 - Core concepts: hypothesis and generalization
+10:37:46 - Regression theory and evaluation
+11:04:16 - Regression implementation and polynomial
+11:54:18 - Cross-validation concepts and demo
+12:31:06 - Regularization: Lasso and Ridge
+13:16:25 - Model optimization and pipelines
+13:50:00 - Classification metrics and ROC/AUC
+14:29:22 - Logistic regression implementation
+15:08:48 - Naive Bayes and KNN evaluations
+15:44:13 - Decision trees: theory and pruning
+16:55:13 - Support Vector Machines
+17:23:26 - Multiclass classification and gaming dataset
+18:12:07 - Handling imbalanced data
+18:46:58 - Supervised Vs Unsupervised vs Reinforced Learning
+18:47:14 - Introduction to Supervised, Unsupervised and Reinforcement learning
+19:05:02 - Linear and Logistic Regression
+20:10:53 - Decision Tree & Random Forest
+21:17:37 - Naive Bayes and BVM
+23:44:45 - Machine Learning Interview Questions 2026
+
+✅Subscribe to our Channel to learn more about the top Technologies: https://bit.ly/2VT4WtH
+
+⏩ Check out More Videos In This Category By Simplilearn: https://www.youtube.com/playlist?list=PLEiEAq2VkUULyr_ftxpHB6DumOq1Zz2hq
+
+#machinelearningcourse #machinelearningfullcourse #machinelearningwithpython #machinelearningwithpythonfullcourse #machinelearningtutorial #machinelearningtutorialforbeginners #machinelearning #machinelearningtraining #simplilearn #2026 
+
+👉 Learn More At: https://www.simplilearn.com/ai-engineer-course?utm_campaign=53mqteI5TS0&utm_medium=Description&utm_source=Youtube 
+
+🔥🔥 Interested in Attending Live Classes? Call Us: IN - 18002127688 / US - +18445327688","Complete machine learning course explaining machine learning concepts, methods, and practical applications",0.8428877,0.976896008889712,0.4029411764705882,0.132843137254902,8.0,gemini-3.5-flash-lite,Phase9E-B_v1,completed,0.8,0.7148141392289227,4,2,0.25286631,0.1953792017779424,0.0265686274509804,0.24,Semantic Alignment
+ix9cRaBkVe0,0.3460760736517096,0.1218740968510587,52,Full Python Course,Programming,Python Full Course for free 🐍,"#python #tutorial #beginners 
+Python tutorial for beginners' full course 2024
+
+*Learn Python in 1 HOUR* ⏱ : https://www.youtube.com/watch?v=8KCuHHeC_M0
+*My original Python 12 Hour course* 🐍 :  https://www.youtube.com/watch?v=XKHEtdqhLK8
+*Full Python playlist* 📃: https://www.youtube.com/watch?v=Sg4GMVMdOPo&list=PLZPZq0r_RZOOkUQbat8LyQii36cJf2SWT
+
+                           [⭐ = project]
+#1   (00:00:00) python tutorial for beginners 🐍
+#2   (00:05:49) variables ❎
+#3   (00:16:05) type casting 💱
+#4   (00:21:15) user input ⌨️
+#5   (00:32:42) ⭐ madlibs game 📖
+#6   (00:37:55) arithmetic & math 📐
+#7   (00:51:46) if statements 🤔
+#8   (01:00:06) ⭐ calculator program 🧮
+#9   (01:05:59) ⭐ weight conversion program 🏋️
+#10 (01:09:59) ⭐ temperature conversion program 🌡️
+#11 (01:13:58) logical operators 🌦️
+#12 (01:21:28) conditional expressions ❓
+#13 (01:27:03) string methods 〰️
+#14 (01:39:08) string indexing ✂️
+#15 (01:46:35) format specifiers 💬
+#16 (01:51:55) while loops ♾️
+#17 (01:58:53) ⭐ compound interest calculator 💵
+#18 (02:06:28) for loops 🔁
+#19 (02:11:33) ⭐ countdown timer program ⌛
+#20 (02:17:28) nested loops ➿
+#21 (02:23:03) lists, sets, and tuples 🍎
+#22 (02:38:08) ⭐ shopping cart program 🛒
+#23 (02:45:21) 2D collections ⬜
+#24 (02:53:59) ⭐ quiz game 💯
+#25 (03:03:27) dictionaries 📙
+#26 (03:11:33) ⭐ concession stand program 🍿
+#27 (03:19:42) random numbers 🎲
+#28 (03:24:16) ⭐ number guessing game 🔢
+#29 (03:32:37) ⭐ rock, paper, scissors game 🗿
+#30 (03:42:06) ⭐ dice roller program ⚂
+#31 (03:52:12) functions 📞
+#32 (04:02:50) default arguments 👍
+#33 (04:08:56) keyword arguments 🗝️
+#34 (04:15:40) *args & **kwargs 📦
+#35 (04:30:33) iterables 🔂
+#36 (04:37:04) membership operators 🔎
+#37 (04:45:56) list comprehensions 📃
+#38 (04:56:17) match-case statements 📆
+#39 (05:02:13) modules 📨
+#40 (05:08:51) scope resolution 🔬
+#41 (05:14:22) if name == 'main': 📥
+#42 (05:23:34) ⭐ banking program 💰
+#43 (05:38:34) ⭐ slot machine 🎰
+#44 (05:58:45) ⭐ encryption program 🔐
+#45 (06:07:26) ⭐ hangman game 🕺
+#46 (06:32:32) python object oriented programming 🚗
+#47 (06:44:50) class variables 🎓
+#48 (06:53:06) inheritance 👨‍👦‍👦
+#49 (07:00:02) multiple inheritance 🐟
+#50 (07:08:04) super() 🔴
+#51 (07:21:10) polymorphism 🎭
+#52 (07:29:15) duck typing 🦆
+#53 (07:33:34) static methods ⚡
+#54 (07:39:31) class methods 🏫
+#55 (07:46:16) magic methods 🌟
+#56 (07:59:51) @property ⚙️
+#57 (08:07:33) decorators 🎊
+#58 (08:14:57) exception handling 🚦
+#59 (08:20:46) file detection 🕵️‍♂️
+#60 (08:27:47) writing files ✍
+#61 (08:41:33) reading files 🔍
+#62 (08:48:29) dates & times 📅
+#63 (08:54:46) ⭐ alarm clock ⏰
+#64 (09:05:03) multithreading 🧵
+#65 (09:13:45) request API data ↩️
+#66 (09:22:19) PyQt5 GUI intro 🖥️
+#67 (09:31:27) PyQt5 labels 🏷️
+#68 (09:40:23) PyQt5 images 📷
+#69 (09:46:28) PyQt5 layout managers 🧲
+#70 (09:53:07) PyQt5 buttons 🛎️
+#71 (10:00:12) PyQt5 checkboxes ✅
+#72 (10:06:42) PyQt5 radio buttons 🔘
+#73 (10:15:55) PyQt5 line edits 💬
+#74 (10:21:55) PyQt5 CSS styles 🎨
+#75 (10:32:48) ⭐ digital clock program 🕒
+#76 (10:48:38) ⭐ stopwatch program ⏱
+#77 (11:06:05) ⭐ weather API app ☀️
+
+Python Interpreter: https://www.python.org/
+PyCharm IDE: https://www.jetbrains.com/pycharm/
+
+*Copyright Disclaimer*:
+This video is the intellectual property of Bro Code. All rights reserved. No part of this video may be reproduced, distributed, or transmitted in any form or by any means, including but not limited to recording, uploading, or other electronic or mechanical methods, without my written permission, except in the case of brief quotations embodied in critical reviews and certain other noncommercial uses permitted by copyright law.",383037,720.0,0.300085902303373,0.5730337078651685,0.4886795321241804,15,9,"Python Full Course for free 🐍 #python #tutorial #beginners 
+Python tutorial for beginners' full course 2024
+
+*Learn Python in 1 HOUR* ⏱ : https://www.youtube.com/watch?v=8KCuHHeC_M0
+*My original Python 12 Hour course* 🐍 :  https://www.youtube.com/watch?v=XKHEtdqhLK8
+*Full Python playlist* 📃: https://www.youtube.com/watch?v=Sg4GMVMdOPo&list=PLZPZq0r_RZOOkUQbat8LyQii36cJf2SWT
+
+                           [⭐ = project]
+#1   (00:00:00) python tutorial for beginners 🐍
+#2   (00:05:49) variables ❎
+#3   (00:16:05) type casting 💱
+#4   (00:21:15) user input ⌨️
+#5   (00:32:42) ⭐ madlibs game 📖
+#6   (00:37:55) arithmetic & math 📐
+#7   (00:51:46) if statements 🤔
+#8   (01:00:06) ⭐ calculator program 🧮
+#9   (01:05:59) ⭐ weight conversion program 🏋️
+#10 (01:09:59) ⭐ temperature conversion program 🌡️
+#11 (01:13:58) logical operators 🌦️
+#12 (01:21:28) conditional expressions ❓
+#13 (01:27:03) string methods 〰️
+#14 (01:39:08) string indexing ✂️
+#15 (01:46:35) format specifiers 💬
+#16 (01:51:55) while loops ♾️
+#17 (01:58:53) ⭐ compound interest calculator 💵
+#18 (02:06:28) for loops 🔁
+#19 (02:11:33) ⭐ countdown timer program ⌛
+#20 (02:17:28) nested loops ➿
+#21 (02:23:03) lists, sets, and tuples 🍎
+#22 (02:38:08) ⭐ shopping cart program 🛒
+#23 (02:45:21) 2D collections ⬜
+#24 (02:53:59) ⭐ quiz game 💯
+#25 (03:03:27) dictionaries 📙
+#26 (03:11:33) ⭐ concession stand program 🍿
+#27 (03:19:42) random numbers 🎲
+#28 (03:24:16) ⭐ number guessing game 🔢
+#29 (03:32:37) ⭐ rock, paper, scissors game 🗿
+#30 (03:42:06) ⭐ dice roller program ⚂
+#31 (03:52:12) functions 📞
+#32 (04:02:50) default arguments 👍
+#33 (04:08:56) keyword arguments 🗝️
+#34 (04:15:40) *args & **kwargs 📦
+#35 (04:30:33) iterables 🔂
+#36 (04:37:04) membership operators 🔎
+#37 (04:45:56) list comprehensions 📃
+#38 (04:56:17) match-case statements 📆
+#39 (05:02:13) modules 📨
+#40 (05:08:51) scope resolution 🔬
+#41 (05:14:22) if name == 'main': 📥
+#42 (05:23:34) ⭐ banking program 💰
+#43 (05:38:34) ⭐ slot machine 🎰
+#44 (05:58:45) ⭐ encryption program 🔐
+#45 (06:07:26) ⭐ hangman game 🕺
+#46 (06:32:32) python object oriented programming 🚗
+#47 (06:44:50) class variables 🎓
+#48 (06:53:06) inheritance 👨‍👦‍👦
+#49 (07:00:02) multiple inheritance 🐟
+#50 (07:08:04) super() 🔴
+#51 (07:21:10) polymorphism 🎭
+#52 (07:29:15) duck typing 🦆
+#53 (07:33:34) static methods ⚡
+#54 (07:39:31) class methods 🏫
+#55 (07:46:16) magic methods 🌟
+#56 (07:59:51) @property ⚙️
+#57 (08:07:33) decorators 🎊
+#58 (08:14:57) exception handling 🚦
+#59 (08:20:46) file detection 🕵️‍♂️
+#60 (08:27:47) writing files ✍
+#61 (08:41:33) reading files 🔍
+#62 (08:48:29) dates & times 📅
+#63 (08:54:46) ⭐ alarm clock ⏰
+#64 (09:05:03) multithreading 🧵
+#65 (09:13:45) request API data ↩️
+#66 (09:22:19) PyQt5 GUI intro 🖥️
+#67 (09:31:27) PyQt5 labels 🏷️
+#68 (09:40:23) PyQt5 images 📷
+#69 (09:46:28) PyQt5 layout managers 🧲
+#70 (09:53:07) PyQt5 buttons 🛎️
+#71 (10:00:12) PyQt5 checkboxes ✅
+#72 (10:06:42) PyQt5 radio buttons 🔘
+#73 (10:15:55) PyQt5 line edits 💬
+#74 (10:21:55) PyQt5 CSS styles 🎨
+#75 (10:32:48) ⭐ digital clock program 🕒
+#76 (10:48:38) ⭐ stopwatch program ⏱
+#77 (11:06:05) ⭐ weather API app ☀️
+
+Python Interpreter: https://www.python.org/
+PyCharm IDE: https://www.jetbrains.com/pycharm/
+
+*Copyright Disclaimer*:
+This video is the intellectual property of Bro Code. All rights reserved. No part of this video may be reproduced, distributed, or transmitted in any form or by any means, including but not limited to recording, uploading, or other electronic or mechanical methods, without my written permission, except in the case of brief quotations embodied in critical reviews and certain other noncommercial uses permitted by copyright law.",Complete Python programming course explaining programming concepts and practical problem solving,0.82920027,0.5000463005833874,0.4688524590163934,0.2285714285714286,10.0,gemini-3.5-flash-lite,Phase9E-B_v1,completed,1.0,0.6944836268309631,5,3,0.24876008099999997,0.10000926011667749,0.04571428571428572,0.3,Teaching Score
+8DvywoWv6fI,0.1885062925335434,0.1472757655747549,49,Full Python Course,Programming,Python for Everybody - Full University Python Course,"This Python 3 tutorial course aims to teach everyone the basics of programming computers using Python. The course has no pre-requisites and avoids all but the simplest mathematics. 
+
+🔗 Sample Code Zip: https://www.py4e.com/code3.zip
+🔗 Lecture Slides and Handouts: https://www.py4e.com/lectures3/
+🔗 Free Textbook: https://www.py4e.com/book.php
+🔗 Course Website: https://www.py4e.com/
+
+❤️ Try interactive Python courses we love, right in your browser: https://scrimba.com/freeCodeCamp-Python (Made possible by a grant from our friends at Scrimba)
+
+⭐️ Course Contents ⭐️
+⌨️ (0:00:00) Why Program?
+⌨️ (0:12:21) Why Program? - Hardware Architecture
+⌨️ (0:24:24) Python 3 Windows Installation
+⌨️ (0:32:34) Python 3 Mac Installation
+⌨️ (0:36:41) Why Program? - Python as a Language
+⌨️ (0:44:17) Why Program? - What do we say?
+
+⌨️ (0:56:55) Variables, Expressions, and Statements
+⌨️ (1:06:20) Variables, Expressions, and Statements - Expressions
+
+⌨️ (1:26:00) Conditional Execution
+⌨️ (1:39:13) Conditional Execution - More Conditional Structures
+
+⌨️ (1:52:48) Functions
+⌨️ (2:03:02) Functions - Functions of our own
+
+⌨️ (2:15:21) Loops and Iteration
+⌨️ (2:25:04) Loops and Iteration - Definite Loops
+⌨️ (2:31:40) Loops and Iteration - Loop Idioms
+⌨️ (2:40:07) Loops and Iteration - More Loop Patterns
+
+⌨️ (2:58:39) Strings
+⌨️ (3:09:06) Strings - More String Operations
+
+⌨️ (3:27:33) Reading Files
+⌨️ (3:35:12) Reading Files - Reading Files in Python
+
+⌨️ (3:48:42) Python Lists
+⌨️ (3:59:27) Python Lists - Loop Operations
+⌨️ (4:08:52) Python Lists - Strings vs. Lists
+⌨️ (4:16:42) Python Lists - Strings, Files, Lists & the Guardian Pattern
+
+⌨️ (4:28:44) Dictionaries
+⌨️ (4:36:32) Dictionaries - Counting
+⌨️ (4:45:43) Dictionaries - Counting Words in Text
+⌨️ (4:58:21) Dictionaries - Counting Word Frequency Using a Dictionary
+
+⌨️ (5:22:46) Tuples
+⌨️ (5:32:18) Tuples - Sorting
+⌨️ (5:44:26) Tuples - Sorting a Dictionary Using Tuples
+
+⌨️ (5:54:56) Regular Expressions
+⌨️ (6:05:21) Regular Expressions - From Matching to Extracting
+⌨️ (6:13:47) Regular Expressions - String Parsing
+
+⌨️ (6:22:17) Networked Programs
+⌨️ (6:29:45) Networked Programs - Application Protocols
+⌨️ (6:38:56) Networked Programs - Write a Web Browser
+⌨️ (6:43:10) Networked Programs - Code Example: socket1.py
+⌨️ (6:48:58) Networked Programs - Characters and Strings
+⌨️ (6:59:57) Networked Programs - urllib
+⌨️ (7:05:10) Networked Programs - Code Example: urllib1.py, urlwords.py
+⌨️ (7:08:25) Networked Programs - Parsing HTML
+⌨️ (7:14:48) Networked Programs - Code Example: urllinks.py
+
+⌨️ (7:23:43) Using Web Services
+⌨️ (7:26:35) Using Web Services - XML
+⌨️ (7:32:02) Using Web Services - Code Example: xml1.py, xml2.py
+⌨️ (7:37:40) Using Web Services - XML Schema
+⌨️ (7:51:32) Using Web Services - JavaScipt Notation
+⌨️ (7:57:45) Using Web Services - Code Example: json1.py, json2.py
+⌨️ (8:03:08) Using Web Services - Service Oriented Approach
+⌨️ (8:04:44) Using Web Services - Web Services
+⌨️ (8:11:33) Using Web Services - Code Example: geojson.py
+⌨️ (8:18:49) Using Web Services - API Security & Rate Limiting
+⌨️ (8:28:45) Using Web Services - Code Example: twitter1.py, twitter2.py
+
+⌨️ (8:48:01) Python Objects
+⌨️ (8:58:28) Python Objects - Sample Code
+⌨️ (9:06:50) Python Objects - Object Lifecycle
+⌨️ (9:13:19) Python Objects - Inheritance
+
+⌨️ (9:20:44) Databases
+⌨️ (9:35:55) Databases - SQLite Browser
+⌨️ (9:45:40) Databases - Code Sample: emaildb.py
+⌨️ (9:58:55) Databases - Code Sample: twspider.py
+⌨️ (10:08:06) Databases - Database Design
+⌨️ (10:16:29) Databases - Representing Relationships
+⌨️ (10:20:37) Databases - Relationship Building
+⌨️ (10:33:05) Databases - Join Operation
+⌨️ (10:43:13) Databases - Code Sample: tracks.py
+⌨️ (10:57:45) Databases - Many-to-Many Relationships
+⌨️ (11:09:37) Databases - Code Sample: roster.py
+⌨️ (11:20:40) Databases - Code Sample: twspider.py
+
+⌨️ (11:20:40) Data Visualization
+⌨️ (11:48:18) Data Visualization - Code Sample: Geodata
+⌨️ (12:01:05) Data Visualization - Page Rank
+⌨️ (12:12:14) Data Visualization - Code Sample: Pagerank Spidering
+⌨️ (12:29:12) Data Visualization - Code Sample: Pagerank Computation
+⌨️ (12:44:17) Data Visualization - Code Sample: Pagerank Visualization
+⌨️ (12:44:17) Data Visualization - Mailing List Crawl
+⌨️ (12:57:08) Data Visualization - Code Sample: Gmane Data Retrieval
+⌨️ (13:13:42) Data Visualization - Code Sample: Gmane Data Modeling
+⌨️ (13:26:04) Data Visualization - Code Sample: Gmane Data Visualization
+
+This course was created by Dr. Charles Severance (a.k.a. Dr. Chuck). He is a Clinical Professor at the University of Michigan School of Information, where he teaches various technology-oriented courses including programming, database design, and Web development.
+
+""Python for Everybody"" by Dr. Chuck Severance and the University of Michigan is licensed under CC BY.
+
+--
+
+Learn to code for free and get a developer job: https://www.freecodecamp.org
+
+Read hundreds of articles on programming: https://medium.freecodecamp.org",199080,820.1666666666666,0.1559040590405904,0.5393258426966292,0.3849933442459103,57,16,"Python for Everybody - Full University Python Course This Python 3 tutorial course aims to teach everyone the basics of programming computers using Python. The course has no pre-requisites and avoids all but the simplest mathematics. 
+
+🔗 Sample Code Zip: https://www.py4e.com/code3.zip
+🔗 Lecture Slides and Handouts: https://www.py4e.com/lectures3/
+🔗 Free Textbook: https://www.py4e.com/book.php
+🔗 Course Website: https://www.py4e.com/
+
+❤️ Try interactive Python courses we love, right in your browser: https://scrimba.com/freeCodeCamp-Python (Made possible by a grant from our friends at Scrimba)
+
+⭐️ Course Contents ⭐️
+⌨️ (0:00:00) Why Program?
+⌨️ (0:12:21) Why Program? - Hardware Architecture
+⌨️ (0:24:24) Python 3 Windows Installation
+⌨️ (0:32:34) Python 3 Mac Installation
+⌨️ (0:36:41) Why Program? - Python as a Language
+⌨️ (0:44:17) Why Program? - What do we say?
+
+⌨️ (0:56:55) Variables, Expressions, and Statements
+⌨️ (1:06:20) Variables, Expressions, and Statements - Expressions
+
+⌨️ (1:26:00) Conditional Execution
+⌨️ (1:39:13) Conditional Execution - More Conditional Structures
+
+⌨️ (1:52:48) Functions
+⌨️ (2:03:02) Functions - Functions of our own
+
+⌨️ (2:15:21) Loops and Iteration
+⌨️ (2:25:04) Loops and Iteration - Definite Loops
+⌨️ (2:31:40) Loops and Iteration - Loop Idioms
+⌨️ (2:40:07) Loops and Iteration - More Loop Patterns
+
+⌨️ (2:58:39) Strings
+⌨️ (3:09:06) Strings - More String Operations
+
+⌨️ (3:27:33) Reading Files
+⌨️ (3:35:12) Reading Files - Reading Files in Python
+
+⌨️ (3:48:42) Python Lists
+⌨️ (3:59:27) Python Lists - Loop Operations
+⌨️ (4:08:52) Python Lists - Strings vs. Lists
+⌨️ (4:16:42) Python Lists - Strings, Files, Lists & the Guardian Pattern
+
+⌨️ (4:28:44) Dictionaries
+⌨️ (4:36:32) Dictionaries - Counting
+⌨️ (4:45:43) Dictionaries - Counting Words in Text
+⌨️ (4:58:21) Dictionaries - Counting Word Frequency Using a Dictionary
+
+⌨️ (5:22:46) Tuples
+⌨️ (5:32:18) Tuples - Sorting
+⌨️ (5:44:26) Tuples - Sorting a Dictionary Using Tuples
+
+⌨️ (5:54:56) Regular Expressions
+⌨️ (6:05:21) Regular Expressions - From Matching to Extracting
+⌨️ (6:13:47) Regular Expressions - String Parsing
+
+⌨️ (6:22:17) Networked Programs
+⌨️ (6:29:45) Networked Programs - Application Protocols
+⌨️ (6:38:56) Networked Programs - Write a Web Browser
+⌨️ (6:43:10) Networked Programs - Code Example: socket1.py
+⌨️ (6:48:58) Networked Programs - Characters and Strings
+⌨️ (6:59:57) Networked Programs - urllib
+⌨️ (7:05:10) Networked Programs - Code Example: urllib1.py, urlwords.py
+⌨️ (7:08:25) Networked Programs - Parsing HTML
+⌨️ (7:14:48) Networked Programs - Code Example: urllinks.py
+
+⌨️ (7:23:43) Using Web Services
+⌨️ (7:26:35) Using Web Services - XML
+⌨️ (7:32:02) Using Web Services - Code Example: xml1.py, xml2.py
+⌨️ (7:37:40) Using Web Services - XML Schema
+⌨️ (7:51:32) Using Web Services - JavaScipt Notation
+⌨️ (7:57:45) Using Web Services - Code Example: json1.py, json2.py
+⌨️ (8:03:08) Using Web Services - Service Oriented Approach
+⌨️ (8:04:44) Using Web Services - Web Services
+⌨️ (8:11:33) Using Web Services - Code Example: geojson.py
+⌨️ (8:18:49) Using Web Services - API Security & Rate Limiting
+⌨️ (8:28:45) Using Web Services - Code Example: twitter1.py, twitter2.py
+
+⌨️ (8:48:01) Python Objects
+⌨️ (8:58:28) Python Objects - Sample Code
+⌨️ (9:06:50) Python Objects - Object Lifecycle
+⌨️ (9:13:19) Python Objects - Inheritance
+
+⌨️ (9:20:44) Databases
+⌨️ (9:35:55) Databases - SQLite Browser
+⌨️ (9:45:40) Databases - Code Sample: emaildb.py
+⌨️ (9:58:55) Databases - Code Sample: twspider.py
+⌨️ (10:08:06) Databases - Database Design
+⌨️ (10:16:29) Databases - Representing Relationships
+⌨️ (10:20:37) Databases - Relationship Building
+⌨️ (10:33:05) Databases - Join Operation
+⌨️ (10:43:13) Databases - Code Sample: tracks.py
+⌨️ (10:57:45) Databases - Many-to-Many Relationships
+⌨️ (11:09:37) Databases - Code Sample: roster.py
+⌨️ (11:20:40) Databases - Code Sample: twspider.py
+
+⌨️ (11:20:40) Data Visualization
+⌨️ (11:48:18) Data Visualization - Code Sample: Geodata
+⌨️ (12:01:05) Data Visualization - Page Rank
+⌨️ (12:12:14) Data Visualization - Code Sample: Pagerank Spidering
+⌨️ (12:29:12) Data Visualization - Code Sample: Pagerank Computation
+⌨️ (12:44:17) Data Visualization - Code Sample: Pagerank Visualization
+⌨️ (12:44:17) Data Visualization - Mailing List Crawl
+⌨️ (12:57:08) Data Visualization - Code Sample: Gmane Data Retrieval
+⌨️ (13:13:42) Data Visualization - Code Sample: Gmane Data Modeling
+⌨️ (13:26:04) Data Visualization - Code Sample: Gmane Data Visualization
+
+This course was created by Dr. Charles Severance (a.k.a. Dr. Chuck). He is a Clinical Professor at the University of Michigan School of Information, where he teaches various technology-oriented courses including programming, database design, and Web development.
+
+""Python for Everybody"" by Dr. Chuck Severance and the University of Michigan is licensed under CC BY.
+
+--
+
+Learn to code for free and get a developer job: https://www.freecodecamp.org
+
+Read hundreds of articles on programming: https://medium.freecodecamp.org",Complete Python programming course explaining programming concepts and practical problem solving,0.8545276,0.5696129271228818,0.3637532133676092,0.0759272860815277,10.0,gemini-3.5-flash-lite,Phase9E-B_v1,completed,1.0,0.6854663226408819,6,4,0.25635828,0.11392258542457637,0.01518545721630554,0.3,Teaching Score
+H2EJuAcrZYU,0.5967681720304144,0.1035450006051545,45,Full Python Course,Programming,Python Full Course for Beginners | Complete All-in-One Tutorial | 9 Hours,"Web Dev Roadmap for Beginners (Free!): https://bit.ly/DaveGrayWebDevRoadmap
+
+This Python Full Course for Beginners is an all-in-one beginner tutorial and complete course full of nearly 9 hours of Python code and instruction to level up your programming skills. This course teaches all of the Python fundamentals. View this Python full course tutorial as a Python video textbook with 23 clearly defined chapters.
+
+💖 Support me on Patreon ➜ https://patreon.com/davegray
+
+⭐ Become a full-stack dev with Zero To Mastery Courses:
+- The Complete Python Developer: https://bit.ly/CompPythonDev
+- Complete Machine Learning & Data Science: https://bit.ly/CompMachineLearning
+- Junior to Senior Dev Roadmap: https://bit.ly/WebDevRoadmap-JrtoSr
+
+🚩 Subscribe  ➜ https://bit.ly/3nGHmNn
+
+📬 Course Updates ➜ https://courses.davegray.codes/
+
+🚀 Discord ➜  https://discord.gg/neKghyefqh
+
+☕ Buy Me A Coffee ➜ https://www.buymeacoffee.com/davegray
+
+👇 Follow Me On Social Media:
+GitHub: https://github.com/gitdagray
+Twitter: https://twitter.com/yesdavidgray
+LinkedIn: https://www.linkedin.com/in/davidagray/
+
+❗ During the tutorial I mention several resources to be provided ""in the description below"" including links to source code for the various chapters. I have put all of these resource links in one GitHub repository. 
+
+🔗 All Resources for this Python Course: https://github.com/gitdagray/python-course
+
+💡 Chapter 2 UPDATE: The latest versions of VS Code no longer support the auto-formatting I demonstrated. That said, I did the research, and if you want this formatting behavior, I show you how to get it back here: https://www.davegray.codes/posts/how-to-auto-format-unwanted-python-line-indents
+
+Python Full Course for Beginners: 
+
+(0:00:00) Intro
+(0:00:39) Chapter 1: Start Here
+(0:14:06) Chapter 2: Python Basics
+(0:26:42) Chapter 3: Operators
+(0:43:12) Chapter 4: Data Types
+(1:20:09) Chapter 5: User Input
+(1:42:15) Chapter 6: Lists & Tuples
+(2:13:44) Chapter 7: Dicts & Sets
+(2:43:07) Chapter 8: Loops
+(3:05:48) Chapter 9: Functions
+(3:20:32) Chapter 10: Recursion 
+(3:37:55) Chapter 11: Scope
+(3:57:14) Chapter 12: Closures
+(4:16:16) Chapter 13: f-Strings
+(4:38:59) Chapter 14: Modules
+(4:56:31) Chapter 15: Command Line Arguments 
+(5:17:24) Chapter 16: Challenges
+(5:32:43) Chapter 17: Lambda & Higher Order Functions
+(5:53:30) Chapter 18: Classes & Objects
+(6:12:28) Chapter 19: Exceptions & Errors
+(6:24:13) Chapter 20: OOP Project
+(6:53:59) Chapter 21: Venv & PIP
+(7:24:07) Chapter 22: File Operations
+(7:46:16) Chapter 23: Final Project - Flask Web App
+
+👀 Visual Studio Code: https://code.visualstudio.com/
+
+Was this Python full course for beginners with nearly 9 hours of instruction helpful? If so, please share. Let me know your thoughts in the comments. 
+
+#python #full #course",23399,518.9333333333333,0.0182087802186433,0.4943820224719101,0.5205164292292456,8,8,"Python Full Course for Beginners | Complete All-in-One Tutorial | 9 Hours Web Dev Roadmap for Beginners (Free!): https://bit.ly/DaveGrayWebDevRoadmap
+
+This Python Full Course for Beginners is an all-in-one beginner tutorial and complete course full of nearly 9 hours of Python code and instruction to level up your programming skills. This course teaches all of the Python fundamentals. View this Python full course tutorial as a Python video textbook with 23 clearly defined chapters.
+
+💖 Support me on Patreon ➜ https://patreon.com/davegray
+
+⭐ Become a full-stack dev with Zero To Mastery Courses:
+- The Complete Python Developer: https://bit.ly/CompPythonDev
+- Complete Machine Learning & Data Science: https://bit.ly/CompMachineLearning
+- Junior to Senior Dev Roadmap: https://bit.ly/WebDevRoadmap-JrtoSr
+
+🚩 Subscribe  ➜ https://bit.ly/3nGHmNn
+
+📬 Course Updates ➜ https://courses.davegray.codes/
+
+🚀 Discord ➜  https://discord.gg/neKghyefqh
+
+☕ Buy Me A Coffee ➜ https://www.buymeacoffee.com/davegray
+
+👇 Follow Me On Social Media:
+GitHub: https://github.com/gitdagray
+Twitter: https://twitter.com/yesdavidgray
+LinkedIn: https://www.linkedin.com/in/davidagray/
+
+❗ During the tutorial I mention several resources to be provided ""in the description below"" including links to source code for the various chapters. I have put all of these resource links in one GitHub repository. 
+
+🔗 All Resources for this Python Course: https://github.com/gitdagray/python-course
+
+💡 Chapter 2 UPDATE: The latest versions of VS Code no longer support the auto-formatting I demonstrated. That said, I did the research, and if you want this formatting behavior, I show you how to get it back here: https://www.davegray.codes/posts/how-to-auto-format-unwanted-python-line-indents
+
+Python Full Course for Beginners: 
+
+(0:00:00) Intro
+(0:00:39) Chapter 1: Start Here
+(0:14:06) Chapter 2: Python Basics
+(0:26:42) Chapter 3: Operators
+(0:43:12) Chapter 4: Data Types
+(1:20:09) Chapter 5: User Input
+(1:42:15) Chapter 6: Lists & Tuples
+(2:13:44) Chapter 7: Dicts & Sets
+(2:43:07) Chapter 8: Loops
+(3:05:48) Chapter 9: Functions
+(3:20:32) Chapter 10: Recursion 
+(3:37:55) Chapter 11: Scope
+(3:57:14) Chapter 12: Closures
+(4:16:16) Chapter 13: f-Strings
+(4:38:59) Chapter 14: Modules
+(4:56:31) Chapter 15: Command Line Arguments 
+(5:17:24) Chapter 16: Challenges
+(5:32:43) Chapter 17: Lambda & Higher Order Functions
+(5:53:30) Chapter 18: Classes & Objects
+(6:12:28) Chapter 19: Exceptions & Errors
+(6:24:13) Chapter 20: OOP Project
+(6:53:59) Chapter 21: Venv & PIP
+(7:24:07) Chapter 22: File Operations
+(7:46:16) Chapter 23: Final Project - Flask Web App
+
+👀 Visual Studio Code: https://code.visualstudio.com/
+
+Was this Python full course for beginners with nearly 9 hours of instruction helpful? If so, please share. Let me know your thoughts in the comments. 
+
+#python #full #course",Complete Python programming course explaining programming concepts and practical problem solving,0.84342057,0.3604037410871377,0.492600422832981,0.2630625188764724,10.0,gemini-3.5-flash-lite,Phase9E-B_v1,completed,1.0,0.677719422992722,7,5,0.253026171,0.07208074821742753,0.052612503775294486,0.3,Teaching Score
+Rq5gJVxz55Q,0.5609043192006159,0.109530754177536,65,Full Python Course,Programming,Python Full Course for Beginners (13 Hours) – From Zero to Hero,"Learn Python from scratch in this complete 13-hour course designed for beginners who want to build real programming confidence.
+- *Python Full Package* https://www.datawithbaraa.com/course/the-ultimate-python-mastery
+- *Python Handbook* https://academy.datawithbaraa.com/l/digital_download/998313/the-python-handbook
+- *Free Python materials* https://www.datawithbaraa.com/wiki/python
+- *Python course playlist* https://www.youtube.com/playlist?list=PLNcg_FV9n7qZGfFl2ANI_zISzNp257Lwn
+
+━━━━━━━━━━━━━━━━━━━━
+
+*🏆 My Academy (recommended)*
+- *SQL* https://www.datawithbaraa.com/course/sql-full-course-for-beginners
+- *SQL Handbook* https://academy.datawithbaraa.com/l/digital_download/1087406/the-sql-handbook
+- *Tableau* https://www.datawithbaraa.com/course/tableau-ultimate-full-course-for-beginners
+
+*🎓 Udemy*
+- *SQL* https://www.udemy.com/course/the-complete-sql-bootcamp-30-hours-go-from-zero-to-hero/?referralCode=D20781228C2EB8B98339
+- *Python* https://www.udemy.com/course/the-complete-python-bootcamp-13hours-go-from-zero-to-hero/?referralCode=776491A4119FF8AF41CA
+- *Tableau* https://www.udemy.com/course/the-tableau-ultimate-course-from-zero-to-hero/?referralCode=6544726FDC491A6B25EC
+
+*💼 LinkedIn Learning*
+- *Databricks for Data Analysts* https://www.linkedin.com/learning/databricks-for-data-analysts
+- *Claude Code for Data Analysis* https://www.linkedin.com/learning/claude-code-for-data-analysis-build-repeatable-reliable-workflows
+
+📬 *Newsletter for data friends*
+https://www.blog.datawithbaraa.com
+
+*Get 25% OFF DataCamp - My favourite platform to learn Data engineering and AI engineering hands-on*
+https://datacamp.pxf.io/JkPbe2
+
+━━━━━━━━━━━━━━━━━━━━
+
+📖 *Table of Content*
+0:00 Python Course Introduction
+2:07 Python Learning Roadmap
+5:55 What Is Python & How It Works
+12:48 Installing Python
+26:11 Comments & print()
+52:01 Variables
+1:05:39 User input()
+1:14:25 Python Data Types
+1:46:54 String Basics & Transformations
+2:16:56 Indexing & Slicing
+2:39:04 Search, Validation & Case Conversion
+2:59:31 Integer & Float, Types, Math
+3:11:33 Rounding, Random, Validation
+3:28:04 Boolean Values
+3:42:33 Comparison & Logical Operators
+4:06:13 Membership & Identity Operators
+4:19:19 If, Else, Elif
+4:40:34 Nested & Advanced Conditions
+4:57:33 Inline If & Match Case
+5:24:56 For Loops
+5:47:57 Break, Continue, Pass
+6:18:39 For-Else & Nested Loops
+6:40:52 While Loops
+7:10:04 Lists Overview
+7:19:40 Creating & Accessing Lists
+7:48:08 Unpacking & Analyzing
+8:19:18 Add, Remove & Update
+8:41:46 Sorting & Combining
+9:18:29 Iterables & Filtering
+9:41:38 Lambda & List Comprehension
+10:12:01 Tuples
+10:19:59 Sets
+10:38:12 Dictionaries
+11:09:45 Functions Introduction
+11:28:12 Function Parameters & Return
+12:20:31 Types of Python Functions
+12:46:09 Writing Clean Functions
+
+━━━━━━━━━━━━━━━━━━━━
+
+*CONNECT WITH ME*
+💬 Discord https://discord.gg/gsVJbMxKcA
+👨‍💻 LinkedIn https://www.linkedin.com/in/baraa-khatib-salkini/
+📸 Instagram https://www.instagram.com/datawithbaraa/
+🎥 TikTok https://www.tiktok.com/@datawithbaraa
+🧭 Notion Roadmaps https://www.notion.com/@datawithbaraa
+
+Note: some links above are affiliates. I may earn a small commission
+if you enroll. Thank you for supporting the channel.
+
+#python #learnpython #ai #dataanalytics #datascience #coding",28443,782.8833333333333,0.0221621672461414,0.7191011235955056,0.5507082350130686,5,5,"Python Full Course for Beginners (13 Hours) – From Zero to Hero Learn Python from scratch in this complete 13-hour course designed for beginners who want to build real programming confidence.
+- *Python Full Package* https://www.datawithbaraa.com/course/the-ultimate-python-mastery
+- *Python Handbook* https://academy.datawithbaraa.com/l/digital_download/998313/the-python-handbook
+- *Free Python materials* https://www.datawithbaraa.com/wiki/python
+- *Python course playlist* https://www.youtube.com/playlist?list=PLNcg_FV9n7qZGfFl2ANI_zISzNp257Lwn
+
+━━━━━━━━━━━━━━━━━━━━
+
+*🏆 My Academy (recommended)*
+- *SQL* https://www.datawithbaraa.com/course/sql-full-course-for-beginners
+- *SQL Handbook* https://academy.datawithbaraa.com/l/digital_download/1087406/the-sql-handbook
+- *Tableau* https://www.datawithbaraa.com/course/tableau-ultimate-full-course-for-beginners
+
+*🎓 Udemy*
+- *SQL* https://www.udemy.com/course/the-complete-sql-bootcamp-30-hours-go-from-zero-to-hero/?referralCode=D20781228C2EB8B98339
+- *Python* https://www.udemy.com/course/the-complete-python-bootcamp-13hours-go-from-zero-to-hero/?referralCode=776491A4119FF8AF41CA
+- *Tableau* https://www.udemy.com/course/the-tableau-ultimate-course-from-zero-to-hero/?referralCode=6544726FDC491A6B25EC
+
+*💼 LinkedIn Learning*
+- *Databricks for Data Analysts* https://www.linkedin.com/learning/databricks-for-data-analysts
+- *Claude Code for Data Analysis* https://www.linkedin.com/learning/claude-code-for-data-analysis-build-repeatable-reliable-workflows
+
+📬 *Newsletter for data friends*
+https://www.blog.datawithbaraa.com
+
+*Get 25% OFF DataCamp - My favourite platform to learn Data engineering and AI engineering hands-on*
+https://datacamp.pxf.io/JkPbe2
+
+━━━━━━━━━━━━━━━━━━━━
+
+📖 *Table of Content*
+0:00 Python Course Introduction
+2:07 Python Learning Roadmap
+5:55 What Is Python & How It Works
+12:48 Installing Python
+26:11 Comments & print()
+52:01 Variables
+1:05:39 User input()
+1:14:25 Python Data Types
+1:46:54 String Basics & Transformations
+2:16:56 Indexing & Slicing
+2:39:04 Search, Validation & Case Conversion
+2:59:31 Integer & Float, Types, Math
+3:11:33 Rounding, Random, Validation
+3:28:04 Boolean Values
+3:42:33 Comparison & Logical Operators
+4:06:13 Membership & Identity Operators
+4:19:19 If, Else, Elif
+4:40:34 Nested & Advanced Conditions
+4:57:33 Inline If & Match Case
+5:24:56 For Loops
+5:47:57 Break, Continue, Pass
+6:18:39 For-Else & Nested Loops
+6:40:52 While Loops
+7:10:04 Lists Overview
+7:19:40 Creating & Accessing Lists
+7:48:08 Unpacking & Analyzing
+8:19:18 Add, Remove & Update
+8:41:46 Sorting & Combining
+9:18:29 Iterables & Filtering
+9:41:38 Lambda & List Comprehension
+10:12:01 Tuples
+10:19:59 Sets
+10:38:12 Dictionaries
+11:09:45 Functions Introduction
+11:28:12 Function Parameters & Return
+12:20:31 Types of Python Functions
+12:46:09 Writing Clean Functions
+
+━━━━━━━━━━━━━━━━━━━━
+
+*CONNECT WITH ME*
+💬 Discord https://discord.gg/gsVJbMxKcA
+👨‍💻 LinkedIn https://www.linkedin.com/in/baraa-khatib-salkini/
+📸 Instagram https://www.instagram.com/datawithbaraa/
+🎥 TikTok https://www.tiktok.com/@datawithbaraa
+🧭 Notion Roadmaps https://www.notion.com/@datawithbaraa
+
+Note: some links above are affiliates. I may earn a small commission
+if you enroll. Thank you for supporting the channel.
+
+#python #learnpython #ai #dataanalytics #datascience #coding",Complete Python programming course explaining programming concepts and practical problem solving,0.8267616,0.5437193258635059,0.4849094567404426,0.2518923062182619,9.0,gemini-3.5-flash-lite,Phase9E-B_v1,completed,0.9,0.6771508064163536,8,6,0.24802848,0.10874386517270118,0.05037846124365239,0.27,Teaching Score
+DXK2wuQAbxg,0.4121667723484543,0.1927472638468516,41,Human Anatomy Course,Biology,Human Organs in the Body | 24 Hours to Master HUMAN ANATOMY,"Human Organs in the Body | 24 Hours to Master HUMAN ANATOMY. Human Organs in the Body | Human Anatomy 24 hours Study. Best Showcasing 3D video for Medical Institute.
+This is a really amazing video for companies and institutions to put on their reception and events showcasing and explaining human anatomy and some human organs with 3D representation.
+
+Chapters:
+00:00 Heart
+05:00 Human Brain
+27:55 Neck Muscles and Lateral Flexion
+29:51 Basic Human Anatomy and Systems in Human Body
+40:31 Skeletal System
+45:01 Muscular System
+48:51 Cardiovascular System
+54:39 Nervous System
+01:00:01 Respiratory System
+01:05:55 Digestive System
+01:10:57 Urinary System
+01:13:22 Endocrine system
+01:17:54 Lymphatic System
+01:24:37 Reproductive System
+01:26:28 Integumentary System
+
+Human Anatomy Complete Video A to Z : https://www.youtube.com/watch?v=JNTOahIeCfA (1 Hour Video - Useful for Postgraduate Study)",18335,1439.8666666666666,0.0142397175883398,0.449438202247191,0.4190528401371176,36,11,"Human Organs in the Body | 24 Hours to Master HUMAN ANATOMY Human Organs in the Body | 24 Hours to Master HUMAN ANATOMY. Human Organs in the Body | Human Anatomy 24 hours Study. Best Showcasing 3D video for Medical Institute.
+This is a really amazing video for companies and institutions to put on their reception and events showcasing and explaining human anatomy and some human organs with 3D representation.
+
+Chapters:
+00:00 Heart
+05:00 Human Brain
+27:55 Neck Muscles and Lateral Flexion
+29:51 Basic Human Anatomy and Systems in Human Body
+40:31 Skeletal System
+45:01 Muscular System
+48:51 Cardiovascular System
+54:39 Nervous System
+01:00:01 Respiratory System
+01:05:55 Digestive System
+01:10:57 Urinary System
+01:13:22 Endocrine system
+01:17:54 Lymphatic System
+01:24:37 Reproductive System
+01:26:28 Integumentary System
+
+Human Anatomy Complete Video A to Z : https://www.youtube.com/watch?v=JNTOahIeCfA (1 Hour Video - Useful for Postgraduate Study)","Complete human anatomy course explaining anatomical structures, functions, and biological concepts",0.8481693,1.0,0.5454545454545454,0.3398268398268397,5.0,gemini-3.5-flash-lite,Phase9E-B_v1,completed,0.5,0.6724161579653679,9,1,0.25445079,0.2,0.06796536796536794,0.15,Semantic Alignment
+_EmklI1OVYU,0.4058538874724656,0.1520444198962011,13,Full Python Course,Programming,Python Full Course for Beginners 2026 | Learn Python from Scratch FREE | Tab 47,"🔗 Master Python from scratch: https://www.upgradrise.com/ytcourses/python-programming-course
+
+Learn Python from scratch with this Complete Python Tutorial for Beginners. This video covers the core Python programming concepts you need to start building real programs and prepare for coding interviews.
+
+👉Click here to access the assignment and put your Python skills into practice : https://tab47.upgrad.com/python
+
+👉Click here to join our whatsapp community : https://chat.whatsapp.com/Gle4VzmtosNFbrRyAlHnkr
+
+In this Python tutorial, you’ll learn:
+
+Python Variables and Data Types
+Python Operators
+Python Strings and String Methods
+Python Lists, Tuples, Sets and Dictionaries
+Python Conditional Statements
+Python For Loop and While Loop
+Python Functions
+Python Exception Handling
+Python File Handling
+Python Input and Output
+Python Syntax and Core Programming Concepts
+
+Whether you’re a Python beginner, a student, aspiring Python developer, data analyst, data scientist, or someone starting your programming journey, this tutorial gives you a strong foundation in Python.
+
+#pythonfullcourse  #pythonfullcourseforbeginners2026 #pythonfullcourseplaylist #pythonfullcourseinhindi  #pythonfullcoursefordevelopers #pythonfullcourseinenglish #pythonfullcourseandprojects #pythonfullcourseforbeginners",423,715.0166666666667,0.0002006477159079,0.1348314606741573,0.3589390926877591,70,19,"Python Full Course for Beginners 2026 | Learn Python from Scratch FREE | Tab 47 🔗 Master Python from scratch: https://www.upgradrise.com/ytcourses/python-programming-course
+
+Learn Python from scratch with this Complete Python Tutorial for Beginners. This video covers the core Python programming concepts you need to start building real programs and prepare for coding interviews.
+
+👉Click here to access the assignment and put your Python skills into practice : https://tab47.upgrad.com/python
+
+👉Click here to join our whatsapp community : https://chat.whatsapp.com/Gle4VzmtosNFbrRyAlHnkr
+
+In this Python tutorial, you’ll learn:
+
+Python Variables and Data Types
+Python Operators
+Python Strings and String Methods
+Python Lists, Tuples, Sets and Dictionaries
+Python Conditional Statements
+Python For Loop and While Loop
+Python Functions
+Python Exception Handling
+Python File Handling
+Python Input and Output
+Python Syntax and Core Programming Concepts
+
+Whether you’re a Python beginner, a student, aspiring Python developer, data analyst, data scientist, or someone starting your programming journey, this tutorial gives you a strong foundation in Python.
+
+#pythonfullcourse  #pythonfullcourseforbeginners2026 #pythonfullcourseplaylist #pythonfullcourseinhindi  #pythonfullcoursefordevelopers #pythonfullcourseinenglish #pythonfullcourseandprojects #pythonfullcourseforbeginners",Complete Python programming course explaining programming concepts and practical problem solving,0.83875716,0.4965853319751829,0.5909090909090909,0.4058441558441558,8.0,gemini-3.5-flash-lite,Phase9E-B_v1,completed,0.8,0.6721130455638678,10,7,0.25162714799999997,0.09931706639503658,0.08116883116883117,0.24,Semantic Alignment

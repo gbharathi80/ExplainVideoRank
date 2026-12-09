@@ -1,0 +1,15 @@
+{
+  "cohort_size": 99,
+  "domain_counts": {
+    "Biology": 20,
+    "Data Science": 20,
+    "Mathematics": 20,
+    "Physics": 19,
+    "Programming": 20
+  },
+  "cohort_fingerprint": "55dc45df4ca0390f9a0ec23fd38bb7a82e8dff7342a75ebd4878349e9799ceee",
+  "phase9c_rows": 99,
+  "phase9d_rows": 99,
+  "phase9e_rows": 99,
+  "phase9f_rows": 99
+}

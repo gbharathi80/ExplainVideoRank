@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-12-04T18:02:17.472775",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "pytorch": "2.14.1+cpu",
+  "numpy": "2.4.6",
+  "cuda_available": false,
+  "gpu": null,
+  "variable_count": 1089,
+  "skipped_variables": [
+    {
+      "name": "exit",
+      "reason": "Can't get local object 'mpl_runner.<locals>.mpl_execfile'"
+    },
+    {
+      "name": "quit",
+      "reason": "Can't get local object 'mpl_runner.<locals>.mpl_execfile'"
+    },
+    {
+      "name": "pd",
+      "reason": "cannot pickle 'module' object"
+    },
+    {
+      "name": "f",
+      "reason": "cannot pickle 'TextIOWrapper' instances"
+    },
+    {
+      "name": "stats",
+      "reason": "cannot pickle 'module' object"
+    },
+    {
+      "name": "glob",
+      "reason": "cannot pickle 'module' object"
+    },
+    {
+      "name": "inspect",
+      "reason": "cannot pickle 'module' object"
+    },
+    {
+      "name": "ast",
+      "reason": "cannot pickle 'module' object"
+    },
+    {
+      "name": "time",
+      "reason": "cannot pickle 'module' object"
+    },
+    {
+      "name": "scipy",
+      "reason": "cannot pickle 'module' object"
+    },
+    {
+      "name": "re",
+      "reason": "cannot pickle 'module' object"
+    },
+    {
+      "name": "ip",
+      "reason": "Can't get local object 'mpl_runner.<locals>.mpl_execfile'"
+    }
+  ],
+  "model_count": 0,
+  "optimizer_count": 0,
+  "previous_checkpoint": "/content/drive/MyDrive/VERSION_17_RUNTIME_CHECKPOINT_20261204_145927"
+}

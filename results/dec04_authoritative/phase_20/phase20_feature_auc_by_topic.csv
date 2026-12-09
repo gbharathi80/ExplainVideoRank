@@ -1,0 +1,325 @@
+domain,topic,feature,auc,video_count,accepted_count,rejected_count
+Agile Scrum,What is a sprint?,semantic_alignment,0.7777777777777778,20,2,18
+Agile Scrum,What is a sprint?,teaching_score,0.4444444444444444,20,2,18
+Agile Scrum,What is a sprint?,intrinsic_quality_score,0.6944444444444444,20,2,18
+Agile Scrum,What is a sprint?,fes_full,0.5555555555555556,20,2,18
+Agile Scrum,What is a sprint?,engagement_strength,0.5138888888888888,20,2,18
+Agile Scrum,What is a sprint?,hybrid_score,0.7222222222222222,20,2,18
+Agile Scrum,What is the difference between scrum and canban?,semantic_alignment,0.609375,20,4,16
+Agile Scrum,What is the difference between scrum and canban?,teaching_score,0.734375,20,4,16
+Agile Scrum,What is the difference between scrum and canban?,intrinsic_quality_score,0.875,20,4,16
+Agile Scrum,What is the difference between scrum and canban?,fes_full,0.53125,20,4,16
+Agile Scrum,What is the difference between scrum and canban?,engagement_strength,0.46875,20,4,16
+Agile Scrum,What is the difference between scrum and canban?,hybrid_score,0.703125,20,4,16
+Agile Scrum,What is the role of product owner?,semantic_alignment,0.8125,16,4,12
+Agile Scrum,What is the role of product owner?,teaching_score,0.625,16,4,12
+Agile Scrum,What is the role of product owner?,intrinsic_quality_score,0.8124999999999999,16,4,12
+Agile Scrum,What is the role of product owner?,fes_full,0.8125,16,4,12
+Agile Scrum,What is the role of product owner?,engagement_strength,0.23958333333333331,16,4,12
+Agile Scrum,What is the role of product owner?,hybrid_score,0.7916666666666666,16,4,12
+Agile Scrum,difference between agile and scrum?,semantic_alignment,0.8333333333333333,17,3,14
+Agile Scrum,difference between agile and scrum?,teaching_score,0.3928571428571428,17,3,14
+Agile Scrum,difference between agile and scrum?,intrinsic_quality_score,0.8571428571428572,17,3,14
+Agile Scrum,difference between agile and scrum?,fes_full,0.4285714285714285,17,3,14
+Agile Scrum,difference between agile and scrum?,engagement_strength,0.369047619047619,17,3,14
+Agile Scrum,difference between agile and scrum?,hybrid_score,0.6428571428571428,17,3,14
+Agile Scrum,what is the role of scrum master?,semantic_alignment,0.8235294117647058,19,2,17
+Agile Scrum,what is the role of scrum master?,teaching_score,0.6617647058823529,19,2,17
+Agile Scrum,what is the role of scrum master?,intrinsic_quality_score,0.7647058823529411,19,2,17
+Agile Scrum,what is the role of scrum master?,fes_full,0.5294117647058824,19,2,17
+Agile Scrum,what is the role of scrum master?,engagement_strength,0.4411764705882353,19,2,17
+Agile Scrum,what is the role of scrum master?,hybrid_score,0.6470588235294117,19,2,17
+Learn LaTex,Graphics in latex: including images and creating diagrams,semantic_alignment,0.6166666666666667,16,10,6
+Learn LaTex,Graphics in latex: including images and creating diagrams,teaching_score,0.29166666666666663,16,10,6
+Learn LaTex,Graphics in latex: including images and creating diagrams,intrinsic_quality_score,0.5166666666666666,16,10,6
+Learn LaTex,Graphics in latex: including images and creating diagrams,fes_full,0.16666666666666669,16,10,6
+Learn LaTex,Graphics in latex: including images and creating diagrams,engagement_strength,0.41666666666666663,16,10,6
+Learn LaTex,Graphics in latex: including images and creating diagrams,hybrid_score,0.33333333333333337,16,10,6
+Learn LaTex,Latex document class,semantic_alignment,0.8166666666666667,16,6,10
+Learn LaTex,Latex document class,teaching_score,0.31666666666666665,16,6,10
+Learn LaTex,Latex document class,intrinsic_quality_score,0.8166666666666667,16,6,10
+Learn LaTex,Latex document class,fes_full,0.39999999999999997,16,6,10
+Learn LaTex,Latex document class,engagement_strength,0.07499999999999998,16,6,10
+Learn LaTex,Latex document class,hybrid_score,0.6333333333333333,16,6,10
+Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",semantic_alignment,0.8863636363636362,15,4,11
+Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",teaching_score,0.7613636363636364,15,4,11
+Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",intrinsic_quality_score,0.9318181818181818,15,4,11
+Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",fes_full,0.8409090909090909,15,4,11
+Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",engagement_strength,0.5795454545454546,15,4,11
+Learn LaTex,"Latex for scientific writing: equations, formulas, and symbols",hybrid_score,1.0,15,4,11
+Learn LaTex,Lists in latex,semantic_alignment,0.7142857142857143,18,14,4
+Learn LaTex,Lists in latex,teaching_score,0.5625,18,14,4
+Learn LaTex,Lists in latex,intrinsic_quality_score,0.5178571428571428,18,14,4
+Learn LaTex,Lists in latex,fes_full,0.4910714285714286,18,14,4
+Learn LaTex,Lists in latex,engagement_strength,0.39285714285714285,18,14,4
+Learn LaTex,Lists in latex,hybrid_score,0.5357142857142857,18,14,4
+Learn LaTex,Register account on Overleaf,semantic_alignment,0.76,10,5,5
+Learn LaTex,Register account on Overleaf,teaching_score,0.38,10,5,5
+Learn LaTex,Register account on Overleaf,intrinsic_quality_score,0.68,10,5,5
+Learn LaTex,Register account on Overleaf,fes_full,0.4800000000000001,10,5,5
+Learn LaTex,Register account on Overleaf,engagement_strength,0.48000000000000004,10,5,5
+Learn LaTex,Register account on Overleaf,hybrid_score,0.44,10,5,5
+Learn LaTex,"Section, paragraph in latex",semantic_alignment,0.7500000000000001,15,8,7
+Learn LaTex,"Section, paragraph in latex",teaching_score,0.4285714285714286,15,8,7
+Learn LaTex,"Section, paragraph in latex",intrinsic_quality_score,0.6785714285714285,15,8,7
+Learn LaTex,"Section, paragraph in latex",fes_full,0.4910714285714286,15,8,7
+Learn LaTex,"Section, paragraph in latex",engagement_strength,0.4196428571428572,15,8,7
+Learn LaTex,"Section, paragraph in latex",hybrid_score,0.75,15,8,7
+Learn LaTex,Tables in latex,semantic_alignment,0.609375,16,8,8
+Learn LaTex,Tables in latex,teaching_score,0.7109375,16,8,8
+Learn LaTex,Tables in latex,intrinsic_quality_score,0.5625,16,8,8
+Learn LaTex,Tables in latex,fes_full,0.359375,16,8,8
+Learn LaTex,Tables in latex,engagement_strength,0.5390625,16,8,8
+Learn LaTex,Tables in latex,hybrid_score,0.515625,16,8,8
+Machine Learning,Cross Validation,semantic_alignment,0.6666666666666667,17,8,9
+Machine Learning,Cross Validation,teaching_score,0.2569444444444444,17,8,9
+Machine Learning,Cross Validation,intrinsic_quality_score,0.23611111111111113,17,8,9
+Machine Learning,Cross Validation,fes_full,0.6527777777777778,17,8,9
+Machine Learning,Cross Validation,engagement_strength,0.7430555555555556,17,8,9
+Machine Learning,Cross Validation,hybrid_score,0.2916666666666667,17,8,9
+Machine Learning,Density-based Clustering,semantic_alignment,0.7,14,4,10
+Machine Learning,Density-based Clustering,teaching_score,0.3125,14,4,10
+Machine Learning,Density-based Clustering,intrinsic_quality_score,0.47500000000000003,14,4,10
+Machine Learning,Density-based Clustering,fes_full,0.75,14,4,10
+Machine Learning,Density-based Clustering,engagement_strength,0.45000000000000007,14,4,10
+Machine Learning,Density-based Clustering,hybrid_score,0.49999999999999994,14,4,10
+Machine Learning,Gradient Descent,semantic_alignment,0.625,18,4,14
+Machine Learning,Gradient Descent,teaching_score,0.6964285714285715,18,4,14
+Machine Learning,Gradient Descent,intrinsic_quality_score,0.6607142857142857,18,4,14
+Machine Learning,Gradient Descent,fes_full,0.8571428571428571,18,4,14
+Machine Learning,Gradient Descent,engagement_strength,0.5982142857142857,18,4,14
+Machine Learning,Gradient Descent,hybrid_score,0.6964285714285714,18,4,14
+Machine Learning,Hierarchical Clustering,semantic_alignment,0.33333333333333326,16,3,13
+Machine Learning,Hierarchical Clustering,teaching_score,0.641025641025641,16,3,13
+Machine Learning,Hierarchical Clustering,intrinsic_quality_score,0.641025641025641,16,3,13
+Machine Learning,Hierarchical Clustering,fes_full,0.5128205128205128,16,3,13
+Machine Learning,Hierarchical Clustering,engagement_strength,0.15384615384615385,16,3,13
+Machine Learning,Hierarchical Clustering,hybrid_score,0.5897435897435896,16,3,13
+Machine Learning,K-Means Clustering Algorithm,semantic_alignment,0.5625,18,2,16
+Machine Learning,K-Means Clustering Algorithm,teaching_score,0.546875,18,2,16
+Machine Learning,K-Means Clustering Algorithm,intrinsic_quality_score,0.59375,18,2,16
+Machine Learning,K-Means Clustering Algorithm,fes_full,0.9375,18,2,16
+Machine Learning,K-Means Clustering Algorithm,engagement_strength,0.875,18,2,16
+Machine Learning,K-Means Clustering Algorithm,hybrid_score,0.96875,18,2,16
+Machine Learning,Linear Regression,semantic_alignment,0.33333333333333337,18,3,15
+Machine Learning,Linear Regression,teaching_score,0.711111111111111,18,3,15
+Machine Learning,Linear Regression,intrinsic_quality_score,0.4,18,3,15
+Machine Learning,Linear Regression,fes_full,0.888888888888889,18,3,15
+Machine Learning,Linear Regression,engagement_strength,0.8666666666666667,18,3,15
+Machine Learning,Linear Regression,hybrid_score,0.8,18,3,15
+Machine Learning,Logistic Regression,semantic_alignment,0.6285714285714286,19,5,14
+Machine Learning,Logistic Regression,teaching_score,0.35714285714285715,19,5,14
+Machine Learning,Logistic Regression,intrinsic_quality_score,0.8285714285714286,19,5,14
+Machine Learning,Logistic Regression,fes_full,0.3,19,5,14
+Machine Learning,Logistic Regression,engagement_strength,0.35714285714285715,19,5,14
+Machine Learning,Logistic Regression,hybrid_score,0.4714285714285714,19,5,14
+Machine Learning,Overfitting vs Underfitting,semantic_alignment,0.3928571428571429,11,4,7
+Machine Learning,Overfitting vs Underfitting,teaching_score,0.8214285714285714,11,4,7
+Machine Learning,Overfitting vs Underfitting,intrinsic_quality_score,0.4285714285714286,11,4,7
+Machine Learning,Overfitting vs Underfitting,fes_full,0.75,11,4,7
+Machine Learning,Overfitting vs Underfitting,engagement_strength,0.9642857142857143,11,4,7
+Machine Learning,Overfitting vs Underfitting,hybrid_score,0.7142857142857143,11,4,7
+Machine Learning,Regression vs Classification,semantic_alignment,1.0,15,8,7
+Machine Learning,Regression vs Classification,teaching_score,0.3482142857142857,15,8,7
+Machine Learning,Regression vs Classification,intrinsic_quality_score,0.9285714285714286,15,8,7
+Machine Learning,Regression vs Classification,fes_full,0.6428571428571429,15,8,7
+Machine Learning,Regression vs Classification,engagement_strength,0.33035714285714285,15,8,7
+Machine Learning,Regression vs Classification,hybrid_score,0.7142857142857142,15,8,7
+Machine Learning,Regularization,semantic_alignment,0.75,18,2,16
+Machine Learning,Regularization,teaching_score,0.6875,18,2,16
+Machine Learning,Regularization,intrinsic_quality_score,0.53125,18,2,16
+Machine Learning,Regularization,fes_full,0.375,18,2,16
+Machine Learning,Regularization,engagement_strength,0.5,18,2,16
+Machine Learning,Regularization,hybrid_score,0.4375,18,2,16
+Machine Learning,Resampling Method: Bootstrapping,semantic_alignment,0.65,19,4,15
+Machine Learning,Resampling Method: Bootstrapping,teaching_score,0.7333333333333334,19,4,15
+Machine Learning,Resampling Method: Bootstrapping,intrinsic_quality_score,0.7,19,4,15
+Machine Learning,Resampling Method: Bootstrapping,fes_full,0.5333333333333333,19,4,15
+Machine Learning,Resampling Method: Bootstrapping,engagement_strength,0.8333333333333334,19,4,15
+Machine Learning,Resampling Method: Bootstrapping,hybrid_score,0.6499999999999999,19,4,15
+Machine Learning,Supervised Learning vs Unsupervised Learning,semantic_alignment,0.6142857142857142,17,10,7
+Machine Learning,Supervised Learning vs Unsupervised Learning,teaching_score,0.6428571428571429,17,10,7
+Machine Learning,Supervised Learning vs Unsupervised Learning,intrinsic_quality_score,0.6714285714285714,17,10,7
+Machine Learning,Supervised Learning vs Unsupervised Learning,fes_full,0.7428571428571429,17,10,7
+Machine Learning,Supervised Learning vs Unsupervised Learning,engagement_strength,0.65,17,10,7
+Machine Learning,Supervised Learning vs Unsupervised Learning,hybrid_score,0.7999999999999999,17,10,7
+Prompt Engineering,Chain of Thought Prompting,semantic_alignment,0.9090909090909091,19,11,8
+Prompt Engineering,Chain of Thought Prompting,teaching_score,0.5909090909090908,19,11,8
+Prompt Engineering,Chain of Thought Prompting,intrinsic_quality_score,0.6590909090909091,19,11,8
+Prompt Engineering,Chain of Thought Prompting,fes_full,0.1477272727272727,19,11,8
+Prompt Engineering,Chain of Thought Prompting,engagement_strength,0.2272727272727273,19,11,8
+Prompt Engineering,Chain of Thought Prompting,hybrid_score,0.4431818181818181,19,11,8
+Prompt Engineering,Iterative Prompting,semantic_alignment,0.9076923076923077,18,5,13
+Prompt Engineering,Iterative Prompting,teaching_score,0.6384615384615384,18,5,13
+Prompt Engineering,Iterative Prompting,intrinsic_quality_score,0.9076923076923076,18,5,13
+Prompt Engineering,Iterative Prompting,fes_full,0.8461538461538461,18,5,13
+Prompt Engineering,Iterative Prompting,engagement_strength,0.4846153846153846,18,5,13
+Prompt Engineering,Iterative Prompting,hybrid_score,0.8,18,5,13
+Prompt Engineering,Prompt Elements,semantic_alignment,0.6071428571428571,19,7,12
+Prompt Engineering,Prompt Elements,teaching_score,0.6666666666666666,19,7,12
+Prompt Engineering,Prompt Elements,intrinsic_quality_score,0.6785714285714286,19,7,12
+Prompt Engineering,Prompt Elements,fes_full,0.494047619047619,19,7,12
+Prompt Engineering,Prompt Elements,engagement_strength,0.35714285714285715,19,7,12
+Prompt Engineering,Prompt Elements,hybrid_score,0.7619047619047619,19,7,12
+Prompt Engineering,Simplified Large Language Model definition - GPT,semantic_alignment,0.5833333333333333,18,6,12
+Prompt Engineering,Simplified Large Language Model definition - GPT,teaching_score,0.4513888888888889,18,6,12
+Prompt Engineering,Simplified Large Language Model definition - GPT,intrinsic_quality_score,0.4722222222222222,18,6,12
+Prompt Engineering,Simplified Large Language Model definition - GPT,fes_full,0.5277777777777778,18,6,12
+Prompt Engineering,Simplified Large Language Model definition - GPT,engagement_strength,0.47916666666666663,18,6,12
+Prompt Engineering,Simplified Large Language Model definition - GPT,hybrid_score,0.5,18,6,12
+Prompt Engineering,System Prompts in LLM,semantic_alignment,0.4411764705882353,19,2,17
+Prompt Engineering,System Prompts in LLM,teaching_score,0.7647058823529411,19,2,17
+Prompt Engineering,System Prompts in LLM,intrinsic_quality_score,0.5,19,2,17
+Prompt Engineering,System Prompts in LLM,fes_full,0.29411764705882354,19,2,17
+Prompt Engineering,System Prompts in LLM,engagement_strength,0.4117647058823529,19,2,17
+Prompt Engineering,System Prompts in LLM,hybrid_score,0.3235294117647059,19,2,17
+Prompt Engineering,What is Prompt Engineering?,semantic_alignment,0.7142857142857143,19,5,14
+Prompt Engineering,What is Prompt Engineering?,teaching_score,0.1928571428571429,19,5,14
+Prompt Engineering,What is Prompt Engineering?,intrinsic_quality_score,0.4285714285714286,19,5,14
+Prompt Engineering,What is Prompt Engineering?,fes_full,0.3857142857142857,19,5,14
+Prompt Engineering,What is Prompt Engineering?,engagement_strength,0.16428571428571428,19,5,14
+Prompt Engineering,What is Prompt Engineering?,hybrid_score,0.4285714285714286,19,5,14
+Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",semantic_alignment,0.8030303030303029,17,11,6
+Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",teaching_score,0.3484848484848485,17,11,6
+Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",intrinsic_quality_score,0.5606060606060606,17,11,6
+Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",fes_full,0.24242424242424243,17,11,6
+Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",engagement_strength,0.09848484848484848,17,11,6
+Prompt Engineering,"Zero-Shot, One-shot and Few-shot Prompting",hybrid_score,0.5606060606060607,17,11,6
+Time Management,Parkinson’s Law,semantic_alignment,0.4305555555555556,18,6,12
+Time Management,Parkinson’s Law,teaching_score,0.6111111111111112,18,6,12
+Time Management,Parkinson’s Law,intrinsic_quality_score,0.3611111111111111,18,6,12
+Time Management,Parkinson’s Law,fes_full,0.48611111111111116,18,6,12
+Time Management,Parkinson’s Law,engagement_strength,0.3680555555555556,18,6,12
+Time Management,Parkinson’s Law,hybrid_score,0.3194444444444444,18,6,12
+Time Management,Setting SMART Goals,semantic_alignment,0.6909090909090909,16,11,5
+Time Management,Setting SMART Goals,teaching_score,0.6636363636363636,16,11,5
+Time Management,Setting SMART Goals,intrinsic_quality_score,0.6,16,11,5
+Time Management,Setting SMART Goals,fes_full,0.43636363636363634,16,11,5
+Time Management,Setting SMART Goals,engagement_strength,0.6272727272727272,16,11,5
+Time Management,Setting SMART Goals,hybrid_score,0.509090909090909,16,11,5
+Time Management,Time Management : Getting Things Done (GTD) Method,semantic_alignment,0.7530864197530864,18,9,9
+Time Management,Time Management : Getting Things Done (GTD) Method,teaching_score,0.7098765432098765,18,9,9
+Time Management,Time Management : Getting Things Done (GTD) Method,intrinsic_quality_score,0.6049382716049383,18,9,9
+Time Management,Time Management : Getting Things Done (GTD) Method,fes_full,0.691358024691358,18,9,9
+Time Management,Time Management : Getting Things Done (GTD) Method,engagement_strength,0.617283950617284,18,9,9
+Time Management,Time Management : Getting Things Done (GTD) Method,hybrid_score,0.8518518518518519,18,9,9
+Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",semantic_alignment,0.5679012345679013,18,9,9
+Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",teaching_score,0.3024691358024691,18,9,9
+Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",intrinsic_quality_score,0.41975308641975306,18,9,9
+Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",fes_full,0.4197530864197531,18,9,9
+Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",engagement_strength,0.345679012345679,18,9,9
+Time Management,"Time Management : Pareto Analysis (a.k.a., the 80/20 rule)",hybrid_score,0.45679012345679015,18,9,9
+Time Management,Time Management : Pomodoro Technique,semantic_alignment,0.8787878787878788,14,11,3
+Time Management,Time Management : Pomodoro Technique,teaching_score,0.4696969696969697,14,11,3
+Time Management,Time Management : Pomodoro Technique,intrinsic_quality_score,0.45454545454545453,14,11,3
+Time Management,Time Management : Pomodoro Technique,fes_full,0.36363636363636365,14,11,3
+Time Management,Time Management : Pomodoro Technique,engagement_strength,0.13636363636363635,14,11,3
+Time Management,Time Management : Pomodoro Technique,hybrid_score,0.45454545454545453,14,11,3
+Time Management,Time Management : Time Blocking Method,semantic_alignment,0.8901098901098901,20,7,13
+Time Management,Time Management : Time Blocking Method,teaching_score,0.489010989010989,20,7,13
+Time Management,Time Management : Time Blocking Method,intrinsic_quality_score,0.6263736263736264,20,7,13
+Time Management,Time Management : Time Blocking Method,fes_full,0.2747252747252747,20,7,13
+Time Management,Time Management : Time Blocking Method,engagement_strength,0.2692307692307692,20,7,13
+Time Management,Time Management : Time Blocking Method,hybrid_score,0.47252747252747257,20,7,13
+Time Management,Time is a limited resource,semantic_alignment,0.75,12,6,6
+Time Management,Time is a limited resource,teaching_score,0.38888888888888895,12,6,6
+Time Management,Time is a limited resource,intrinsic_quality_score,0.7777777777777778,12,6,6
+Time Management,Time is a limited resource,fes_full,0.5972222222222223,12,6,6
+Time Management,Time is a limited resource,engagement_strength,0.4861111111111111,12,6,6
+Time Management,Time is a limited resource,hybrid_score,0.6944444444444445,12,6,6
+Python Programming,Arithmetics in Python,semantic_alignment,0.1333333333333333,16,1,15
+Python Programming,Arithmetics in Python,teaching_score,0.26666666666666666,16,1,15
+Python Programming,Arithmetics in Python,intrinsic_quality_score,0.4,16,1,15
+Python Programming,Arithmetics in Python,fes_full,0.8,16,1,15
+Python Programming,Arithmetics in Python,engagement_strength,0.9333333333333333,16,1,15
+Python Programming,Arithmetics in Python,hybrid_score,0.4666666666666667,16,1,15
+Python Programming,Comments in Python,semantic_alignment,0.6666666666666666,9,6,3
+Python Programming,Comments in Python,teaching_score,0.7777777777777779,9,6,3
+Python Programming,Comments in Python,intrinsic_quality_score,0.6666666666666666,9,6,3
+Python Programming,Comments in Python,fes_full,0.6111111111111112,9,6,3
+Python Programming,Comments in Python,engagement_strength,0.5833333333333335,9,6,3
+Python Programming,Comments in Python,hybrid_score,0.6666666666666666,9,6,3
+Python Programming,Conditions in Python,semantic_alignment,0.6122448979591837,14,7,7
+Python Programming,Conditions in Python,teaching_score,0.47959183673469385,14,7,7
+Python Programming,Conditions in Python,intrinsic_quality_score,0.489795918367347,14,7,7
+Python Programming,Conditions in Python,fes_full,0.3877551020408163,14,7,7
+Python Programming,Conditions in Python,engagement_strength,0.5102040816326531,14,7,7
+Python Programming,Conditions in Python,hybrid_score,0.46938775510204084,14,7,7
+Python Programming,Dictionaries in Python,semantic_alignment,0.6571428571428571,17,7,10
+Python Programming,Dictionaries in Python,teaching_score,0.6499999999999999,17,7,10
+Python Programming,Dictionaries in Python,intrinsic_quality_score,0.7428571428571428,17,7,10
+Python Programming,Dictionaries in Python,fes_full,0.6857142857142857,17,7,10
+Python Programming,Dictionaries in Python,engagement_strength,0.6642857142857141,17,7,10
+Python Programming,Dictionaries in Python,hybrid_score,0.7857142857142857,17,7,10
+Python Programming,Error Handling in Python,semantic_alignment,0.375,15,8,7
+Python Programming,Error Handling in Python,teaching_score,0.48214285714285715,15,8,7
+Python Programming,Error Handling in Python,intrinsic_quality_score,0.2857142857142857,15,8,7
+Python Programming,Error Handling in Python,fes_full,0.7678571428571428,15,8,7
+Python Programming,Error Handling in Python,engagement_strength,0.4285714285714286,15,8,7
+Python Programming,Error Handling in Python,hybrid_score,0.6071428571428571,15,8,7
+Python Programming,Functions in Python,semantic_alignment,0.5625,14,8,6
+Python Programming,Functions in Python,teaching_score,0.47916666666666674,14,8,6
+Python Programming,Functions in Python,intrinsic_quality_score,0.6041666666666666,14,8,6
+Python Programming,Functions in Python,fes_full,0.8333333333333334,14,8,6
+Python Programming,Functions in Python,engagement_strength,0.8541666666666667,14,8,6
+Python Programming,Functions in Python,hybrid_score,0.75,14,8,6
+Python Programming,Introducing Python,semantic_alignment,0.7619047619047619,17,3,14
+Python Programming,Introducing Python,teaching_score,0.35714285714285715,17,3,14
+Python Programming,Introducing Python,intrinsic_quality_score,0.5476190476190477,17,3,14
+Python Programming,Introducing Python,fes_full,0.47619047619047616,17,3,14
+Python Programming,Introducing Python,engagement_strength,0.4047619047619047,17,3,14
+Python Programming,Introducing Python,hybrid_score,0.5952380952380952,17,3,14
+Python Programming,Lists in Python,semantic_alignment,0.6000000000000001,19,4,15
+Python Programming,Lists in Python,teaching_score,0.7083333333333334,19,4,15
+Python Programming,Lists in Python,intrinsic_quality_score,0.5166666666666667,19,4,15
+Python Programming,Lists in Python,fes_full,0.5499999999999999,19,4,15
+Python Programming,Lists in Python,engagement_strength,0.6083333333333334,19,4,15
+Python Programming,Lists in Python,hybrid_score,0.5,19,4,15
+Python Programming,Numeric Data Types in Python,semantic_alignment,0.6428571428571428,15,7,8
+Python Programming,Numeric Data Types in Python,teaching_score,0.7678571428571428,15,7,8
+Python Programming,Numeric Data Types in Python,intrinsic_quality_score,0.5714285714285714,15,7,8
+Python Programming,Numeric Data Types in Python,fes_full,0.39285714285714285,15,7,8
+Python Programming,Numeric Data Types in Python,engagement_strength,0.18749999999999997,15,7,8
+Python Programming,Numeric Data Types in Python,hybrid_score,0.4821428571428571,15,7,8
+Python Programming,Strings in Python,semantic_alignment,0.8611111111111112,13,4,9
+Python Programming,Strings in Python,teaching_score,0.5277777777777778,13,4,9
+Python Programming,Strings in Python,intrinsic_quality_score,0.8888888888888888,13,4,9
+Python Programming,Strings in Python,fes_full,0.7777777777777779,13,4,9
+Python Programming,Strings in Python,engagement_strength,0.33333333333333337,13,4,9
+Python Programming,Strings in Python,hybrid_score,0.9166666666666667,13,4,9
+stress management and mental health,Acute vs Chronic Stress,semantic_alignment,0.6527777777777778,17,8,9
+stress management and mental health,Acute vs Chronic Stress,teaching_score,0.6180555555555556,17,8,9
+stress management and mental health,Acute vs Chronic Stress,intrinsic_quality_score,0.5833333333333334,17,8,9
+stress management and mental health,Acute vs Chronic Stress,fes_full,0.4652777777777778,17,8,9
+stress management and mental health,Acute vs Chronic Stress,engagement_strength,0.5,17,8,9
+stress management and mental health,Acute vs Chronic Stress,hybrid_score,0.5277777777777777,17,8,9
+stress management and mental health,Body's reaction to Stress,semantic_alignment,0.7142857142857143,16,9,7
+stress management and mental health,Body's reaction to Stress,teaching_score,0.6507936507936507,16,9,7
+stress management and mental health,Body's reaction to Stress,intrinsic_quality_score,0.746031746031746,16,9,7
+stress management and mental health,Body's reaction to Stress,fes_full,0.8412698412698413,16,9,7
+stress management and mental health,Body's reaction to Stress,engagement_strength,0.4365079365079365,16,9,7
+stress management and mental health,Body's reaction to Stress,hybrid_score,0.8095238095238095,16,9,7
+stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,semantic_alignment,0.7428571428571429,17,10,7
+stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,teaching_score,0.6000000000000001,17,10,7
+stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,intrinsic_quality_score,0.8285714285714286,17,10,7
+stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,fes_full,0.5357142857142858,17,10,7
+stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,engagement_strength,0.40714285714285714,17,10,7
+stress management and mental health,Eustress vs Distress: Understanding Positive and Negative Stress,hybrid_score,0.7714285714285715,17,10,7
+stress management and mental health,Stress vs Stressors,semantic_alignment,0.7272727272727272,14,3,11
+stress management and mental health,Stress vs Stressors,teaching_score,0.5909090909090909,14,3,11
+stress management and mental health,Stress vs Stressors,intrinsic_quality_score,0.6363636363636364,14,3,11
+stress management and mental health,Stress vs Stressors,fes_full,0.5303030303030303,14,3,11
+stress management and mental health,Stress vs Stressors,engagement_strength,0.46969696969696967,14,3,11
+stress management and mental health,Stress vs Stressors,hybrid_score,0.5757575757575758,14,3,11
+First Aid Training,First aid: Burn treatment techniques,semantic_alignment,0.4920634920634921,16,7,9
+First Aid Training,First aid: Burn treatment techniques,teaching_score,0.1825396825396825,16,7,9
+First Aid Training,First aid: Burn treatment techniques,intrinsic_quality_score,0.5079365079365079,16,7,9
+First Aid Training,First aid: Burn treatment techniques,fes_full,0.4126984126984127,16,7,9
+First Aid Training,First aid: Burn treatment techniques,engagement_strength,0.22222222222222227,16,7,9
+First Aid Training,First aid: Burn treatment techniques,hybrid_score,0.4444444444444445,16,7,9
+First Aid Training,Techniques for controlling bleeding,semantic_alignment,0.3650793650793651,16,9,7
+First Aid Training,Techniques for controlling bleeding,teaching_score,0.7063492063492064,16,9,7
+First Aid Training,Techniques for controlling bleeding,intrinsic_quality_score,0.2698412698412699,16,9,7
+First Aid Training,Techniques for controlling bleeding,fes_full,0.6825396825396826,16,9,7
+First Aid Training,Techniques for controlling bleeding,engagement_strength,0.7380952380952381,16,9,7
+First Aid Training,Techniques for controlling bleeding,hybrid_score,0.34920634920634924,16,9,7

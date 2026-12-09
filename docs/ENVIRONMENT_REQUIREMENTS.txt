@@ -1,0 +1,31 @@
+# Consolidated Environment Requirements (Observed from V17, V18, and Manuscript)
+# Note: Colab runtime environments differed slightly across V17 (GPU), V18 (CPU), and Oct 7 manuscript.
+
+## Version 17 Runtime Checkpoint (GPU Run - 2026-12-04 14:59:27)
+# Platform: Linux-6.6.159+-x86_64-with-glibc2.39
+# GPU: NVIDIA Tesla T4 (cuda_available: true)
+# Python: 3.13.16
+torch==2.14.1+cu130
+numpy==2.4.6
+pandas==2.2.3
+transformers==5.24.0
+sentence-transformers==5.7.0
+scikit-learn==1.6.1
+scipy==1.16.3
+statsmodels
+google-genai
+
+## Version 18 Runtime Checkpoint (CPU Run - 2026-12-04 18:02:02)
+# Platform: Linux-6.6.159+-x86_64-with-glibc2.39
+# GPU: None (cuda_available: false)
+# Python: 3.13.18
+# torch==2.14.1+cpu
+# numpy==2.4.6
+
+## Manuscript Table 4 Reported Environment (Earlier Run)
+# Python: 3.13.15
+# GPU: NVIDIA Tesla T4, CUDA 13.0
+# torch==2.11.0+cu130
+# sentence-transformers==5.7.0
+# transformers==5.18.0
+# scikit-learn==1.6.1

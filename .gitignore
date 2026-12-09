@@ -1,0 +1,80 @@
+# Environment and Credentials
+.env
+*.env
+*.key
+*.pem
+secrets/
+
+# Runtime Dumps & Unverified Pickles
+*.pkl
+*.pickle
+experiment_variables.pkl
+
+# Large Database Files (GitHub blocks files > 100 MB)
+*.sqlite3
+*.db
+*.sqlite
+data/benchmark/lak2026_sqlite/
+archive/journal_revision_raw/
+
+# Large Zip Archives
+*.zip
+
+# Python Bytecode and Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# IDE Configuration
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Large Model Checkpoints & Binary Weights (>100 MB / >1 GB LFS excluded per models/README.md)
+*.bin
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Keep lightweight RankNet model/optimizer weights tracked directly in Git
+!models/checkpoints/ranknet.pt
+!models/checkpoints/v17_ranknet_optimizer.pt

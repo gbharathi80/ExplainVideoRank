@@ -1,0 +1,34 @@
+{
+  "phase": 20,
+  "experiment": "Hybrid ranking error analysis and feature AUC comparisons",
+  "topics_evaluated": 54,
+  "bootstrap_resamples": 10000,
+  "random_seed": 42,
+  "artifacts": {
+    "phase20_topic_ranking_errors.csv": {
+      "sha256": "992113f3b1e9058373b7b9fe6450915e58470504ba284e00af5bc2f86e61377e",
+      "expected_cell185_sha256": "992113f3b1e9058373b7b9fe6450915e58470504ba284e00af5bc2f86e61377e",
+      "sha256_match": true
+    },
+    "phase20_error_mechanism_records.csv": {
+      "sha256": "3cdff0934e41fbd7ed0deb24e90b33d381b65c9a8a0f9dec0ea7daa5d424ee41",
+      "expected_cell185_sha256": "3cdff0934e41fbd7ed0deb24e90b33d381b65c9a8a0f9dec0ea7daa5d424ee41",
+      "sha256_match": true
+    },
+    "phase20_within_topic_feature_comparison.csv": {
+      "sha256": "0c9e648f3bd53fcbffcb35eda1f2f7ec55578da9be76c9eab310ab6f05222f24",
+      "expected_cell185_sha256": "0c9e648f3bd53fcbffcb35eda1f2f7ec55578da9be76c9eab310ab6f05222f24",
+      "sha256_match": true
+    },
+    "phase20_feature_auc_by_topic.csv": {
+      "sha256": "b5447b260b08995610fbed1d23b9d449d149c4c52a4fa173a1a7955317306462",
+      "expected_cell185_sha256": "b5447b260b08995610fbed1d23b9d449d149c4c52a4fa173a1a7955317306462",
+      "sha256_match": true
+    },
+    "phase20_paired_auc_statistics.csv": {
+      "sha256": "dd9ece1fe304f3d51e70d21caac4a14d946f0032444338899ff7360d7172542e",
+      "expected_cell185_sha256": "dd9ece1fe304f3d51e70d21caac4a14d946f0032444338899ff7360d7172542e",
+      "sha256_match": true
+    }
+  }
+}

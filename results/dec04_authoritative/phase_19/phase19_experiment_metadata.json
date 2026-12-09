@@ -1,0 +1,19 @@
+{
+  "phase": 19,
+  "experiment": "Hybrid versus individual ranking components (Semantic, IQS-only, FES-only)",
+  "topics": 54,
+  "methods_compared": [
+    "Hybrid",
+    "Semantic",
+    "IQS-only",
+    "FES-only"
+  ],
+  "bootstrap_resamples": 5000,
+  "bootstrap_seed": 42,
+  "multiple_testing_correction": "Global Holm correction across 24 tests",
+  "significant_comparisons_after_holm": 0,
+  "sha256_csv": "b6d4d046c3f94ac29cc00d432af07356c5c46b7174c26089285a937120ee4b5c",
+  "expected_cell175_sha256": "b6d4d046c3f94ac29cc00d432af07356c5c46b7174c26089285a937120ee4b5c",
+  "sha256_match_cell175": true,
+  "provenance_note": "Extracted from VERSION_18/experiment_variables.pkl; byte-for-byte SHA-256 match to Cell 175 Drive output."
+}

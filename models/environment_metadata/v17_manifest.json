@@ -1,0 +1,35 @@
+{
+    "checkpoint_name": "VERSION_17_RUNTIME_CHECKPOINT_20261204_145927",
+    "created_at": "20261204_145927",
+    "variable_count": 830,
+    "models": {
+        "e5_model": {
+            "file": "model_weights/e5_model.pt",
+            "class": "SentenceTransformer",
+            "module": "sentence_transformers.sentence_transformer.model"
+        },
+        "qenc": {
+            "file": "model_weights/qenc.pt",
+            "class": "DPRQuestionEncoder",
+            "module": "transformers.models.dpr.modeling_dpr"
+        },
+        "cenc": {
+            "file": "model_weights/cenc.pt",
+            "class": "DPRContextEncoder",
+            "module": "transformers.models.dpr.modeling_dpr"
+        },
+        "ranknet": {
+            "file": "model_weights/ranknet.pt",
+            "class": "RankNet",
+            "module": "__main__"
+        }
+    },
+    "optimizer_saved": true,
+    "rng_saved": true,
+    "experiment_directories": [
+        "revision_phase12",
+        "revision_phase13"
+    ],
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "torch": "2.14.1+cu130"
+}

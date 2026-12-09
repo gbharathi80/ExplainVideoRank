@@ -1,0 +1,2 @@
+n_min,n_max,n_points,time_at_min_n_seconds,time_at_max_n_seconds,descriptive_linear_slope_seconds_per_video,descriptive_linear_r2,theoretical_complexity,measurement_scope,frozen_cohort_size,note
+20,99,5,0.0006359630000133621,0.0005371654000100534,-7.282716383650239e-07,0.06764874800504728,O(N log N),Deterministic FES/IQS fusion and ranking sort only,99,"Empirical scalability measures the deterministic ranking stage only; it does not measure end-to-end retrieval, E5, sentiment, or LLM/API scaling."

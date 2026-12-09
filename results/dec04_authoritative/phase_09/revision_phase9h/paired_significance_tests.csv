@@ -1,0 +1,4 @@
+cohort_size,comparison,wilcoxon_statistic,p_value
+99,Full Hybrid vs no_engagement,34.0,1.5983274333351862e-17
+99,Full Hybrid vs no_iqs,34.0,1.5983274333351862e-17
+99,Full Hybrid vs fixed_weight_hybrid,36.0,1.6975821495389434e-17

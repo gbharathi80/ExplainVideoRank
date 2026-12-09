@@ -1,0 +1,5 @@
+cohort_size,variant,score_column,spearman_vs_full,p_value,mean_abs_rank_change,max_abs_rank_change,top10_overlap,top10_overlap_fraction,executed
+99,no_sentiment,hybrid_no_sentiment,0.7511317254174397,3.4188315113569763e-19,16.262626262626263,42.0,6,0.6,True
+99,no_iqs,hybrid_no_iqs,0.6565491651205937,1.604711748905081e-13,16.92929292929293,75.0,7,0.7,True
+99,no_iqs_semantic_alignment,hybrid_no_iqs_semantic_alignment,0.9868893011750154,1.2003987875205643e-78,3.313131313131313,15.0,8,0.8,True
+99,fixed_50_50,hybrid_fixed_50_50,0.957773654916512,2.6125055298715007e-54,4.96969696969697,46.0,8,0.8,True

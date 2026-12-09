@@ -1,0 +1,17 @@
+file,exists
+phase12_component_ablation.csv,True
+phase12_component_ablation_rankings.csv,True
+phase12_explanation_audit.csv,True
+phase12_explanation_specificity_summary.csv,True
+phase12_error_analysis_examples.csv,True
+phase12_error_analysis_summary.csv,True
+phase12_runtime_measurements.csv,True
+phase12_monetary_cost.csv,True
+phase12_scalability_summary.csv,True
+phase12_empirical_scalability.csv,True
+phase12_complexity_summary.csv,True
+phase12_dataset_statistics_by_domain.csv,True
+phase12_dataset_statistics_overall.csv,True
+phase12_reproducibility_manifest.json,True
+phase12_human_ground_truth_summary.csv,True
+phase12_human_ground_truth_interpretation.csv,True

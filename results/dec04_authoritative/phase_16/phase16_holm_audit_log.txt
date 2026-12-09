@@ -1,0 +1,647 @@
+=== CELL 101 (ec=62) ===
+===========================================================================
+PHASE 16A — BASELINE RESULTS INVENTORY
+===========================================================================
+
+DIRECTORY: /content/revision_phase13
+
+FILE: /content/revision_phase13/phase13_adaptive_vs_fixed_bootstrap.csv
+Columns: ['metric', 'bootstrap_resamples', 'seed', 'ci_low', 'ci_high']
+Sample shape: (5, 5)
+ metric  bootstrap_resamples  seed    ci_low  ci_high
+ NDCG@5                 5000    42 -0.033899 0.052005
+NDCG@10                 5000    42 -0.014173 0.036553
+
+FILE: /content/revision_phase13/phase13_adaptive_vs_fixed_significance.csv
+Columns: ['comparison', 'metric', 'topics', 'adaptive_mean', 'fixed_mean', 'mean_difference', 'median_difference', 'wilcoxon_statistic', 'p_value', 'bootstrap_ci_low', 'bootstrap_ci_high', 'holm_adjusted_p', 'significant_after_holm', 'direction']
+Sample shape: (5, 14)
+                comparison  metric  topics  adaptive_mean  fixed_mean  mean_difference  median_difference  wilcoxon_statistic  p_value  bootstrap_ci_low  bootstrap_ci_high  holm_adjusted_p  significant_after_holm        direction
+Full_Hybrid_vs_Fixed_50_50  NDCG@5      54       0.483343    0.472820         0.010522           0.000000               281.5 0.583173         -0.033899           0.052005              1.0                   False Adaptive > Fixed
+Full_Hybrid_vs_Fixed_50_50 NDCG@10      54       0.602668    0.591938         0.010730           0.004164               516.0 0.337099         -0.014173           0.036553              1.0                   False Adaptive > Fixed
+
+FILE: /content/revision_phase13/phase13_lak_bm25_commoncohort_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 9)
+ topic_id   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 0.613147 0.613147 0.500000  1.0          0.2           0.1       0.5        0.5
+       10 0.830420 0.951231 0.876667  1.0          0.8           0.5       0.8        1.0
+
+FILE: /content/revision_phase13/phase13_lak_dpr_commoncohort_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 9)
+ topic_id   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 0.237198 0.237198 0.100000  0.2          0.2           0.1       0.5        0.5
+       10 0.508740 0.815870 0.597222  1.0          0.4           0.5       0.4        1.0
+
+FILE: /content/revision_phase13/phase13_lak_e5_commoncohort_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 9)
+ topic_id   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 0.386853 0.580279 0.375000  0.5          0.2           0.2       0.5        1.0
+       10 0.722727 0.933819 0.814286  1.0          0.6           0.5       0.6        1.0
+
+FILE: /content/revision_phase13/phase13_lak_hybrid_bootstrap_ci.csv
+Columns: ['comparison', 'baseline', 'metric', 'topics', 'mean_difference', 'CI95_lower', 'CI95_upper', 'bootstrap_excludes_zero', 'direction', 'bootstrap_resamples', 'random_seed']
+Sample shape: (5, 11)
+        comparison baseline  metric  topics  mean_difference  CI95_lower  CI95_upper  bootstrap_excludes_zero    direction  bootstrap_resamples  random_seed
+Full_Hybrid_vs_DPR      DPR  NDCG@5      54        -0.004525   -0.083832    0.075536                    False Hybrid < DPR                 5000           42
+Full_Hybrid_vs_DPR      DPR NDCG@10      54         0.015269   -0.052676    0.081888                    False Hybrid > DPR                 5000           42
+
+FILE: /content/revision_phase13/phase13_lak_hybrid_commoncohort_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 9)
+ topic_id   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 0.306574 0.483813 0.266667 0.333333          0.2           0.2       0.5        1.0
+       10 0.485229 0.807372 0.596825 1.000000          0.4           0.5       0.4        1.0
+
+FILE: /content/revision_phase13/phase13_lak_hybrid_component_ablation_comparison.csv
+Columns: ['comparison', 'method', 'NDCG@5_full_hybrid', 'NDCG@5_ablation', 'NDCG@5_change', 'NDCG@10_full_hybrid', 'NDCG@10_ablation', 'NDCG@10_change', 'MAP@10_full_hybrid', 'MAP@10_ablation', 'MAP@10_change', 'MRR_full_hybrid', 'MRR_ablation', 'MRR_change', 'Precision@5_full_hybrid', 'Precision@5_ablation', 'Precision@5_change', 'Precision@10_full_hybrid', 'Precision@10_ablation', 'Precision@10_change', 'Recall@5_full_hybrid', 'Recall@5_ablation', 'Recall@5_change', 'Recall@10_full_hybrid', 'Recall@10_ablation', 'Recall@10_change']
+Sample shape: (4, 26)
+                    comparison          method  NDCG@5_full_hybrid  NDCG@5_ablation  NDCG@5_change  NDCG@10_full_hybrid  NDCG@10_ablation  NDCG@10_change  MAP@10_full_hybrid  MAP@10_ablation  MAP@10_change  MRR_full_hybrid  MRR_ablation  MRR_change  Precision@5_full_hybrid  Precision@5_ablation  Precision@5_change  Precision@10_full_hybrid  Precision@10_ablation  Precision@10_change  Recall@5_full_hybrid  Recall@5_ablation  Recall@5_change  Recall@10_full_hybrid  Recall@10_ablation  Recall@10_change
+ Full_Hybrid_vs_Minus_Semantic  Minus_Semantic            0.483343         0.399254      -0.084089             0.602668          0.522698       -0.079970            0.437874         0.360571      -0.077303         0.658407      0.546326    -0.11208                 0.448148              0.392593           -0.055556                  0.440123               0.397531            -0.042593              0.370211           0.316041        -0.054170               0.733013            0.661876         -0.071137
+Full_Hybrid_vs_Minus_Sentiment Minus_Sentiment            0.483343         0.491971       0.008628             0.602668          0.582845       -0.019823            0.437874         0.414010      -0.023864         0.658407      0.652697    -0.00571                 0.448148              0.470370            0.022222                  0.440123               0.419753            -0.020370              0.370211           0.389288         0.019078               0.733013            0.707308         -0.025705
+
+FILE: /content/revision_phase13/phase13_lak_hybrid_component_ablation_topic_metrics.csv
+Columns: ['method', 'topic_id', 'n_videos', 'n_accepted', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 12)
+     method  topic_id  n_videos  n_accepted   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+Full_Hybrid         1        20           2 0.306574 0.483813 0.266667 0.333333          0.2           0.2       0.5        1.0
+Full_Hybrid        10        10           5 0.485229 0.807372 0.596825 1.000000          0.4           0.5       0.4        1.0
+
+FILE: /content/revision_phase13/phase13_lak_hybrid_topic_metrics.csv
+Columns: ['topic_id', 'domain', 'topic', 'n_videos', 'n_accepted', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 13)
+ topic_id      domain                        topic  n_videos  n_accepted   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 Agile Scrum            What is a sprint?        20           2 0.306574 0.483813 0.266667 0.333333          0.2           0.2       0.5        1.0
+       10 Learn LaTex Register account on Overleaf        10           5 0.485229 0.807372 0.596825 1.000000          0.4           0.5       0.4        1.0
+
+FILE: /content/revision_phase13/phase13_lak_hybrid_vs_baselines_significance.csv
+Columns: ['comparison', 'baseline', 'metric', 'topics', 'hybrid_mean', 'baseline_mean', 'mean_difference', 'median_difference', 'wilcoxon_statistic', 'p_value', 'significant_p05', 'direction']
+Sample shape: (5, 12)
+        comparison baseline  metric  topics  hybrid_mean  baseline_mean  mean_difference  median_difference  wilcoxon_statistic  p_value  significant_p05    direction
+Full_Hybrid_vs_DPR      DPR  NDCG@5      54     0.483343       0.487867        -0.004525           0.003016               628.5 0.930766            False Hybrid < DPR
+Full_Hybrid_vs_DPR      DPR NDCG@10      54     0.602668       0.587399         0.015269           0.053818               703.0 0.911886            False Hybrid > DPR
+
+FILE: /content/revision_phase13/phase13_lak_hybrid_vs_baselines_summary.csv
+Columns: ['baseline', 'metric', 'hybrid_mean', 'baseline_mean', 'mean_difference', 'topics']
+Sample shape: (5, 6)
+baseline  metric  hybrid_mean  baseline_mean  mean_difference  topics
+     DPR  NDCG@5     0.483343       0.487867        -0.004525      54
+     DPR NDCG@10     0.602668       0.587399         0.015269      54
+
+FILE: /content/revision_phase13/phase13_lak_ranknet_commoncohort_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 9)
+ topic_id   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 0.237198  0.44158 0.242857  0.2          0.2           0.2       0.5        1.0
+       10 0.639945  0.86775 0.711667  1.0          0.6           0.5       0.6        1.0
+
+FILE: /content/revision_phase13/phase14a_iqs_original_hybrid_baseline.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 9)
+ topic_id   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 0.306574 0.483813 0.266667 0.333333          0.2           0.2      0.50       1.00
+        2 0.195190 0.457397 0.260417 0.333333          0.2           0.3      0.25       0.75
+
+FILE: /content/revision_phase13/phase14a_iqs_sensitivity_comparison_corrected.csv
+Columns: ['variant', 'changed_component', 'relative_change', 'weights', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10', 'NDCG@5_baseline', 'NDCG@5_delta', 'NDCG@10_baseline', 'NDCG@10_delta', 'MAP@10_baseline', 'MAP@10_delta', 'MRR_baseline', 'MRR_delta', 'Precision@5_baseline', 'Precision@5_delta', 'Precision@10_baseline', 'Precision@10_delta', 'Recall@5_baseline', 'Recall@5_delta', 'Recall@10_baseline', 'Recall@10_delta']
+Sample shape: (5, 28)
+                           variant       changed_component  relative_change                                  weights   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10  NDCG@5_baseline  NDCG@5_delta  NDCG@10_baseline  NDCG@10_delta  MAP@10_baseline  MAP@10_delta  MRR_baseline  MRR_delta  Precision@5_baseline  Precision@5_delta  Precision@10_baseline  Precision@10_delta  Recall@5_baseline  Recall@5_delta  Recall@10_baseline  Recall@10_delta
+semantic_alignment_norm_minus20pct semantic_alignment_norm             -0.2 [0.255319, 0.212766, 0.212766, 0.319149] 0.483316 0.590603 0.428671 0.656371     0.448148      0.429012  0.376038   0.708292         0.483343     -0.000027          0.602668      -0.012065         0.437874     -0.009204      0.658407  -0.002036              0.448148      -5.551115e-17               0.440123           -0.011111           0.370211        0.005827            0.733013        -0.024721
+semantic_alignment_norm_minus10pct semantic_alignment_norm             -0.1 [0.278351, 0.206186, 0.206186, 0.309278] 0.478311 0.601469 0.435952 0.658664     0.440741      0.438272  0.367036   0.731771         0.483343     -0.005032          0.602668      -0.001199         0.437874     -0.001923      0.658407   0.000257              0.448148      -7.407407e-03               0.440123           -0.001852           0.370211       -0.003175            0.733013        -0.001243
+
+FILE: /content/revision_phase13/phase14a_iqs_sensitivity_topic_metrics.csv
+Columns: ['topic_id', 'variant', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 10)
+ topic_id                            variant   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 semantic_alignment_norm_minus20pct 0.306574 0.306574 0.166667 0.333333          0.2           0.1       0.5       0.50
+        2 semantic_alignment_norm_minus20pct 0.346210 0.469361 0.277083 0.333333          0.4           0.3       0.5       0.75
+
+FILE: /content/revision_phase13/phase14b_fes_original_hybrid_baseline.csv
+Columns: ['NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (1, 8)
+  NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+0.483343 0.602668 0.437874 0.658407     0.448148      0.440123  0.370211   0.733013
+
+FILE: /content/revision_phase13/phase14b_fes_sensitivity_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10', 'variant']
+Sample shape: (5, 10)
+ topic_id   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10                              variant
+        1 0.306574 0.483813 0.266667 0.333333          0.2           0.2      0.50       1.00 emotional_engagement_norm_minus20pct
+        2 0.195190 0.457397 0.260417 0.333333          0.2           0.3      0.25       0.75 emotional_engagement_norm_minus20pct
+
+FILE: /content/revision_phase13/phase14c_fusion_sensitivity_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10', 'variant']
+Sample shape: (5, 10)
+ topic_id   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10        variant
+        1 0.306574 0.483813 0.266667 0.333333          0.2           0.2      0.50        1.0 Fixed_FES_0.30
+        2 0.565450 0.688601 0.525000 0.500000          0.6           0.4      0.75        1.0 Fixed_FES_0.30
+
+DIRECTORY: /content/revision_phase12
+
+FILE: /content/revision_phase12/dpr_topic_metrics.csv
+Columns: ['topic_id', 'method', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 10)
+ topic_id method   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1    DPR 0.237198 0.237198 0.200000  0.2          0.2           0.1      0.50        0.5
+        2    DPR 0.151020 0.290076 0.266667  0.2          0.2           0.2      0.25        0.5
+
+FILE: /content/revision_phase12/phase12_optional_baseline_summary.csv
+Columns: ['method', 'topics_evaluated', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (2, 10)
+ method  topics_evaluated   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+    DPR                54 0.494453 0.582129 0.560898 0.691718     0.451852      0.430864  0.365087   0.680536
+RankNet                54 0.535705 0.608976 0.604633 0.671451     0.507407      0.443827  0.396063   0.700435
+
+FILE: /content/revision_phase12/ranknet_topic_metrics.csv
+Columns: ['topic_id', 'method', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 10)
+ topic_id  method   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 RankNet 0.237198 0.441580 0.242857 0.20          0.2           0.2      0.50        1.0
+        2 RankNet 0.168128 0.307184 0.291667 0.25          0.2           0.2      0.25        0.5
+
+DIRECTORY: /content/JOURNAL_REVISION_CLEAN_COLLECTION
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase10/phase10b_baseline_summary.csv
+Columns: ['method', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (2, 9)
+method   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+  BM25 0.464401 0.578767 0.416717 0.663448     0.433333      0.443827  0.325835   0.687548
+    E5 0.575560 0.655802 0.501775 0.732790     0.529630      0.464198  0.412908   0.740362
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase10/phase10b_baseline_topic_results.csv
+Columns: ['topic_id', 'domain', 'topic', 'method', 'n_candidates', 'n_relevant', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 14)
+ topic_id      domain             topic method  n_candidates  n_relevant   NDCG@5  NDCG@10  MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 Agile Scrum What is a sprint?   BM25            20           2 0.237198 0.237198   0.100  0.2          0.2           0.1       0.5        0.5
+        1 Agile Scrum What is a sprint?     E5            20           2 0.386853 0.580279   0.375  0.5          0.2           0.2       0.5        1.0
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase10/phase10d_paper_significance_table.csv
+Columns: ['comparison', 'metric', 'mean_a', 'mean_b', 'mean_difference', 'p_value', 'p_value_fdr', 'rank_biserial_effect', 'significant_fdr_0.05']
+Sample shape: (5, 9)
+comparison  metric   mean_a   mean_b  mean_difference  p_value  p_value_fdr  rank_biserial_effect  significant_fdr_0.05
+BM25 vs E5  NDCG@5 0.464401 0.575560        -0.111159 0.008388     0.022367             -0.437075                  True
+BM25 vs E5 NDCG@10 0.578767 0.655802        -0.077034 0.010381     0.024914             -0.404612                  True
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase10/phase10d_statistical_significance.csv
+Columns: ['comparison', 'method_a', 'method_b', 'metric', 'n_topics', 'mean_a', 'mean_b', 'mean_difference', 'median_a', 'median_b', 'wilcoxon_statistic', 'p_value', 'direction', 'p_value_fdr', 'significant_fdr_0.05', 'rank_biserial_effect']
+Sample shape: (5, 16)
+comparison method_a method_b  metric  n_topics   mean_a   mean_b  mean_difference  median_a  median_b  wilcoxon_statistic  p_value direction  p_value_fdr  significant_fdr_0.05  rank_biserial_effect
+BM25 vs E5     BM25       E5  NDCG@5        54 0.464401 0.575560        -0.111159  0.488244  0.555827               331.0 0.008388     A < B     0.022367                  True             -0.437075
+BM25 vs E5     BM25       E5 NDCG@10        54 0.578767 0.655802        -0.077034  0.601676  0.713953               426.0 0.010381     A < B     0.024914                  True             -0.404612
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase12/dpr_topic_metrics.csv
+Columns: ['topic_id', 'method', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 10)
+ topic_id method   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1    DPR 0.237198 0.237198 0.200000  0.2          0.2           0.1      0.50        0.5
+        2    DPR 0.151020 0.290076 0.266667  0.2          0.2           0.2      0.25        0.5
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase12/phase12_optional_baseline_summary.csv
+Columns: ['method', 'topics_evaluated', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (2, 10)
+ method  topics_evaluated   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+    DPR                54 0.494453 0.582129 0.560898 0.691718     0.451852      0.430864  0.365087   0.680536
+RankNet                54 0.535705 0.608976 0.604633 0.671451     0.507407      0.443827  0.396063   0.700435
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase12/ranknet_topic_metrics.csv
+Columns: ['topic_id', 'method', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 10)
+ topic_id  method   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 RankNet 0.237198 0.441580 0.242857 0.20          0.2           0.2      0.50        1.0
+        2 RankNet 0.168128 0.307184 0.291667 0.25          0.2           0.2      0.25        0.5
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_adaptive_vs_fixed_bootstrap.csv
+Columns: ['metric', 'bootstrap_resamples', 'seed', 'ci_low', 'ci_high']
+Sample shape: (5, 5)
+ metric  bootstrap_resamples  seed    ci_low  ci_high
+ NDCG@5                 5000    42 -0.033899 0.052005
+NDCG@10                 5000    42 -0.014173 0.036553
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_adaptive_vs_fixed_significance.csv
+Columns: ['comparison', 'metric', 'topics', 'adaptive_mean', 'fixed_mean', 'mean_difference', 'median_difference', 'wilcoxon_statistic', 'p_value', 'bootstrap_ci_low', 'bootstrap_ci_high', 'holm_adjusted_p', 'significant_after_holm', 'direction']
+Sample shape: (5, 14)
+                comparison  metric  topics  adaptive_mean  fixed_mean  mean_difference  median_difference  wilcoxon_statistic  p_value  bootstrap_ci_low  bootstrap_ci_high  holm_adjusted_p  significant_after_holm        direction
+Full_Hybrid_vs_Fixed_50_50  NDCG@5      54       0.483343    0.472820         0.010522           0.000000               281.5 0.583173         -0.033899           0.052005              1.0                   False Adaptive > Fixed
+Full_Hybrid_vs_Fixed_50_50 NDCG@10      54       0.602668    0.591938         0.010730           0.004164               516.0 0.337099         -0.014173           0.036553              1.0                   False Adaptive > Fixed
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_lak_bm25_commoncohort_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 9)
+ topic_id   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 0.613147 0.613147 0.500000  1.0          0.2           0.1       0.5        0.5
+       10 0.830420 0.951231 0.876667  1.0          0.8           0.5       0.8        1.0
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_lak_dpr_commoncohort_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 9)
+ topic_id   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 0.237198 0.237198 0.100000  0.2          0.2           0.1       0.5        0.5
+       10 0.508740 0.815870 0.597222  1.0          0.4           0.5       0.4        1.0
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_lak_e5_commoncohort_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 9)
+ topic_id   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 0.386853 0.580279 0.375000  0.5          0.2           0.2       0.5        1.0
+       10 0.722727 0.933819 0.814286  1.0          0.6           0.5       0.6        1.0
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_lak_hybrid_bootstrap_ci.csv
+Columns: ['comparison', 'baseline', 'metric', 'topics', 'mean_difference', 'CI95_lower', 'CI95_upper', 'bootstrap_excludes_zero', 'direction', 'bootstrap_resamples', 'random_seed']
+Sample shape: (5, 11)
+        comparison baseline  metric  topics  mean_difference  CI95_lower  CI95_upper  bootstrap_excludes_zero    direction  bootstrap_resamples  random_seed
+Full_Hybrid_vs_DPR      DPR  NDCG@5      54        -0.004525   -0.083832    0.075536                    False Hybrid < DPR                 5000           42
+Full_Hybrid_vs_DPR      DPR NDCG@10      54         0.015269   -0.052676    0.081888                    False Hybrid > DPR                 5000           42
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_lak_hybrid_commoncohort_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 9)
+ topic_id   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 0.306574 0.483813 0.266667 0.333333          0.2           0.2       0.5        1.0
+       10 0.485229 0.807372 0.596825 1.000000          0.4           0.5       0.4        1.0
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_lak_hybrid_component_ablation_comparison.csv
+Columns: ['comparison', 'method', 'NDCG@5_full_hybrid', 'NDCG@5_ablation', 'NDCG@5_change', 'NDCG@10_full_hybrid', 'NDCG@10_ablation', 'NDCG@10_change', 'MAP@10_full_hybrid', 'MAP@10_ablation', 'MAP@10_change', 'MRR_full_hybrid', 'MRR_ablation', 'MRR_change', 'Precision@5_full_hybrid', 'Precision@5_ablation', 'Precision@5_change', 'Precision@10_full_hybrid', 'Precision@10_ablation', 'Precision@10_change', 'Recall@5_full_hybrid', 'Recall@5_ablation', 'Recall@5_change', 'Recall@10_full_hybrid', 'Recall@10_ablation', 'Recall@10_change']
+Sample shape: (4, 26)
+                    comparison          method  NDCG@5_full_hybrid  NDCG@5_ablation  NDCG@5_change  NDCG@10_full_hybrid  NDCG@10_ablation  NDCG@10_change  MAP@10_full_hybrid  MAP@10_ablation  MAP@10_change  MRR_full_hybrid  MRR_ablation  MRR_change  Precision@5_full_hybrid  Precision@5_ablation  Precision@5_change  Precision@10_full_hybrid  Precision@10_ablation  Precision@10_change  Recall@5_full_hybrid  Recall@5_ablation  Recall@5_change  Recall@10_full_hybrid  Recall@10_ablation  Recall@10_change
+ Full_Hybrid_vs_Minus_Semantic  Minus_Semantic            0.483343         0.399254      -0.084089             0.602668          0.522698       -0.079970            0.437874         0.360571      -0.077303         0.658407      0.546326    -0.11208                 0.448148              0.392593           -0.055556                  0.440123               0.397531            -0.042593              0.370211           0.316041        -0.054170               0.733013            0.661876         -0.071137
+Full_Hybrid_vs_Minus_Sentiment Minus_Sentiment            0.483343         0.491971       0.008628             0.602668          0.582845       -0.019823            0.437874         0.414010      -0.023864         0.658407      0.652697    -0.00571                 0.448148              0.470370            0.022222                  0.440123               0.419753            -0.020370              0.370211           0.389288         0.019078               0.733013            0.707308         -0.025705
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_lak_hybrid_component_ablation_topic_metrics.csv
+Columns: ['method', 'topic_id', 'n_videos', 'n_accepted', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 12)
+     method  topic_id  n_videos  n_accepted   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+Full_Hybrid         1        20           2 0.306574 0.483813 0.266667 0.333333          0.2           0.2       0.5        1.0
+Full_Hybrid        10        10           5 0.485229 0.807372 0.596825 1.000000          0.4           0.5       0.4        1.0
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_lak_hybrid_topic_metrics.csv
+Columns: ['topic_id', 'domain', 'topic', 'n_videos', 'n_accepted', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 13)
+ topic_id      domain                        topic  n_videos  n_accepted   NDCG@5  NDCG@10   MAP@10      MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 Agile Scrum            What is a sprint?        20           2 0.306574 0.483813 0.266667 0.333333          0.2           0.2       0.5        1.0
+       10 Learn LaTex Register account on Overleaf        10           5 0.485229 0.807372 0.596825 1.000000          0.4           0.5       0.4        1.0
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_lak_hybrid_vs_baselines_significance.csv
+Columns: ['comparison', 'baseline', 'metric', 'topics', 'hybrid_mean', 'baseline_mean', 'mean_difference', 'median_difference', 'wilcoxon_statistic', 'p_value', 'significant_p05', 'direction']
+Sample shape: (5, 12)
+        comparison baseline  metric  topics  hybrid_mean  baseline_mean  mean_difference  median_difference  wilcoxon_statistic  p_value  significant_p05    direction
+Full_Hybrid_vs_DPR      DPR  NDCG@5      54     0.483343       0.487867        -0.004525           0.003016               628.5 0.930766            False Hybrid < DPR
+Full_Hybrid_vs_DPR      DPR NDCG@10      54     0.602668       0.587399         0.015269           0.053818               703.0 0.911886            False Hybrid > DPR
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_lak_hybrid_vs_baselines_summary.csv
+Columns: ['baseline', 'metric', 'hybrid_mean', 'baseline_mean', 'mean_difference', 'topics']
+Sample shape: (5, 6)
+baseline  metric  hybrid_mean  baseline_mean  mean_difference  topics
+     DPR  NDCG@5     0.483343       0.487867        -0.004525      54
+     DPR NDCG@10     0.602668       0.587399         0.015269      54
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase13/phase13_lak_ranknet_commoncohort_topic_metrics.csv
+Columns: ['topic_id', 'NDCG@5', 'NDCG@10', 'MAP@10', 'MRR', 'Precision@5', 'Precision@10', 'Recall@5', 'Recall@10']
+Sample shape: (5, 9)
+ topic_id   NDCG@5  NDCG@10   MAP@10  MRR  Precision@5  Precision@10  Recall@5  Recall@10
+        1 0.237198  0.44158 0.242857  0.2          0.2           0.2       0.5        1.0
+       10 0.639945  0.86775 0.711667  1.0          0.6           0.5       0.6        1.0
+
+FILE: /content/JOURNAL_REVISION_CLEAN_COLLECTION/revision_phase9h/paired_significance_tests.csv
+Columns: ['cohort_size', 'comparison', 'wilcoxon_statistic', 'p_value']
+Sample shape: (3, 4)
+ cohort_size                   comparison  wilcoxon_statistic      p_value
+          99 Full Hybrid vs no_engagement                34.0 1.598327e-17
+          99        Full Hybrid vs no_iqs                34.0 1.598327e-17
+
+===========================================================================
+PHASE 16A COMPLETED — READ ONLY
+===========================================================================
+
+=== CELL 102 (ec=63) ===
+===========================================================================
+PHASE 16B — SIGNIFICANCE TABLE AUDIT
+===========================================================================
+
+1. TABLE SHAPE
+(32, 12)
+
+2. ALL COLUMNS
+['comparison', 'baseline', 'metric', 'topics', 'hybrid_mean', 'baseline_mean', 'mean_difference', 'median_difference', 'wilcoxon_statistic', 'p_value', 'significant_p05', 'direction']
+
+3. UNIQUE BASELINES
+baseline
+DPR        8
+RankNet    8
+E5         8
+BM25       8
+Name: count, dtype: int64
+
+4. UNIQUE METRICS
+metric
+NDCG@5          4
+NDCG@10         4
+MAP@10          4
+MRR             4
+Precision@5     4
+Precision@10    4
+Recall@5        4
+Recall@10       4
+Name: count, dtype: int64
+
+5. COMPARISON COUNTS
+comparison
+Full_Hybrid_vs_BM25       8
+Full_Hybrid_vs_DPR        8
+Full_Hybrid_vs_E5         8
+Full_Hybrid_vs_RankNet    8
+dtype: int64
+
+6. DUPLICATE BASELINE-METRIC PAIRS
+0
+
+7. MISSING P-VALUES
+0
+
+8. COMPLETE SIGNIFICANCE TABLE
+            comparison baseline       metric  topics  hybrid_mean  baseline_mean  mean_difference  median_difference  wilcoxon_statistic  p_value  significant_p05        direction
+   Full_Hybrid_vs_BM25     BM25       MAP@10      54     0.437874       0.451838    -1.396370e-02          -0.031759               660.0 0.477491            False    Hybrid < BM25
+   Full_Hybrid_vs_BM25     BM25          MRR      54     0.658407       0.724691    -6.628454e-02           0.000000               182.5 0.198113            False    Hybrid < BM25
+   Full_Hybrid_vs_BM25     BM25      NDCG@10      54     0.602668       0.610884    -8.216056e-03          -0.026367               661.0 0.482846            False    Hybrid < BM25
+   Full_Hybrid_vs_BM25     BM25       NDCG@5      54     0.483343       0.502538    -1.919471e-02          -0.023512               516.5 0.339569            False    Hybrid < BM25
+   Full_Hybrid_vs_BM25     BM25 Precision@10      54     0.440123       0.443827    -3.703704e-03           0.000000               354.0 0.809011            False    Hybrid < BM25
+   Full_Hybrid_vs_BM25     BM25  Precision@5      54     0.448148       0.448148     2.055969e-18           0.000000               277.5 0.956845            False    Hybrid > BM25
+   Full_Hybrid_vs_BM25     BM25    Recall@10      54     0.733013       0.714712     1.830140e-02           0.000000               328.5 0.542137            False    Hybrid > BM25
+   Full_Hybrid_vs_BM25     BM25     Recall@5      54     0.370211       0.357485     1.272580e-02           0.000000               327.5 0.931087            False    Hybrid > BM25
+    Full_Hybrid_vs_DPR      DPR       MAP@10      54     0.437874       0.417893     1.998158e-02           0.069246               663.0 0.642096            False     Hybrid > DPR
+    Full_Hybrid_vs_DPR      DPR          MRR      54     0.658407       0.686471    -2.806437e-02           0.000000               233.5 0.567172            False     Hybrid < DPR
+    Full_Hybrid_vs_DPR      DPR      NDCG@10      54     0.602668       0.587399     1.526865e-02           0.053818               703.0 0.911886            False     Hybrid > DPR
+    Full_Hybrid_vs_DPR      DPR       NDCG@5      54     0.483343       0.487867    -4.524522e-03           0.003016               628.5 0.930766            False     Hybrid < DPR
+    Full_Hybrid_vs_DPR      DPR Precision@10      54     0.440123       0.432716     7.407407e-03           0.000000               316.5 0.794852            False     Hybrid > DPR
+    Full_Hybrid_vs_DPR      DPR  Precision@5      54     0.448148       0.444444     3.703704e-03           0.000000               285.0 0.830164            False     Hybrid > DPR
+    Full_Hybrid_vs_DPR      DPR    Recall@10      54     0.733013       0.706019     2.699415e-02           0.000000               287.5 0.474468            False     Hybrid > DPR
+    Full_Hybrid_vs_DPR      DPR     Recall@5      54     0.370211       0.366744     3.466544e-03           0.000000               314.5 0.771230            False     Hybrid > DPR
+     Full_Hybrid_vs_E5       E5       MAP@10      54     0.437874       0.503547    -6.567252e-02          -0.059375               449.0 0.028840             True      Hybrid < E5
+     Full_Hybrid_vs_E5       E5          MRR      54     0.658407       0.732790    -7.438272e-02           0.000000               216.5 0.164938            False      Hybrid < E5
+     Full_Hybrid_vs_E5       E5      NDCG@10      54     0.602668       0.658280    -5.561233e-02          -0.048661               455.0 0.033088             True      Hybrid < E5
+     Full_Hybrid_vs_E5       E5       NDCG@5      54     0.483343       0.565887    -8.254459e-02          -0.079227               363.0 0.033415             True      Hybrid < E5
+     Full_Hybrid_vs_E5       E5 Precision@10      54     0.440123       0.456790    -1.666667e-02           0.000000               204.0 0.168242            False      Hybrid < E5
+     Full_Hybrid_vs_E5       E5  Precision@5      54     0.448148       0.511111    -6.296296e-02           0.000000               211.0 0.053927            False      Hybrid < E5
+     Full_Hybrid_vs_E5       E5    Recall@10      54     0.733013       0.756628    -2.361445e-02           0.000000               225.0 0.321149            False      Hybrid < E5
+     Full_Hybrid_vs_E5       E5     Recall@5      54     0.370211       0.413541    -4.333013e-02           0.000000               241.5 0.150117            False      Hybrid < E5
+Full_Hybrid_vs_RankNet  RankNet       MAP@10      54     0.437874       0.452916    -1.504166e-02          -0.022956               668.0 0.674114            False Hybrid < RankNet
+Full_Hybrid_vs_RankNet  RankNet          MRR      54     0.658407       0.660237    -1.829806e-03           0.000000               275.5 0.928537            False Hybrid < RankNet
+Full_Hybrid_vs_RankNet  RankNet      NDCG@10      54     0.602668       0.605904    -3.235738e-03          -0.015824               728.0 0.900644            False Hybrid < RankNet
+Full_Hybrid_vs_RankNet  RankNet       NDCG@5      54     0.483343       0.543465    -6.012235e-02          -0.033009               499.5 0.125347            False Hybrid < RankNet
+Full_Hybrid_vs_RankNet  RankNet Precision@10      54     0.440123       0.430864     9.259259e-03           0.000000               294.0 0.728768            False Hybrid > RankNet
+Full_Hybrid_vs_RankNet  RankNet  Precision@5      54     0.448148       0.518519    -7.037037e-02           0.000000               185.0 0.052632            False Hybrid < RankNet
+Full_Hybrid_vs_RankNet  RankNet    Recall@10      54     0.733013       0.705509     2.750387e-02           0.000000               283.5 0.605610            False Hybrid > RankNet
+Full_Hybrid_vs_RankNet  RankNet     Recall@5      54     0.370211       0.419362    -4.915090e-02           0.000000               239.5 0.141259            False Hybrid < RankNet
+
+===========================================================================
+PHASE 16B COMPLETED — READ ONLY
+===========================================================================
+
+=== CELL 103 (ec=64) ===
+===========================================================================
+PHASE 16C — HOLM CORRECTION RESULTS
+===========================================================================
+
+1. VALIDATION
+Total comparisons: 32
+Baselines: ['BM25', 'DPR', 'E5', 'RankNet']
+Metrics: 8
+Topics per comparison: [np.int64(54)]
+
+2. OVERALL SIGNIFICANCE
+Unadjusted significant tests (p < 0.05): 3
+Significant after Holm correction: 0
+
+3. RESULTS BY BASELINE
+
+BM25
+Significant after Holm: 0
+      metric  p_value  holm_adjusted_p_32  significant_after_holm_32  mean_difference
+      NDCG@5 0.339569                 1.0                      False    -1.919471e-02
+     NDCG@10 0.482846                 1.0                      False    -8.216056e-03
+      MAP@10 0.477491                 1.0                      False    -1.396370e-02
+         MRR 0.198113                 1.0                      False    -6.628454e-02
+ Precision@5 0.956845                 1.0                      False     2.055969e-18
+Precision@10 0.809011                 1.0                      False    -3.703704e-03
+    Recall@5 0.931087                 1.0                      False     1.272580e-02
+   Recall@10 0.542137                 1.0                      False     1.830140e-02
+
+DPR
+Significant after Holm: 0
+      metric  p_value  holm_adjusted_p_32  significant_after_holm_32  mean_difference
+      NDCG@5 0.930766                 1.0                      False        -0.004525
+     NDCG@10 0.911886                 1.0                      False         0.015269
+      MAP@10 0.642096                 1.0                      False         0.019982
+         MRR 0.567172                 1.0                      False        -0.028064
+ Precision@5 0.830164                 1.0                      False         0.003704
+Precision@10 0.794852                 1.0                      False         0.007407
+    Recall@5 0.771230                 1.0                      False         0.003467
+   Recall@10 0.474468                 1.0                      False         0.026994
+
+E5
+Significant after Holm: 0
+      metric  p_value  holm_adjusted_p_32  significant_after_holm_32  mean_difference
+      NDCG@5 0.033415            1.000000                      False        -0.082545
+     NDCG@10 0.033088            1.000000                      False        -0.055612
+      MAP@10 0.028840            0.922896                      False        -0.065673
+         MRR 0.164938            1.000000                      False        -0.074383
+ Precision@5 0.053927            1.000000                      False        -0.062963
+Precision@10 0.168242            1.000000                      False        -0.016667
+    Recall@5 0.150117            1.000000                      False        -0.043330
+   Recall@10 0.321149            1.000000                      False        -0.023614
+
+RankNet
+Significant after Holm: 0
+      metric  p_value  holm_adjusted_p_32  significant_after_holm_32  mean_difference
+      NDCG@5 0.125347                 1.0                      False        -0.060122
+     NDCG@10 0.900644                 1.0                      False        -0.003236
+      MAP@10 0.674114                 1.0                      False        -0.015042
+         MRR 0.928537                 1.0                      False        -0.001830
+ Precision@5 0.052632                 1.0                      False        -0.070370
+Precision@10 0.728768                 1.0                      False         0.009259
+    Recall@5 0.141259                 1.0                      False        -0.049151
+   Recall@10 0.605610                 1.0                      False         0.027504
+
+4. COMPLETE CORRECTED TABLE
+baseline       metric  topics  mean_difference  p_value  holm_adjusted_p_32  significant_after_holm_32
+    BM25       MAP@10      54    -1.396370e-02 0.477491            1.000000                      False
+    BM25          MRR      54    -6.628454e-02 0.198113            1.000000                      False
+    BM25      NDCG@10      54    -8.216056e-03 0.482846            1.000000                      False
+    BM25       NDCG@5      54    -1.919471e-02 0.339569            1.000000                      False
+    BM25 Precision@10      54    -3.703704e-03 0.809011            1.000000                      False
+    BM25  Precision@5      54     2.055969e-18 0.956845            1.000000                      False
+    BM25    Recall@10      54     1.830140e-02 0.542137            1.000000                      False
+    BM25     Recall@5      54     1.272580e-02 0.931087            1.000000                      False
+     DPR       MAP@10      54     1.998158e-02 0.642096            1.000000                      False
+     DPR          MRR      54    -2.806437e-02 0.567172            1.000000                      False
+     DPR      NDCG@10      54     1.526865e-02 0.911886            1.000000                      False
+     DPR       NDCG@5      54    -4.524522e-03 0.930766            1.000000                      False
+     DPR Precision@10      54     7.407407e-03 0.794852            1.000000                      False
+     DPR  Precision@5      54     3.703704e-03 0.830164            1.000000                      False
+     DPR    Recall@10      54     2.699415e-02 0.474468            1.000000                      False
+     DPR     Recall@5      54     3.466544e-03 0.771230            1.000000                      False
+      E5       MAP@10      54    -6.567252e-02 0.028840            0.922896                      False
+      E5          MRR      54    -7.438272e-02 0.164938            1.000000                      False
+      E5      NDCG@10      54    -5.561233e-02 0.033088            1.000000                      False
+      E5       NDCG@5      54    -8.254459e-02 0.033415            1.000000                      False
+      E5 Precision@10      54    -1.666667e-02 0.168242            1.000000                      False
+      E5  Precision@5      54    -6.296296e-02 0.053927            1.000000                      False
+      E5    Recall@10      54    -2.361445e-02 0.321149            1.000000                      False
+      E5     Recall@5      54    -4.333013e-02 0.150117            1.000000                      False
+ RankNet       MAP@10      54    -1.504166e-02 0.674114            1.000000                      False
+ RankNet          MRR      54    -1.829806e-03 0.928537            1.000000                      False
+ RankNet      NDCG@10      54    -3.235738e-03 0.900644            1.000000                      False
+ RankNet       NDCG@5      54    -6.012235e-02 0.125347            1.000000                      False
+ RankNet Precision@10      54     9.259259e-03 0.728768            1.000000                      False
+ RankNet  Precision@5      54    -7.037037e-02 0.052632            1.000000                      False
+ RankNet    Recall@10      54     2.750387e-02 0.605610            1.000000                      False
+ RankNet     Recall@5      54    -4.915090e-02 0.141259            1.000000                      False
+
+5. OUTPUT FILE
+/content/revision_phase13/phase16_holm_32_baseline_comparisons.csv
+File exists: True
+
+===========================================================================
+PHASE 16C COMPLETED
+===========================================================================
+
+=== CELL 104 (ec=65) ===
+===========================================================================
+PHASE 16D — BOOTSTRAP CI AUDIT
+===========================================================================
+
+1. TABLE SHAPE
+(32, 11)
+
+2. COLUMNS
+['comparison', 'baseline', 'metric', 'topics', 'mean_difference', 'CI95_lower', 'CI95_upper', 'bootstrap_excludes_zero', 'direction', 'bootstrap_resamples', 'random_seed']
+
+3. FIRST 10 ROWS
+            comparison baseline       metric  topics  mean_difference  CI95_lower  CI95_upper  bootstrap_excludes_zero        direction  bootstrap_resamples  random_seed
+    Full_Hybrid_vs_DPR      DPR       NDCG@5      54        -0.004525   -0.083832    0.075536                    False     Hybrid < DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR      NDCG@10      54         0.015269   -0.052676    0.081888                    False     Hybrid > DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR       MAP@10      54         0.019982   -0.052545    0.091015                    False     Hybrid > DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR          MRR      54        -0.028064   -0.138275    0.077057                    False     Hybrid < DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR  Precision@5      54         0.003704   -0.070370    0.074074                    False     Hybrid > DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR Precision@10      54         0.007407   -0.033333    0.048148                    False     Hybrid > DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR     Recall@5      54         0.003467   -0.070631    0.074398                    False     Hybrid > DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR    Recall@10      54         0.026994   -0.041843    0.095362                    False     Hybrid > DPR                 5000           42
+Full_Hybrid_vs_RankNet  RankNet       NDCG@5      54        -0.060122   -0.131177    0.010682                    False Hybrid < RankNet                 5000           42
+Full_Hybrid_vs_RankNet  RankNet      NDCG@10      54        -0.003236   -0.062054    0.054162                    False Hybrid < RankNet                 5000           42
+
+4. UNIQUE BASELINES
+
+baseline:
+baseline
+DPR        8
+RankNet    8
+E5         8
+BM25       8
+Name: count, dtype: int64
+
+comparison:
+comparison
+Full_Hybrid_vs_DPR        8
+Full_Hybrid_vs_RankNet    8
+Full_Hybrid_vs_E5         8
+Full_Hybrid_vs_BM25       8
+Name: count, dtype: int64
+
+5. UNIQUE METRICS
+metric
+NDCG@5          4
+NDCG@10         4
+MAP@10          4
+MRR             4
+Precision@5     4
+Precision@10    4
+Recall@5        4
+Recall@10       4
+Name: count, dtype: int64
+
+6. MISSING VALUES
+comparison                 0
+baseline                   0
+metric                     0
+topics                     0
+mean_difference            0
+CI95_lower                 0
+CI95_upper                 0
+bootstrap_excludes_zero    0
+direction                  0
+bootstrap_resamples        0
+random_seed                0
+
+7. COMPLETE TABLE
+            comparison baseline       metric  topics  mean_difference  CI95_lower    CI95_upper  bootstrap_excludes_zero        direction  bootstrap_resamples  random_seed
+    Full_Hybrid_vs_DPR      DPR       NDCG@5      54    -4.524522e-03   -0.083832  7.553572e-02                    False     Hybrid < DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR      NDCG@10      54     1.526865e-02   -0.052676  8.188831e-02                    False     Hybrid > DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR       MAP@10      54     1.998158e-02   -0.052545  9.101466e-02                    False     Hybrid > DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR          MRR      54    -2.806437e-02   -0.138275  7.705688e-02                    False     Hybrid < DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR  Precision@5      54     3.703704e-03   -0.070370  7.407407e-02                    False     Hybrid > DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR Precision@10      54     7.407407e-03   -0.033333  4.814815e-02                    False     Hybrid > DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR     Recall@5      54     3.466544e-03   -0.070631  7.439795e-02                    False     Hybrid > DPR                 5000           42
+    Full_Hybrid_vs_DPR      DPR    Recall@10      54     2.699415e-02   -0.041843  9.536234e-02                    False     Hybrid > DPR                 5000           42
+Full_Hybrid_vs_RankNet  RankNet       NDCG@5      54    -6.012235e-02   -0.131177  1.068227e-02                    False Hybrid < RankNet                 5000           42
+Full_Hybrid_vs_RankNet  RankNet      NDCG@10      54    -3.235738e-03   -0.062054  5.416227e-02                    False Hybrid < RankNet                 5000           42
+Full_Hybrid_vs_RankNet  RankNet       MAP@10      54    -1.504166e-02   -0.078520  4.581826e-02                    False Hybrid < RankNet                 5000           42
+Full_Hybrid_vs_RankNet  RankNet          MRR      54    -1.829806e-03   -0.101912  9.501157e-02                    False Hybrid < RankNet                 5000           42
+Full_Hybrid_vs_RankNet  RankNet  Precision@5      54    -7.037037e-02   -0.125926 -1.481481e-02                     True Hybrid < RankNet                 5000           42
+Full_Hybrid_vs_RankNet  RankNet Precision@10      54     9.259259e-03   -0.024074  4.444444e-02                    False Hybrid > RankNet                 5000           42
+Full_Hybrid_vs_RankNet  RankNet     Recall@5      54    -4.915090e-02   -0.107138  1.088018e-02                    False Hybrid < RankNet                 5000           42
+Full_Hybrid_vs_RankNet  RankNet    Recall@10      54     2.750387e-02   -0.036137  9.522609e-02                    False Hybrid > RankNet                 5000           42
+     Full_Hybrid_vs_E5       E5       NDCG@5      54    -8.254459e-02   -0.165774  3.971711e-03                    False      Hybrid < E5                 5000           42
+     Full_Hybrid_vs_E5       E5      NDCG@10      54    -5.561233e-02   -0.117668  1.083615e-02                    False      Hybrid < E5                 5000           42
+     Full_Hybrid_vs_E5       E5       MAP@10      54    -6.567252e-02   -0.130264  2.607699e-03                    False      Hybrid < E5                 5000           42
+     Full_Hybrid_vs_E5       E5          MRR      54    -7.438272e-02   -0.180283  3.414223e-02                    False      Hybrid < E5                 5000           42
+     Full_Hybrid_vs_E5       E5  Precision@5      54    -6.296296e-02   -0.122222 -1.025414e-17                     True      Hybrid < E5                 5000           42
+     Full_Hybrid_vs_E5       E5 Precision@10      54    -1.666667e-02   -0.048148  1.481481e-02                    False      Hybrid < E5                 5000           42
+     Full_Hybrid_vs_E5       E5     Recall@5      54    -4.333013e-02   -0.118474  3.266518e-02                    False      Hybrid < E5                 5000           42
+     Full_Hybrid_vs_E5       E5    Recall@10      54    -2.361445e-02   -0.082010  3.789639e-02                    False      Hybrid < E5                 5000           42
+   Full_Hybrid_vs_BM25     BM25       NDCG@5      54    -1.919471e-02   -0.085939  4.790116e-02                    False    Hybrid < BM25                 5000           42
+   Full_Hybrid_vs_BM25     BM25      NDCG@10      54    -8.216056e-03   -0.059914  5.131660e-02                    False    Hybrid < BM25                 5000           42
+   Full_Hybrid_vs_BM25     BM25       MAP@10      54    -1.396370e-02   -0.072635  4.656369e-02                    False    Hybrid < BM25                 5000           42
+   Full_Hybrid_vs_BM25     BM25          MRR      54    -6.628454e-02   -0.164300  3.327583e-02                    False    Hybrid < BM25                 5000           42
+   Full_Hybrid_vs_BM25     BM25  Precision@5      54     2.055969e-18   -0.051852  5.185185e-02                    False    Hybrid > BM25                 5000           42
+   Full_Hybrid_vs_BM25     BM25 Precision@10      54    -3.703704e-03   -0.035185  2.592593e-02                    False    Hybrid < BM25                 5000           42
+   Full_Hybrid_vs_BM25     BM25     Recall@5      54     1.272580e-02   -0.044742  7.553446e-02                    False    Hybrid > BM25                 5000           42
+   Full_Hybrid_vs_BM25     BM25    Recall@10      54     1.830140e-02   -0.036841  7.174281e-02                    False    Hybrid > BM25                 5000           42
+
+===========================================================================
+PHASE 16D COMPLETED — READ ONLY
+===========================================================================
+
+=== CELL 105 (ec=66) ===
+===========================================================================
+PHASE 16E — STATISTICAL CROSS-VALIDATION
+===========================================================================
+
+1. COMPARISON COUNT: 32
+
+2. MEAN DIFFERENCE MATCHES: 32 / 32
+
+3. BOOTSTRAP CI CONTAINS ZERO: 30 / 32
+
+4. BOOTSTRAP FLAG CONSISTENCY: 32 / 32
+
+5. WILCOXON / HOLM / BOOTSTRAP AGREEMENT: 27 / 32
+
+6. DISAGREEMENTS
+baseline      metric  p_value  CI95_lower    CI95_upper  mean_difference_wilcoxon  mean_difference_bootstrap
+ RankNet Precision@5 0.052632   -0.125926 -1.481481e-02                 -0.070370                  -0.070370
+      E5      NDCG@5 0.033415   -0.165774  3.971711e-03                 -0.082545                  -0.082545
+      E5     NDCG@10 0.033088   -0.117668  1.083615e-02                 -0.055612                  -0.055612
+      E5      MAP@10 0.028840   -0.130264  2.607699e-03                 -0.065673                  -0.065673
+      E5 Precision@5 0.053927   -0.122222 -1.025414e-17                 -0.062963                  -0.062963
+
+7. FINAL BASELINE-LEVEL SUMMARY
+          comparisons  mean_difference_average  significant_wilcoxon  significant_holm  bootstrap_CIs_excluding_zero
+baseline                                                                                                            
+BM25                8                -0.010042                     0                 0                             0
+DPR                 8                 0.005529                     0                 0                             0
+E5                  8                -0.053098                     3                 0                             1
+RankNet             8                -0.020373                     0                 0                             1
+
+===========================================================================
+PHASE 16E COMPLETED
+===========================================================================
